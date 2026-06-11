@@ -1,0 +1,42 @@
+{
+  "slug": "dinocho-short-hola",
+  "title": "Hola, hola con Dinocho | Palabras Mágicas #Shorts",
+  "description": "Dinocho canta una palabra mágica muy fácil de repetir: hola.\n\nUn Short infantil alegre para practicar saludos y buenos modales jugando.\n\nSuscríbete a Padres en Acción para más canciones infantiles, cuentos y aventuras para crecer jugando.\n\n#Shorts #Dinocho #HolaYGracias #CancionesInfantiles #PalabrasMagicas",
+  "tags": [
+    "shorts",
+    "Dinocho",
+    "hola para niños",
+    "palabras mágicas",
+    "buenos modales para niños",
+    "canciones infantiles",
+    "canción infantil",
+    "videos para niños",
+    "Padres en Acción"
+  ],
+  "categoryId": "27",
+  "privacyStatus": "private",
+  "madeForKids": true,
+  "language": "es",
+  "thumbnail": "03_assets/miniaturas/miniatura_short_01_hola_palabra_magica.jpg",
+  "output": "05_shorts/render/short_01_hola_palabra_magica.mp4",
+  "source": "04_render/dinocho_palabras_magicas_calmado_hola_gracias_final_con_outro.mp4",
+  "image": "03_assets/imagenes_shorts_9x16/short_01_hola_vertical.png",
+  "durationSeconds": 18.816,
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "aspect": "9:16"
+  },
+  "channelOutro": {
+    "enabled": true,
+    "video": "Canal/01_branding/shorts/shorts_endcard_logo_suscribete_4s.mp4",
+    "note": "Cierre vertical estándar de Shorts; no usa el outro 16:9 del video largo."
+  },
+  "shortTiming": {
+    "startSeconds": 28.2,
+    "contentDurationSeconds": 14.8,
+    "endcardDurationSeconds": 4,
+    "idea": "Gancho de saludo: mejor parte del coro con letra grande y nueva imagen vertical completa."
+  }
+}

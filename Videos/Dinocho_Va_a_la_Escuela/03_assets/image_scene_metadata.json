@@ -1,0 +1,819 @@
+{
+  "project": "Dinocho_Va_a_la_Escuela",
+  "version": 2,
+  "rhythm": "28 escenas de 5 segundos para ritmo muy din?mico",
+  "assets": [
+    {
+      "id": "01_mochila_se_mueve",
+      "path": "03_assets/imagenes/01_mochila_se_mueve.png",
+      "sceneDescription": "Mochila alegre se mueve como si hiciera cha cha cha.",
+      "action": "Mochila alegre se mueve como si hiciera cha cha cha.",
+      "characters": [
+        "Dinocho"
+      ],
+      "visibleEmotion": [
+        "alegr?a",
+        "expectativa"
+      ],
+      "props": [
+        "mochila",
+        "crayones",
+        "cuaderno",
+        "bloques",
+        "aula escolar"
+      ],
+      "location": "habitaci?n infantil",
+      "onScreenText": "",
+      "audioKeywords": [
+        "mochila",
+        "cha cha cha",
+        "ma?ana"
+      ],
+      "narrativeMoment": "Escena 01 sincronizada cada 5 segundos con la canci?n.",
+      "safetyNotes": "Tono infantil seguro, alegre, sin sustos, sin castigos y sin texto legible."
+    },
+    {
+      "id": "02_zapatitos_caminar",
+      "path": "03_assets/imagenes/02_zapatitos_caminar.png",
+      "sceneDescription": "Dinocho mira sus zapatitos listos para caminar.",
+      "action": "Dinocho mira sus zapatitos listos para caminar.",
+      "characters": [
+        "Dinocho"
+      ],
+      "visibleEmotion": [
+        "alegr?a",
+        "expectativa"
+      ],
+      "props": [
+        "mochila",
+        "crayones",
+        "cuaderno",
+        "bloques",
+        "aula escolar"
+      ],
+      "location": "habitaci?n infantil",
+      "onScreenText": "",
+      "audioKeywords": [
+        "zapatitos",
+        "caminar"
+      ],
+      "narrativeMoment": "Escena 02 sincronizada cada 5 segundos con la canci?n.",
+      "safetyNotes": "Tono infantil seguro, alegre, sin sustos, sin castigos y sin texto legible."
+    },
+    {
+      "id": "03_escuela_esperando",
+      "path": "03_assets/imagenes/03_escuela_esperando.png",
+      "sceneDescription": "La escuela colorida espera a Dinocho desde el camino.",
+      "action": "La escuela colorida espera a Dinocho desde el camino.",
+      "characters": [
+        "Dinocho"
+      ],
+      "visibleEmotion": [
+        "alegr?a",
+        "expectativa"
+      ],
+      "props": [
+        "mochila",
+        "crayones",
+        "cuaderno",
+        "bloques",
+        "aula escolar"
+      ],
+      "location": "camino y entrada de escuela",
+      "onScreenText": "",
+      "audioKeywords": [
+        "escuela",
+        "esper?ndome"
+      ],
+      "narrativeMoment": "Escena 03 sincronizada cada 5 segundos con la canci?n.",
+      "safetyNotes": "Tono infantil seguro, alegre, sin sustos, sin castigos y sin texto legible."
+    },
+    {
+      "id": "04_colores_para_aprender",
+      "path": "03_assets/imagenes/04_colores_para_aprender.png",
+      "sceneDescription": "Dinocho descubre colores y materiales para aprender.",
+      "action": "Dinocho descubre colores y materiales para aprender.",
+      "characters": [
+        "Dinocho"
+      ],
+      "visibleEmotion": [
+        "alegr?a",
+        "expectativa"
+      ],
+      "props": [
+        "mochila",
+        "crayones",
+        "cuaderno",
+        "bloques",
+        "aula escolar"
+      ],
+      "location": "camino y entrada de escuela",
+      "onScreenText": "",
+      "audioKeywords": [
+        "colores",
+        "aprender"
+      ],
+      "narrativeMoment": "Escena 04 sincronizada cada 5 segundos con la canci?n.",
+      "safetyNotes": "Tono infantil seguro, alegre, sin sustos, sin castigos y sin texto legible."
+    },
+    {
+      "id": "05_cosquillas_panza",
+      "path": "03_assets/imagenes/05_cosquillas_panza.png",
+      "sceneDescription": "Dinocho siente cosquillas suaves en la panza.",
+      "action": "Dinocho siente cosquillas suaves en la panza.",
+      "characters": [
+        "Dinocho"
+      ],
+      "visibleEmotion": [
+        "nervios suaves",
+        "confianza"
+      ],
+      "props": [
+        "mochila",
+        "crayones",
+        "cuaderno",
+        "bloques",
+        "aula escolar"
+      ],
+      "location": "camino y entrada de escuela",
+      "onScreenText": "",
+      "audioKeywords": [
+        "cosquillas",
+        "panza"
+      ],
+      "narrativeMoment": "Escena 05 sincronizada cada 5 segundos con la canci?n.",
+      "safetyNotes": "Tono infantil seguro, alegre, sin sustos, sin castigos y sin texto legible."
+    },
+    {
+      "id": "06_nervios_suaves",
+      "path": "03_assets/imagenes/06_nervios_suaves.png",
+      "sceneDescription": "Dinocho reconoce nervios suaves antes de entrar.",
+      "action": "Dinocho reconoce nervios suaves antes de entrar.",
+      "characters": [
+        "Dinocho"
+      ],
+      "visibleEmotion": [
+        "nervios suaves",
+        "confianza"
+      ],
+      "props": [
+        "mochila",
+        "crayones",
+        "cuaderno",
+        "bloques",
+        "aula escolar"
+      ],
+      "location": "camino y entrada de escuela",
+      "onScreenText": "",
+      "audioKeywords": [
+        "nervios",
+        "primer d?a"
+      ],
+      "narrativeMoment": "Escena 06 sincronizada cada 5 segundos con la canci?n.",
+      "safetyNotes": "Tono infantil seguro, alegre, sin sustos, sin castigos y sin texto legible."
+    },
+    {
+      "id": "07_mano_corazon",
+      "path": "03_assets/imagenes/07_mano_corazon.png",
+      "sceneDescription": "Dinocho pone su mano en el coraz?n.",
+      "action": "Dinocho pone su mano en el coraz?n.",
+      "characters": [
+        "Dinocho"
+      ],
+      "visibleEmotion": [
+        "nervios suaves",
+        "confianza"
+      ],
+      "props": [
+        "mochila",
+        "crayones",
+        "cuaderno",
+        "bloques",
+        "aula escolar"
+      ],
+      "location": "camino y entrada de escuela",
+      "onScreenText": "",
+      "audioKeywords": [
+        "mano",
+        "coraz?n"
+      ],
+      "narrativeMoment": "Escena 07 sincronizada cada 5 segundos con la canci?n.",
+      "safetyNotes": "Tono infantil seguro, alegre, sin sustos, sin castigos y sin texto legible."
+    },
+    {
+      "id": "08_respiro_cancion",
+      "path": "03_assets/imagenes/08_respiro_cancion.png",
+      "sceneDescription": "Dinocho respira suave y se anima con la canci?n.",
+      "action": "Dinocho respira suave y se anima con la canci?n.",
+      "characters": [
+        "Dinocho"
+      ],
+      "visibleEmotion": [
+        "nervios suaves",
+        "confianza"
+      ],
+      "props": [
+        "mochila",
+        "crayones",
+        "cuaderno",
+        "bloques",
+        "aula escolar"
+      ],
+      "location": "camino y entrada de escuela",
+      "onScreenText": "",
+      "audioKeywords": [
+        "respiro",
+        "canci?n"
+      ],
+      "narrativeMoment": "Escena 08 sincronizada cada 5 segundos con la canci?n.",
+      "safetyNotes": "Tono infantil seguro, alegre, sin sustos, sin castigos y sin texto legible."
+    },
+    {
+      "id": "09_puerta_pasito",
+      "path": "03_assets/imagenes/09_puerta_pasito.png",
+      "sceneDescription": "Dinocho da un pasito hacia la puerta de la escuela.",
+      "action": "Dinocho da un pasito hacia la puerta de la escuela.",
+      "characters": [
+        "Dinocho"
+      ],
+      "visibleEmotion": [
+        "alegr?a",
+        "confianza"
+      ],
+      "props": [
+        "mochila",
+        "crayones",
+        "cuaderno",
+        "bloques",
+        "aula escolar"
+      ],
+      "location": "camino y entrada de escuela",
+      "onScreenText": "",
+      "audioKeywords": [
+        "voy a la escuela",
+        "pasito",
+        "entrar"
+      ],
+      "narrativeMoment": "Escena 09 sincronizada cada 5 segundos con la canci?n.",
+      "safetyNotes": "Tono infantil seguro, alegre, sin sustos, sin castigos y sin texto legible."
+    },
+    {
+      "id": "10_aula_jugar",
+      "path": "03_assets/imagenes/10_aula_jugar.png",
+      "sceneDescription": "Dinocho entra al aula luminosa listo para jugar.",
+      "action": "Dinocho entra al aula luminosa listo para jugar.",
+      "characters": [
+        "Dinocho"
+      ],
+      "visibleEmotion": [
+        "alegr?a",
+        "confianza"
+      ],
+      "props": [
+        "mochila",
+        "crayones",
+        "cuaderno",
+        "bloques",
+        "aula escolar"
+      ],
+      "location": "aula escolar",
+      "onScreenText": "",
+      "audioKeywords": [
+        "voy a jugar",
+        "aula"
+      ],
+      "narrativeMoment": "Escena 10 sincronizada cada 5 segundos con la canci?n.",
+      "safetyNotes": "Tono infantil seguro, alegre, sin sustos, sin castigos y sin texto legible."
+    },
+    {
+      "id": "11_pido_ayuda",
+      "path": "03_assets/imagenes/11_pido_ayuda.png",
+      "sceneDescription": "Dinocho levanta la mano para pedir ayuda.",
+      "action": "Dinocho levanta la mano para pedir ayuda.",
+      "characters": [
+        "Dinocho",
+        "maestra",
+        "amigos"
+      ],
+      "visibleEmotion": [
+        "alegr?a",
+        "confianza"
+      ],
+      "props": [
+        "mochila",
+        "crayones",
+        "cuaderno",
+        "bloques",
+        "aula escolar"
+      ],
+      "location": "aula escolar",
+      "onScreenText": "",
+      "audioKeywords": [
+        "cuesta",
+        "pedir",
+        "ayudita"
+      ],
+      "narrativeMoment": "Escena 11 sincronizada cada 5 segundos con la canci?n.",
+      "safetyNotes": "Tono infantil seguro, alegre, sin sustos, sin castigos y sin texto legible."
+    },
+    {
+      "id": "12_ayudita_maestra",
+      "path": "03_assets/imagenes/12_ayudita_maestra.png",
+      "sceneDescription": "La maestra se acerca con una ayudita tranquila.",
+      "action": "La maestra se acerca con una ayudita tranquila.",
+      "characters": [
+        "Dinocho",
+        "maestra",
+        "amigos"
+      ],
+      "visibleEmotion": [
+        "alegr?a",
+        "confianza"
+      ],
+      "props": [
+        "mochila",
+        "crayones",
+        "cuaderno",
+        "bloques",
+        "aula escolar"
+      ],
+      "location": "aula escolar",
+      "onScreenText": "",
+      "audioKeywords": [
+        "ayudita",
+        "seguir",
+        "maestra"
+      ],
+      "narrativeMoment": "Escena 12 sincronizada cada 5 segundos con la canci?n.",
+      "safetyNotes": "Tono infantil seguro, alegre, sin sustos, sin castigos y sin texto legible."
+    },
+    {
+      "id": "13_risa_cancion",
+      "path": "03_assets/imagenes/13_risa_cancion.png",
+      "sceneDescription": "Dinocho aprende con risa y canci?n en ronda.",
+      "action": "Dinocho aprende con risa y canci?n en ronda.",
+      "characters": [
+        "Dinocho",
+        "maestra",
+        "amigos"
+      ],
+      "visibleEmotion": [
+        "alegr?a",
+        "confianza"
+      ],
+      "props": [
+        "mochila",
+        "crayones",
+        "cuaderno",
+        "bloques",
+        "aula escolar"
+      ],
+      "location": "aula escolar",
+      "onScreenText": "",
+      "audioKeywords": [
+        "risa",
+        "canci?n"
+      ],
+      "narrativeMoment": "Escena 13 sincronizada cada 5 segundos con la canci?n.",
+      "safetyNotes": "Tono infantil seguro, alegre, sin sustos, sin castigos y sin texto legible."
+    },
+    {
+      "id": "14_luz_chiquita",
+      "path": "03_assets/imagenes/14_luz_chiquita.png",
+      "sceneDescription": "Una luz chiquita acompa?a a Dinocho junto a su mochila.",
+      "action": "Una luz chiquita acompa?a a Dinocho junto a su mochila.",
+      "characters": [
+        "Dinocho",
+        "maestra",
+        "amigos"
+      ],
+      "visibleEmotion": [
+        "alegr?a",
+        "confianza"
+      ],
+      "props": [
+        "mochila",
+        "crayones",
+        "cuaderno",
+        "bloques",
+        "aula escolar"
+      ],
+      "location": "aula escolar",
+      "onScreenText": "",
+      "audioKeywords": [
+        "luz chiquita",
+        "acompa?ar"
+      ],
+      "narrativeMoment": "Escena 14 sincronizada cada 5 segundos con la canci?n.",
+      "safetyNotes": "Tono infantil seguro, alegre, sin sustos, sin castigos y sin texto legible."
+    },
+    {
+      "id": "15_maestra_hola",
+      "path": "03_assets/imagenes/15_maestra_hola.png",
+      "sceneDescription": "La maestra saluda a Dinocho con ternura.",
+      "action": "La maestra saluda a Dinocho con ternura.",
+      "characters": [
+        "Dinocho",
+        "maestra",
+        "amigos"
+      ],
+      "visibleEmotion": [
+        "curiosidad",
+        "asombro"
+      ],
+      "props": [
+        "mochila",
+        "crayones",
+        "cuaderno",
+        "bloques",
+        "aula escolar"
+      ],
+      "location": "aula escolar",
+      "onScreenText": "",
+      "audioKeywords": [
+        "maestra",
+        "hola",
+        "Dinocho"
+      ],
+      "narrativeMoment": "Escena 15 sincronizada cada 5 segundos con la canci?n.",
+      "safetyNotes": "Tono infantil seguro, alegre, sin sustos, sin castigos y sin texto legible."
+    },
+    {
+      "id": "16_ojitos_asombro",
+      "path": "03_assets/imagenes/16_ojitos_asombro.png",
+      "sceneDescription": "Dinocho responde con ojitos de asombro.",
+      "action": "Dinocho responde con ojitos de asombro.",
+      "characters": [
+        "Dinocho",
+        "maestra",
+        "amigos"
+      ],
+      "visibleEmotion": [
+        "curiosidad",
+        "asombro"
+      ],
+      "props": [
+        "mochila",
+        "crayones",
+        "cuaderno",
+        "bloques",
+        "aula escolar"
+      ],
+      "location": "aula escolar",
+      "onScreenText": "",
+      "audioKeywords": [
+        "ojitos",
+        "asombro"
+      ],
+      "narrativeMoment": "Escena 16 sincronizada cada 5 segundos con la canci?n.",
+      "safetyNotes": "Tono infantil seguro, alegre, sin sustos, sin castigos y sin texto legible."
+    },
+    {
+      "id": "17_letras_cuentos_pizarron",
+      "path": "03_assets/imagenes/17_letras_cuentos_pizarron.png",
+      "sceneDescription": "Dinocho mira letras, cuentos y pizarr?n.",
+      "action": "Dinocho mira letras, cuentos y pizarr?n.",
+      "characters": [
+        "Dinocho",
+        "maestra",
+        "amigos"
+      ],
+      "visibleEmotion": [
+        "curiosidad",
+        "asombro"
+      ],
+      "props": [
+        "mochila",
+        "crayones",
+        "cuaderno",
+        "bloques",
+        "aula escolar"
+      ],
+      "location": "aula escolar",
+      "onScreenText": "",
+      "audioKeywords": [
+        "letras",
+        "cuentos",
+        "pizarr?n"
+      ],
+      "narrativeMoment": "Escena 17 sincronizada cada 5 segundos con la canci?n.",
+      "safetyNotes": "Tono infantil seguro, alegre, sin sustos, sin castigos y sin texto legible."
+    },
+    {
+      "id": "18_nuevos_amigos",
+      "path": "03_assets/imagenes/18_nuevos_amigos.png",
+      "sceneDescription": "Dinocho conoce nuevos amigos en la canci?n.",
+      "action": "Dinocho conoce nuevos amigos en la canci?n.",
+      "characters": [
+        "Dinocho",
+        "amigos"
+      ],
+      "visibleEmotion": [
+        "curiosidad",
+        "asombro"
+      ],
+      "props": [
+        "mochila",
+        "crayones",
+        "cuaderno",
+        "bloques",
+        "aula escolar"
+      ],
+      "location": "aula escolar",
+      "onScreenText": "",
+      "audioKeywords": [
+        "nuevos amigos",
+        "canci?n"
+      ],
+      "narrativeMoment": "Escena 18 sincronizada cada 5 segundos con la canci?n.",
+      "safetyNotes": "Tono infantil seguro, alegre, sin sustos, sin castigos y sin texto legible."
+    },
+    {
+      "id": "19_no_me_sale",
+      "path": "03_assets/imagenes/19_no_me_sale.png",
+      "sceneDescription": "A Dinocho una actividad no le sale al primer intento.",
+      "action": "A Dinocho una actividad no le sale al primer intento.",
+      "characters": [
+        "Dinocho",
+        "amigos"
+      ],
+      "visibleEmotion": [
+        "curiosidad",
+        "asombro"
+      ],
+      "props": [
+        "mochila",
+        "crayones",
+        "cuaderno",
+        "bloques",
+        "aula escolar"
+      ],
+      "location": "aula escolar",
+      "onScreenText": "",
+      "audioKeywords": [
+        "no me sale",
+        "intentar"
+      ],
+      "narrativeMoment": "Escena 19 sincronizada cada 5 segundos con la canci?n.",
+      "safetyNotes": "Tono infantil seguro, alegre, sin sustos, sin castigos y sin texto legible."
+    },
+    {
+      "id": "20_vuelvo_a_probar",
+      "path": "03_assets/imagenes/20_vuelvo_a_probar.png",
+      "sceneDescription": "Dinocho prueba de nuevo contando uno, dos, tres.",
+      "action": "Dinocho prueba de nuevo contando uno, dos, tres.",
+      "characters": [
+        "Dinocho",
+        "amigos"
+      ],
+      "visibleEmotion": [
+        "curiosidad",
+        "asombro"
+      ],
+      "props": [
+        "mochila",
+        "crayones",
+        "cuaderno",
+        "bloques",
+        "aula escolar"
+      ],
+      "location": "aula escolar",
+      "onScreenText": "",
+      "audioKeywords": [
+        "uno dos tres",
+        "vuelvo a probar"
+      ],
+      "narrativeMoment": "Escena 20 sincronizada cada 5 segundos con la canci?n.",
+      "safetyNotes": "Tono infantil seguro, alegre, sin sustos, sin castigos y sin texto legible."
+    },
+    {
+      "id": "21_aprender_jugando_brilla",
+      "path": "03_assets/imagenes/21_aprender_jugando_brilla.png",
+      "sceneDescription": "Dinocho brilla aprendiendo jugando.",
+      "action": "Dinocho brilla aprendiendo jugando.",
+      "characters": [
+        "Dinocho",
+        "amigos"
+      ],
+      "visibleEmotion": [
+        "curiosidad",
+        "asombro"
+      ],
+      "props": [
+        "mochila",
+        "crayones",
+        "cuaderno",
+        "bloques",
+        "aula escolar"
+      ],
+      "location": "aula escolar",
+      "onScreenText": "",
+      "audioKeywords": [
+        "aprender jugando",
+        "brillar"
+      ],
+      "narrativeMoment": "Escena 21 sincronizada cada 5 segundos con la canci?n.",
+      "safetyNotes": "Tono infantil seguro, alegre, sin sustos, sin castigos y sin texto legible."
+    },
+    {
+      "id": "22_recreo_corre_feliz",
+      "path": "03_assets/imagenes/22_recreo_corre_feliz.png",
+      "sceneDescription": "Dinocho corre feliz en el recreo.",
+      "action": "Dinocho corre feliz en el recreo.",
+      "characters": [
+        "Dinocho",
+        "amigos"
+      ],
+      "visibleEmotion": [
+        "felicidad",
+        "seguridad"
+      ],
+      "props": [
+        "mochila",
+        "crayones",
+        "cuaderno",
+        "bloques",
+        "aula escolar"
+      ],
+      "location": "aula escolar",
+      "onScreenText": "",
+      "audioKeywords": [
+        "recreo",
+        "corro feliz"
+      ],
+      "narrativeMoment": "Escena 22 sincronizada cada 5 segundos con la canci?n.",
+      "safetyNotes": "Tono infantil seguro, alegre, sin sustos, sin castigos y sin texto legible."
+    },
+    {
+      "id": "23_comparto_bloques",
+      "path": "03_assets/imagenes/23_comparto_bloques.png",
+      "sceneDescription": "Dinocho comparte bloques con sus amigos.",
+      "action": "Dinocho comparte bloques con sus amigos.",
+      "characters": [
+        "Dinocho",
+        "amigos"
+      ],
+      "visibleEmotion": [
+        "felicidad",
+        "seguridad"
+      ],
+      "props": [
+        "mochila",
+        "crayones",
+        "cuaderno",
+        "bloques",
+        "aula escolar"
+      ],
+      "location": "patio escolar",
+      "onScreenText": "",
+      "audioKeywords": [
+        "comparto",
+        "bloques"
+      ],
+      "narrativeMoment": "Escena 23 sincronizada cada 5 segundos con la canci?n.",
+      "safetyNotes": "Tono infantil seguro, alegre, sin sustos, sin castigos y sin texto legible."
+    },
+    {
+      "id": "24_extrano_respiro",
+      "path": "03_assets/imagenes/24_extrano_respiro.png",
+      "sceneDescription": "Dinocho extra?a un poquito y respira lento.",
+      "action": "Dinocho extra?a un poquito y respira lento.",
+      "characters": [
+        "Dinocho",
+        "amigos"
+      ],
+      "visibleEmotion": [
+        "felicidad",
+        "seguridad"
+      ],
+      "props": [
+        "mochila",
+        "crayones",
+        "cuaderno",
+        "bloques",
+        "aula escolar"
+      ],
+      "location": "patio escolar",
+      "onScreenText": "",
+      "audioKeywords": [
+        "extra?o",
+        "respiro lento"
+      ],
+      "narrativeMoment": "Escena 24 sincronizada cada 5 segundos con la canci?n.",
+      "safetyNotes": "Tono infantil seguro, alegre, sin sustos, sin castigos y sin texto legible."
+    },
+    {
+      "id": "25_escuela_grande_yo_tambien",
+      "path": "03_assets/imagenes/25_escuela_grande_yo_tambien.png",
+      "sceneDescription": "Dinocho mira la escuela grande y se siente capaz.",
+      "action": "Dinocho mira la escuela grande y se siente capaz.",
+      "characters": [
+        "Dinocho"
+      ],
+      "visibleEmotion": [
+        "felicidad",
+        "seguridad"
+      ],
+      "props": [
+        "mochila",
+        "crayones",
+        "cuaderno",
+        "bloques",
+        "aula escolar"
+      ],
+      "location": "salida de la escuela",
+      "onScreenText": "",
+      "audioKeywords": [
+        "escuela grande",
+        "yo tambi?n"
+      ],
+      "narrativeMoment": "Escena 25 sincronizada cada 5 segundos con la canci?n.",
+      "safetyNotes": "Tono infantil seguro, alegre, sin sustos, sin castigos y sin texto legible."
+    },
+    {
+      "id": "26_mochila_corazon_contento",
+      "path": "03_assets/imagenes/26_mochila_corazon_contento.png",
+      "sceneDescription": "Dinocho muestra mochila lista y coraz?n contento.",
+      "action": "Dinocho muestra mochila lista y coraz?n contento.",
+      "characters": [
+        "Dinocho"
+      ],
+      "visibleEmotion": [
+        "felicidad",
+        "seguridad"
+      ],
+      "props": [
+        "mochila",
+        "crayones",
+        "cuaderno",
+        "bloques",
+        "aula escolar"
+      ],
+      "location": "salida de la escuela",
+      "onScreenText": "",
+      "audioKeywords": [
+        "mochila lista",
+        "coraz?n contento"
+      ],
+      "narrativeMoment": "Escena 26 sincronizada cada 5 segundos con la canci?n.",
+      "safetyNotes": "Tono infantil seguro, alegre, sin sustos, sin castigos y sin texto legible."
+    },
+    {
+      "id": "27_salida_manana_vuelvo",
+      "path": "03_assets/imagenes/27_salida_manana_vuelvo.png",
+      "sceneDescription": "Dinocho sale feliz y piensa que ma?ana vuelve.",
+      "action": "Dinocho sale feliz y piensa que ma?ana vuelve.",
+      "characters": [
+        "Dinocho"
+      ],
+      "visibleEmotion": [
+        "felicidad",
+        "seguridad"
+      ],
+      "props": [
+        "mochila",
+        "crayones",
+        "cuaderno",
+        "bloques",
+        "aula escolar"
+      ],
+      "location": "salida de la escuela",
+      "onScreenText": "",
+      "audioKeywords": [
+        "ma?ana vuelvo",
+        "voy aprendiendo"
+      ],
+      "narrativeMoment": "Escena 27 sincronizada cada 5 segundos con la canci?n.",
+      "safetyNotes": "Tono infantil seguro, alegre, sin sustos, sin castigos y sin texto legible."
+    },
+    {
+      "id": "28_amigos_cantar_seguir",
+      "path": "03_assets/imagenes/28_amigos_cantar_seguir.png",
+      "sceneDescription": "Dinocho canta con amigos y se despide feliz.",
+      "action": "Dinocho canta con amigos y se despide feliz.",
+      "characters": [
+        "Dinocho"
+      ],
+      "visibleEmotion": [
+        "felicidad",
+        "seguridad"
+      ],
+      "props": [
+        "mochila",
+        "crayones",
+        "cuaderno",
+        "bloques",
+        "aula escolar"
+      ],
+      "location": "salida de la escuela",
+      "onScreenText": "",
+      "audioKeywords": [
+        "con mis amigos",
+        "voy a cantar",
+        "voy a seguir"
+      ],
+      "narrativeMoment": "Escena 28 sincronizada cada 5 segundos con la canci?n.",
+      "safetyNotes": "Tono infantil seguro, alegre, sin sustos, sin castigos y sin texto legible."
+    }
+  ]
+}

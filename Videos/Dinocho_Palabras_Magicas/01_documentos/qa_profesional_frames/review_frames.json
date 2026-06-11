@@ -1,0 +1,18 @@
+{
+  "generatedAt": "2026-06-05T01:11:19.477Z",
+  "video": "Videos/Dinocho_Palabras_Magicas/04_render/dinocho_palabras_magicas_profesional_final_con_outro.mp4",
+  "durationSeconds": 145.046,
+  "duration": "2:25",
+  "frames": [
+    "Videos/Dinocho_Palabras_Magicas/01_documentos/qa_profesional_frames/frame_0001s.jpg",
+    "Videos/Dinocho_Palabras_Magicas/01_documentos/qa_profesional_frames/frame_0028s.jpg",
+    "Videos/Dinocho_Palabras_Magicas/01_documentos/qa_profesional_frames/frame_0043s.jpg",
+    "Videos/Dinocho_Palabras_Magicas/01_documentos/qa_profesional_frames/frame_0048s.jpg",
+    "Videos/Dinocho_Palabras_Magicas/01_documentos/qa_profesional_frames/frame_0053s.jpg",
+    "Videos/Dinocho_Palabras_Magicas/01_documentos/qa_profesional_frames/frame_0060s.jpg",
+    "Videos/Dinocho_Palabras_Magicas/01_documentos/qa_profesional_frames/frame_0117s.jpg",
+    "Videos/Dinocho_Palabras_Magicas/01_documentos/qa_profesional_frames/frame_0142s.jpg",
+    "Videos/Dinocho_Palabras_Magicas/01_documentos/qa_profesional_frames/frame_0143s.jpg"
+  ],
+  "contactSheet": "Videos/Dinocho_Palabras_Magicas/01_documentos/qa_profesional_frames/contact_sheet.jpg"
+}

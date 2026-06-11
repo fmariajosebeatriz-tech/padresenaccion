@@ -1,0 +1,22 @@
+{
+  "audioPath": "D:\\Proyectos\\Padresenaccion\\Videos\\Dinocho_Viaja_por_el_Mundo\\04_audio\\dinocho_viaja_por_el_mundo_suno_original.mp3",
+  "audioBytes": 3847280,
+  "audioMtimeMs": 1780804226302,
+  "model": "Xenova/whisper-tiny",
+  "language": "spanish",
+  "engine": "@xenova/transformers",
+  "createdAt": "2026-06-07T04:41:04.912Z",
+  "duration": 165.96,
+  "intervalSeconds": 2,
+  "rawFile": "transcripcion_local_raw.json",
+  "outputs": [
+    "transcripcion_local_raw.json",
+    "letra_por_segundo.json",
+    "letra_por_segundo.csv",
+    "letra_por_segundo.md",
+    "letra_por_intervalos.json",
+    "letra_por_intervalos.md",
+    "transcripcion.srt"
+  ],
+  "note": "Fallback local. Para máxima precisión usar scripts/analyze-audio-lyrics.mjs con OPENAI_API_KEY."
+}

@@ -1,0 +1,42 @@
+{
+  "generatedAt": "2026-06-10T05:26:55.889Z",
+  "status": "ok",
+  "project": null,
+  "video": "Videos/Dinocho_Apaga_la_Pantalla/05_shorts/pixverse_juega_entretenido/dinocho_juega_entretenido_aprende_a_compartir_short_1080x1920.mp4",
+  "expected": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "aspect": "9:16"
+  },
+  "media": {
+    "durationSeconds": 15,
+    "duration": "0:15",
+    "size": "8.0 MB",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "hasAudio": true
+  },
+  "captures": [
+    "Videos/Dinocho_Apaga_la_Pantalla/05_shorts/pixverse_juega_entretenido/qa_render_compartir/captures/inicio_0002s.jpg",
+    "Videos/Dinocho_Apaga_la_Pantalla/05_shorts/pixverse_juega_entretenido/qa_render_compartir/captures/medio_0008s.jpg",
+    "Videos/Dinocho_Apaga_la_Pantalla/05_shorts/pixverse_juega_entretenido/qa_render_compartir/captures/cierre_0013s.jpg"
+  ],
+  "contactSheet": "Videos/Dinocho_Apaga_la_Pantalla/05_shorts/pixverse_juega_entretenido/qa_render_compartir/contact_sheet.jpg",
+  "silence": {
+    "count": 0,
+    "longestSeconds": 0,
+    "summary": null
+  },
+  "black": {
+    "count": 0,
+    "longestSeconds": 0,
+    "summary": null
+  },
+  "errors": [],
+  "warnings": [],
+  "suggestions": []
+}

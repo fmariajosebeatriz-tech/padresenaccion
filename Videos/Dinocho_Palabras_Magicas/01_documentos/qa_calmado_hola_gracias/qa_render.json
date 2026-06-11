@@ -1,0 +1,42 @@
+{
+  "generatedAt": "2026-06-05T03:34:31.652Z",
+  "status": "ok",
+  "project": "Videos/Dinocho_Palabras_Magicas",
+  "video": "Videos/Dinocho_Palabras_Magicas/04_render/dinocho_palabras_magicas_calmado_hola_gracias_final_con_outro.mp4",
+  "expected": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "aspect": "16:9"
+  },
+  "media": {
+    "durationSeconds": 91.454,
+    "duration": "1:31",
+    "size": "27.8 MB",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "hasAudio": true
+  },
+  "captures": [
+    "Videos/Dinocho_Palabras_Magicas/01_documentos/qa_calmado_hola_gracias/captures/inicio_0002s.jpg",
+    "Videos/Dinocho_Palabras_Magicas/01_documentos/qa_calmado_hola_gracias/captures/medio_0046s.jpg",
+    "Videos/Dinocho_Palabras_Magicas/01_documentos/qa_calmado_hola_gracias/captures/cierre_0089s.jpg"
+  ],
+  "contactSheet": "Videos/Dinocho_Palabras_Magicas/01_documentos/qa_calmado_hola_gracias/contact_sheet.jpg",
+  "silence": {
+    "count": 0,
+    "longestSeconds": 0,
+    "summary": null
+  },
+  "black": {
+    "count": 0,
+    "longestSeconds": 0,
+    "summary": null
+  },
+  "errors": [],
+  "warnings": [],
+  "suggestions": []
+}

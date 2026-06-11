@@ -1,0 +1,75 @@
+{
+  "fetchedAt": "2026-05-31T00:42:55.878Z",
+  "results": [
+    {
+      "reportTypeId": "channel_basic_a3",
+      "name": "Padres en Accion - channel basic",
+      "status": "exists",
+      "job": {
+        "id": "013e6ff7-d559-4d9e-892d-d33c08575696",
+        "reportTypeId": "channel_basic_a3",
+        "name": "Padres en Accion - channel basic",
+        "createTime": "2026-05-30T23:53:38Z"
+      }
+    },
+    {
+      "reportTypeId": "channel_combined_a3",
+      "name": "Padres en Accion - channel combined",
+      "status": "exists",
+      "job": {
+        "id": "2716ee9e-bc67-4046-a836-87d60f18b5b5",
+        "reportTypeId": "channel_combined_a3",
+        "name": "Padres en Accion - channel combined",
+        "createTime": "2026-05-30T23:53:38Z"
+      }
+    },
+    {
+      "reportTypeId": "channel_reach_basic_a1",
+      "name": "Padres en Accion - reach basic",
+      "status": "exists",
+      "job": {
+        "id": "e87e3c3a-2302-4a99-bc0c-d8443f5dc890",
+        "reportTypeId": "channel_reach_basic_a1",
+        "name": "Padres en Accion - reach basic",
+        "createTime": "2026-05-30T23:53:39Z"
+      }
+    },
+    {
+      "reportTypeId": "channel_traffic_source_a3",
+      "name": "Padres en Accion - traffic sources",
+      "status": "exists",
+      "job": {
+        "id": "04fbb2ab-b0e6-4011-8829-a85aa2c0c348",
+        "reportTypeId": "channel_traffic_source_a3",
+        "name": "Padres en Accion - traffic sources",
+        "createTime": "2026-05-30T23:53:39Z"
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "id": "013e6ff7-d559-4d9e-892d-d33c08575696",
+      "reportTypeId": "channel_basic_a3",
+      "name": "Padres en Accion - channel basic",
+      "createTime": "2026-05-30T23:53:38Z"
+    },
+    {
+      "id": "04fbb2ab-b0e6-4011-8829-a85aa2c0c348",
+      "reportTypeId": "channel_traffic_source_a3",
+      "name": "Padres en Accion - traffic sources",
+      "createTime": "2026-05-30T23:53:39Z"
+    },
+    {
+      "id": "2716ee9e-bc67-4046-a836-87d60f18b5b5",
+      "reportTypeId": "channel_combined_a3",
+      "name": "Padres en Accion - channel combined",
+      "createTime": "2026-05-30T23:53:38Z"
+    },
+    {
+      "id": "e87e3c3a-2302-4a99-bc0c-d8443f5dc890",
+      "reportTypeId": "channel_reach_basic_a1",
+      "name": "Padres en Accion - reach basic",
+      "createTime": "2026-05-30T23:53:39Z"
+    }
+  ]
+}

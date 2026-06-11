@@ -1,0 +1,20 @@
+{
+  "source": "04_render/video_final_con_outro.mp4",
+  "endcard": "Canal/01_branding/shorts/shorts_endcard_logo_suscribete_4s.mp4",
+  "shorts": [
+    {
+      "id": "short_01",
+      "start": 37,
+      "duration": 15,
+      "output": "05_shorts/render/short_01.mp4",
+      "preview": "05_shorts/previews/short_01.jpg",
+      "thumbnail": "03_assets/miniaturas/miniatura_short_01.jpg",
+      "title": "Frase fuerte | Dinocho #Shorts",
+      "description": "Descripcion breve del Short.\n\nSuscribete a Padres en Accion para mas canciones infantiles.",
+      "tags": ["shorts", "Dinocho", "Padres en Accion", "canciones infantiles"],
+      "privacyStatus": "private",
+      "madeForKids": true,
+      "language": "es"
+    }
+  ]
+}

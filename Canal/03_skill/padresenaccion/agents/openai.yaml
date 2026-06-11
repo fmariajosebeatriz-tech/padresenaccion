@@ -1,0 +1,8 @@
+interface:
+  display_name: "Padres en Accion"
+  short_description: "Videos infantiles de Dinocho con identidad y QA"
+  brand_color: "#6CCB4F"
+  default_prompt: "Usa $padresenaccion para planificar, revisar o publicar un video de Dinocho manteniendo identidad, personajes, timing y seguridad infantil."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,973 @@
+[
+  {
+    "start": 0,
+    "end": 5,
+    "time": "00:00-00:05",
+    "text": "",
+    "context": "[Música]",
+    "words": []
+  },
+  {
+    "start": 5,
+    "end": 10,
+    "time": "00:05-00:10",
+    "text": "",
+    "context": "[Música]",
+    "words": []
+  },
+  {
+    "start": 10,
+    "end": 15,
+    "time": "00:10-00:15",
+    "text": "",
+    "context": "[Música]",
+    "words": []
+  },
+  {
+    "start": 15,
+    "end": 20,
+    "time": "00:15-00:20",
+    "text": "Panta gente, abrir ya, tiene ocho",
+    "context": "Panta gente, abrir ya, / tiene ocho que remira.",
+    "words": [
+      {
+        "start": 15,
+        "end": 15.75,
+        "text": "Panta"
+      },
+      {
+        "start": 15.75,
+        "end": 16.5,
+        "text": "gente,"
+      },
+      {
+        "start": 16.5,
+        "end": 17.25,
+        "text": "abrir"
+      },
+      {
+        "start": 17.25,
+        "end": 18,
+        "text": "ya,"
+      },
+      {
+        "start": 18,
+        "end": 19,
+        "text": "tiene"
+      },
+      {
+        "start": 19,
+        "end": 20,
+        "text": "ocho"
+      }
+    ]
+  },
+  {
+    "start": 20,
+    "end": 25,
+    "time": "00:20-00:25",
+    "text": "que remira. Suena el tiempo de",
+    "context": "tiene ocho que remira. / Suena el tiempo de indigno,",
+    "words": [
+      {
+        "start": 20,
+        "end": 21,
+        "text": "que"
+      },
+      {
+        "start": 21,
+        "end": 22,
+        "text": "remira."
+      },
+      {
+        "start": 22,
+        "end": 22.8,
+        "text": "Suena"
+      },
+      {
+        "start": 22.8,
+        "end": 23.6,
+        "text": "el"
+      },
+      {
+        "start": 23.6,
+        "end": 24.4,
+        "text": "tiempo"
+      },
+      {
+        "start": 24.4,
+        "end": 25.2,
+        "text": "de"
+      }
+    ]
+  },
+  {
+    "start": 25,
+    "end": 30,
+    "time": "00:25-00:30",
+    "text": "indigno, es momento de cambiar,",
+    "context": "Suena el tiempo de indigno, / es momento de cambiar,",
+    "words": [
+      {
+        "start": 25.2,
+        "end": 26,
+        "text": "indigno,"
+      },
+      {
+        "start": 26,
+        "end": 27,
+        "text": "es"
+      },
+      {
+        "start": 27,
+        "end": 28,
+        "text": "momento"
+      },
+      {
+        "start": 28,
+        "end": 29,
+        "text": "de"
+      },
+      {
+        "start": 29,
+        "end": 30,
+        "text": "cambiar,"
+      }
+    ]
+  },
+  {
+    "start": 30,
+    "end": 35,
+    "time": "00:30-00:35",
+    "text": "de noche frums de lociko, un reto",
+    "context": "de noche frums de lociko, / un reto más por favor,",
+    "words": [
+      {
+        "start": 30,
+        "end": 30.8,
+        "text": "de"
+      },
+      {
+        "start": 30.8,
+        "end": 31.6,
+        "text": "noche"
+      },
+      {
+        "start": 31.6,
+        "end": 32.4,
+        "text": "frums"
+      },
+      {
+        "start": 32.4,
+        "end": 33.2,
+        "text": "de"
+      },
+      {
+        "start": 33.2,
+        "end": 34,
+        "text": "lociko,"
+      },
+      {
+        "start": 34,
+        "end": 34.8,
+        "text": "un"
+      },
+      {
+        "start": 34.8,
+        "end": 35.6,
+        "text": "reto"
+      }
+    ]
+  },
+  {
+    "start": 35,
+    "end": 40,
+    "time": "00:35-00:40",
+    "text": "más por favor, mamá le muestra",
+    "context": "un reto más por favor, / mamá le muestra el relógio,",
+    "words": [
+      {
+        "start": 35.6,
+        "end": 36.4,
+        "text": "más"
+      },
+      {
+        "start": 36.4,
+        "end": 37.2,
+        "text": "por"
+      },
+      {
+        "start": 37.2,
+        "end": 38,
+        "text": "favor,"
+      },
+      {
+        "start": 38,
+        "end": 38.8,
+        "text": "mamá"
+      },
+      {
+        "start": 38.8,
+        "end": 39.6,
+        "text": "le"
+      },
+      {
+        "start": 39.6,
+        "end": 40.4,
+        "text": "muestra"
+      }
+    ]
+  },
+  {
+    "start": 40,
+    "end": 45,
+    "time": "00:40-00:45",
+    "text": "el relógio, y lo abrazo con",
+    "context": "mamá le muestra el relógio, / y lo abrazo con amor",
+    "words": [
+      {
+        "start": 40.4,
+        "end": 41.2,
+        "text": "el"
+      },
+      {
+        "start": 41.2,
+        "end": 42,
+        "text": "relógio,"
+      },
+      {
+        "start": 42,
+        "end": 42.8,
+        "text": "y"
+      },
+      {
+        "start": 42.8,
+        "end": 43.6,
+        "text": "lo"
+      },
+      {
+        "start": 43.6,
+        "end": 44.4,
+        "text": "abrazo"
+      },
+      {
+        "start": 44.4,
+        "end": 45.2,
+        "text": "con"
+      }
+    ]
+  },
+  {
+    "start": 45,
+    "end": 50,
+    "time": "00:45-00:50",
+    "text": "amor Mano al pecho, uno, dos, tres",
+    "context": "y lo abrazo con amor / Mano al pecho, uno, dos, tres",
+    "words": [
+      {
+        "start": 45.2,
+        "end": 46,
+        "text": "amor"
+      },
+      {
+        "start": 46,
+        "end": 46.667,
+        "text": "Mano"
+      },
+      {
+        "start": 46.667,
+        "end": 47.333,
+        "text": "al"
+      },
+      {
+        "start": 47.333,
+        "end": 48,
+        "text": "pecho,"
+      },
+      {
+        "start": 48,
+        "end": 48.667,
+        "text": "uno,"
+      },
+      {
+        "start": 48.667,
+        "end": 49.333,
+        "text": "dos,"
+      },
+      {
+        "start": 49.333,
+        "end": 50,
+        "text": "tres"
+      }
+    ]
+  },
+  {
+    "start": 50,
+    "end": 55,
+    "time": "00:50-00:55",
+    "text": "Respiro su avio de abeas",
+    "context": "Respiro su avio de abeas",
+    "words": [
+      {
+        "start": 50,
+        "end": 51,
+        "text": "Respiro"
+      },
+      {
+        "start": 51,
+        "end": 52,
+        "text": "su"
+      },
+      {
+        "start": 52,
+        "end": 53,
+        "text": "avio"
+      },
+      {
+        "start": 53,
+        "end": 54,
+        "text": "de"
+      },
+      {
+        "start": 54,
+        "end": 55,
+        "text": "abeas"
+      }
+    ]
+  },
+  {
+    "start": 55,
+    "end": 60,
+    "time": "00:55-01:00",
+    "text": "Pantallitas, tres, tres Mis objetos",
+    "context": "Pantallitas, tres, tres / Mis objetos van a ver",
+    "words": [
+      {
+        "start": 55,
+        "end": 56.333,
+        "text": "Pantallitas,"
+      },
+      {
+        "start": 56.333,
+        "end": 57.667,
+        "text": "tres,"
+      },
+      {
+        "start": 57.667,
+        "end": 59,
+        "text": "tres"
+      },
+      {
+        "start": 59,
+        "end": 59.6,
+        "text": "Mis"
+      },
+      {
+        "start": 59.6,
+        "end": 60.2,
+        "text": "objetos"
+      }
+    ]
+  },
+  {
+    "start": 60,
+    "end": 65,
+    "time": "01:00-01:05",
+    "text": "van a ver Salto juego, y yo",
+    "context": "Mis objetos van a ver / Salto juego, y yo más",
+    "words": [
+      {
+        "start": 60.2,
+        "end": 60.8,
+        "text": "van"
+      },
+      {
+        "start": 60.8,
+        "end": 61.4,
+        "text": "a"
+      },
+      {
+        "start": 61.4,
+        "end": 62,
+        "text": "ver"
+      },
+      {
+        "start": 62,
+        "end": 62.8,
+        "text": "Salto"
+      },
+      {
+        "start": 62.8,
+        "end": 63.6,
+        "text": "juego,"
+      },
+      {
+        "start": 63.6,
+        "end": 64.4,
+        "text": "y"
+      },
+      {
+        "start": 64.4,
+        "end": 65.2,
+        "text": "yo"
+      }
+    ]
+  },
+  {
+    "start": 65,
+    "end": 70,
+    "time": "01:05-01:10",
+    "text": "más Me acuerdo, quiero de esperanza",
+    "context": "Salto juego, y yo más / Me acuerdo, quiero de esperanza",
+    "words": [
+      {
+        "start": 65.2,
+        "end": 66,
+        "text": "más"
+      },
+      {
+        "start": 66,
+        "end": 66.8,
+        "text": "Me"
+      },
+      {
+        "start": 66.8,
+        "end": 67.6,
+        "text": "acuerdo,"
+      },
+      {
+        "start": 67.6,
+        "end": 68.4,
+        "text": "quiero"
+      },
+      {
+        "start": 68.4,
+        "end": 69.2,
+        "text": "de"
+      },
+      {
+        "start": 69.2,
+        "end": 70,
+        "text": "esperanza"
+      }
+    ]
+  },
+  {
+    "start": 70,
+    "end": 75,
+    "time": "01:10-01:15",
+    "text": "Bueno, como hago, voy voy a jugar Y no yo",
+    "context": "Bueno, como hago, voy voy a jugar / Y no yo voy a jugar",
+    "words": [
+      {
+        "start": 71,
+        "end": 71.429,
+        "text": "Bueno,"
+      },
+      {
+        "start": 71.429,
+        "end": 71.857,
+        "text": "como"
+      },
+      {
+        "start": 71.857,
+        "end": 72.286,
+        "text": "hago,"
+      },
+      {
+        "start": 72.286,
+        "end": 72.714,
+        "text": "voy"
+      },
+      {
+        "start": 72.714,
+        "end": 73.143,
+        "text": "voy"
+      },
+      {
+        "start": 73.143,
+        "end": 73.571,
+        "text": "a"
+      },
+      {
+        "start": 73.571,
+        "end": 74,
+        "text": "jugar"
+      },
+      {
+        "start": 74,
+        "end": 74.333,
+        "text": "Y"
+      },
+      {
+        "start": 74.333,
+        "end": 74.667,
+        "text": "no"
+      },
+      {
+        "start": 74.667,
+        "end": 75,
+        "text": "yo"
+      }
+    ]
+  },
+  {
+    "start": 75,
+    "end": 80,
+    "time": "01:15-01:20",
+    "text": "voy a jugar Yo voy a jugar Y no voy a jugar Yo voy a jugar Yo voy a jugar Yo voy a jugar",
+    "context": "Y no yo voy a jugar / Yo voy a jugar / Y no voy a jugar / Yo voy a jugar / Yo voy a jugar Yo voy a jugar",
+    "words": [
+      {
+        "start": 75,
+        "end": 75.333,
+        "text": "voy"
+      },
+      {
+        "start": 75.333,
+        "end": 75.667,
+        "text": "a"
+      },
+      {
+        "start": 75.667,
+        "end": 76,
+        "text": "jugar"
+      },
+      {
+        "start": 76,
+        "end": 76.25,
+        "text": "Yo"
+      },
+      {
+        "start": 76.25,
+        "end": 76.5,
+        "text": "voy"
+      },
+      {
+        "start": 76.5,
+        "end": 76.75,
+        "text": "a"
+      },
+      {
+        "start": 76.75,
+        "end": 77,
+        "text": "jugar"
+      },
+      {
+        "start": 77,
+        "end": 77.2,
+        "text": "Y"
+      },
+      {
+        "start": 77.2,
+        "end": 77.4,
+        "text": "no"
+      },
+      {
+        "start": 77.4,
+        "end": 77.6,
+        "text": "voy"
+      },
+      {
+        "start": 77.6,
+        "end": 77.8,
+        "text": "a"
+      },
+      {
+        "start": 77.8,
+        "end": 78,
+        "text": "jugar"
+      },
+      {
+        "start": 78,
+        "end": 78.25,
+        "text": "Yo"
+      },
+      {
+        "start": 78.25,
+        "end": 78.5,
+        "text": "voy"
+      },
+      {
+        "start": 78.5,
+        "end": 78.75,
+        "text": "a"
+      },
+      {
+        "start": 78.75,
+        "end": 79,
+        "text": "jugar"
+      },
+      {
+        "start": 79,
+        "end": 79.125,
+        "text": "Yo"
+      },
+      {
+        "start": 79.125,
+        "end": 79.25,
+        "text": "voy"
+      },
+      {
+        "start": 79.25,
+        "end": 79.375,
+        "text": "a"
+      },
+      {
+        "start": 79.375,
+        "end": 79.5,
+        "text": "jugar"
+      },
+      {
+        "start": 79.5,
+        "end": 79.625,
+        "text": "Yo"
+      },
+      {
+        "start": 79.625,
+        "end": 79.75,
+        "text": "voy"
+      },
+      {
+        "start": 79.75,
+        "end": 79.875,
+        "text": "a"
+      },
+      {
+        "start": 79.875,
+        "end": 80,
+        "text": "jugar"
+      }
+    ]
+  },
+  {
+    "start": 80,
+    "end": 85,
+    "time": "01:20-01:25",
+    "text": "Yo voy a jugar Yo voy a jugar Yo voy a jugar Yo voy a jugar Yo voy a jugar Yo voy a jugar Yo voy a",
+    "context": "Yo voy a jugar / Yo voy a jugar / Yo voy a jugar / Yo voy a jugar / Yo voy a jugar Yo voy a jugar Yo voy a jugar Yo voy a jugar Yo voy a jugar Yo voy a jugar Cuando soy la canción me alegria mi acompañamiento.",
+    "words": [
+      {
+        "start": 80,
+        "end": 80.25,
+        "text": "Yo"
+      },
+      {
+        "start": 80.25,
+        "end": 80.5,
+        "text": "voy"
+      },
+      {
+        "start": 80.5,
+        "end": 80.75,
+        "text": "a"
+      },
+      {
+        "start": 80.75,
+        "end": 81,
+        "text": "jugar"
+      },
+      {
+        "start": 81,
+        "end": 81.25,
+        "text": "Yo"
+      },
+      {
+        "start": 81.25,
+        "end": 81.5,
+        "text": "voy"
+      },
+      {
+        "start": 81.5,
+        "end": 81.75,
+        "text": "a"
+      },
+      {
+        "start": 81.75,
+        "end": 82,
+        "text": "jugar"
+      },
+      {
+        "start": 82,
+        "end": 82.25,
+        "text": "Yo"
+      },
+      {
+        "start": 82.25,
+        "end": 82.5,
+        "text": "voy"
+      },
+      {
+        "start": 82.5,
+        "end": 82.75,
+        "text": "a"
+      },
+      {
+        "start": 82.75,
+        "end": 83,
+        "text": "jugar"
+      },
+      {
+        "start": 83,
+        "end": 83.25,
+        "text": "Yo"
+      },
+      {
+        "start": 83.25,
+        "end": 83.5,
+        "text": "voy"
+      },
+      {
+        "start": 83.5,
+        "end": 83.75,
+        "text": "a"
+      },
+      {
+        "start": 83.75,
+        "end": 84,
+        "text": "jugar"
+      },
+      {
+        "start": 84,
+        "end": 84.094,
+        "text": "Yo"
+      },
+      {
+        "start": 84.094,
+        "end": 84.188,
+        "text": "voy"
+      },
+      {
+        "start": 84.188,
+        "end": 84.281,
+        "text": "a"
+      },
+      {
+        "start": 84.281,
+        "end": 84.375,
+        "text": "jugar"
+      },
+      {
+        "start": 84.375,
+        "end": 84.469,
+        "text": "Yo"
+      },
+      {
+        "start": 84.469,
+        "end": 84.563,
+        "text": "voy"
+      },
+      {
+        "start": 84.563,
+        "end": 84.656,
+        "text": "a"
+      },
+      {
+        "start": 84.656,
+        "end": 84.75,
+        "text": "jugar"
+      },
+      {
+        "start": 84.75,
+        "end": 84.844,
+        "text": "Yo"
+      },
+      {
+        "start": 84.844,
+        "end": 84.938,
+        "text": "voy"
+      },
+      {
+        "start": 84.938,
+        "end": 85.031,
+        "text": "a"
+      }
+    ]
+  },
+  {
+    "start": 85,
+    "end": 90,
+    "time": "01:25-01:30",
+    "text": "jugar Yo voy a jugar Yo voy a jugar Yo voy a jugar Cuando soy la canción me alegria mi acompañamiento.",
+    "context": "Yo voy a jugar Yo voy a jugar Yo voy a jugar Yo voy a jugar Yo voy a jugar Yo voy a jugar Cuando soy la canción me alegria mi acompañamiento.",
+    "words": [
+      {
+        "start": 85.031,
+        "end": 85.125,
+        "text": "jugar"
+      },
+      {
+        "start": 85.125,
+        "end": 85.219,
+        "text": "Yo"
+      },
+      {
+        "start": 85.219,
+        "end": 85.313,
+        "text": "voy"
+      },
+      {
+        "start": 85.313,
+        "end": 85.406,
+        "text": "a"
+      },
+      {
+        "start": 85.406,
+        "end": 85.5,
+        "text": "jugar"
+      },
+      {
+        "start": 85.5,
+        "end": 85.594,
+        "text": "Yo"
+      },
+      {
+        "start": 85.594,
+        "end": 85.688,
+        "text": "voy"
+      },
+      {
+        "start": 85.688,
+        "end": 85.781,
+        "text": "a"
+      },
+      {
+        "start": 85.781,
+        "end": 85.875,
+        "text": "jugar"
+      },
+      {
+        "start": 85.875,
+        "end": 85.969,
+        "text": "Yo"
+      },
+      {
+        "start": 85.969,
+        "end": 86.063,
+        "text": "voy"
+      },
+      {
+        "start": 86.063,
+        "end": 86.156,
+        "text": "a"
+      },
+      {
+        "start": 86.156,
+        "end": 86.25,
+        "text": "jugar"
+      },
+      {
+        "start": 86.25,
+        "end": 86.344,
+        "text": "Cuando"
+      },
+      {
+        "start": 86.344,
+        "end": 86.438,
+        "text": "soy"
+      },
+      {
+        "start": 86.438,
+        "end": 86.531,
+        "text": "la"
+      },
+      {
+        "start": 86.531,
+        "end": 86.625,
+        "text": "canción"
+      },
+      {
+        "start": 86.625,
+        "end": 86.719,
+        "text": "me"
+      },
+      {
+        "start": 86.719,
+        "end": 86.813,
+        "text": "alegria"
+      },
+      {
+        "start": 86.813,
+        "end": 86.906,
+        "text": "mi"
+      },
+      {
+        "start": 86.906,
+        "end": 87,
+        "text": "acompañamiento."
+      }
+    ]
+  },
+  {
+    "start": 90,
+    "end": 95,
+    "time": "01:30-01:35",
+    "text": "",
+    "context": "",
+    "words": []
+  },
+  {
+    "start": 95,
+    "end": 100,
+    "time": "01:35-01:40",
+    "text": "",
+    "context": "",
+    "words": []
+  },
+  {
+    "start": 100,
+    "end": 105,
+    "time": "01:40-01:45",
+    "text": "",
+    "context": "",
+    "words": []
+  },
+  {
+    "start": 105,
+    "end": 110,
+    "time": "01:45-01:50",
+    "text": "",
+    "context": "",
+    "words": []
+  },
+  {
+    "start": 110,
+    "end": 115,
+    "time": "01:50-01:55",
+    "text": "",
+    "context": "",
+    "words": []
+  },
+  {
+    "start": 115,
+    "end": 120,
+    "time": "01:55-02:00",
+    "text": "",
+    "context": "",
+    "words": []
+  },
+  {
+    "start": 120,
+    "end": 125,
+    "time": "02:00-02:05",
+    "text": "",
+    "context": "",
+    "words": []
+  },
+  {
+    "start": 125,
+    "end": 130,
+    "time": "02:05-02:10",
+    "text": "",
+    "context": "",
+    "words": []
+  },
+  {
+    "start": 130,
+    "end": 134.96,
+    "time": "02:10-02:14",
+    "text": "",
+    "context": "♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ ♪ [Música]",
+    "words": []
+  }
+]

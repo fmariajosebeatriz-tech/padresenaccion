@@ -1,0 +1,1769 @@
+{
+  "project": "Videos/Dinocho_y_las_Banderas_del_Mundo",
+  "metadataPath": "Videos\\Dinocho_y_las_Banderas_del_Mundo\\03_assets\\image_scene_metadata.json",
+  "intervalsPath": "Videos\\Dinocho_y_las_Banderas_del_Mundo\\01_documentos\\audio_analysis_local\\letra_por_intervalos.json",
+  "generatedAt": "2026-06-06T16:57:20.762Z",
+  "matches": [
+    {
+      "start": 0,
+      "end": 7,
+      "time": "00:00-00:07",
+      "transcript": "Mi noche miraba en heras ¿Cuántas hay",
+      "context": "Mi noche miraba en heras / ¿Cuántas hay para aprender?",
+      "matches": [
+        {
+          "id": "IMG001",
+          "path": "03_assets/imagenes_16x9/01_feria_en_el_jardin.png",
+          "score": 25,
+          "reasons": [
+            "cuantas",
+            "hay",
+            "aprender",
+            "mira",
+            "para"
+          ],
+          "sceneDescription": "Dinocho llega a una feria cultural dentro del jardín y mira banderines de colores.",
+          "narrativeMoment": "Intro: Dinocho mira banderas, ¡cuántas hay para aprender!"
+        },
+        {
+          "id": "IMG002",
+          "path": "03_assets/imagenes_16x9/02_cuantas_hay_para_aprender.png",
+          "score": 21,
+          "reasons": [
+            "cuantas",
+            "hay",
+            "aprender",
+            "para"
+          ],
+          "sceneDescription": "Dinocho abre los ojos al ver muchas banderas y un globo terráqueo.",
+          "narrativeMoment": "Intro: ¿Cuántas hay para aprender?"
+        },
+        {
+          "id": "IMG030",
+          "path": "03_assets/imagenes_16x9/30_sudafrica_australia.png",
+          "score": 8,
+          "reasons": [
+            "aprender"
+          ],
+          "sceneDescription": "Dos tarjetas verificadas: Sudáfrica y Australia con Dinocho celebrando.",
+          "narrativeMoment": "Coro final: Sudáfrica, Australia quiero aprender."
+        },
+        {
+          "id": "IMG008",
+          "path": "03_assets/imagenes_16x9/08_argentina_celeste_blanco_sol.png",
+          "score": 4,
+          "reasons": [
+            "para"
+          ],
+          "sceneDescription": "Dinocho señala la bandera de Argentina en una mesa de exploración.",
+          "narrativeMoment": "Países 1: Argentina tiene cielo, blanco y sol para mirar."
+        },
+        {
+          "id": "IMG012",
+          "path": "03_assets/imagenes_16x9/12_no_es_carrera_ni_concurso.png",
+          "score": 1,
+          "reasons": [
+            "aprender"
+          ],
+          "sceneDescription": "La maestra retira un cronómetro y muestra una ronda tranquila, sin competir.",
+          "narrativeMoment": "Valor: No es carrera, no es concurso, nadie tiene que ganar."
+        }
+      ]
+    },
+    {
+      "start": 7,
+      "end": 14,
+      "time": "00:07-00:14",
+      "transcript": "para aprender? La maestra y se",
+      "context": "¿Cuántas hay para aprender? / La maestra y se suele",
+      "matches": [
+        {
+          "id": "IMG001",
+          "path": "03_assets/imagenes_16x9/01_feria_en_el_jardin.png",
+          "score": 21,
+          "reasons": [
+            "aprender",
+            "cuantas",
+            "hay",
+            "para"
+          ],
+          "sceneDescription": "Dinocho llega a una feria cultural dentro del jardín y mira banderines de colores.",
+          "narrativeMoment": "Intro: Dinocho mira banderas, ¡cuántas hay para aprender!"
+        },
+        {
+          "id": "IMG002",
+          "path": "03_assets/imagenes_16x9/02_cuantas_hay_para_aprender.png",
+          "score": 21,
+          "reasons": [
+            "aprender",
+            "cuantas",
+            "hay",
+            "para"
+          ],
+          "sceneDescription": "Dinocho abre los ojos al ver muchas banderas y un globo terráqueo.",
+          "narrativeMoment": "Intro: ¿Cuántas hay para aprender?"
+        },
+        {
+          "id": "IMG003",
+          "path": "03_assets/imagenes_16x9/03_maestra_acompana.png",
+          "score": 10,
+          "reasons": [
+            "maestra"
+          ],
+          "sceneDescription": "La maestra se agacha a su altura y lo acompaña con una sonrisa.",
+          "narrativeMoment": "Intro: La maestra dice suave..."
+        },
+        {
+          "id": "IMG030",
+          "path": "03_assets/imagenes_16x9/30_sudafrica_australia.png",
+          "score": 8,
+          "reasons": [
+            "aprender"
+          ],
+          "sceneDescription": "Dos tarjetas verificadas: Sudáfrica y Australia con Dinocho celebrando.",
+          "narrativeMoment": "Coro final: Sudáfrica, Australia quiero aprender."
+        },
+        {
+          "id": "IMG008",
+          "path": "03_assets/imagenes_16x9/08_argentina_celeste_blanco_sol.png",
+          "score": 4,
+          "reasons": [
+            "para"
+          ],
+          "sceneDescription": "Dinocho señala la bandera de Argentina en una mesa de exploración.",
+          "narrativeMoment": "Países 1: Argentina tiene cielo, blanco y sol para mirar."
+        }
+      ]
+    },
+    {
+      "start": 14,
+      "end": 21,
+      "time": "00:14-00:21",
+      "transcript": "suele Vamos una por vez Mira, pregunto",
+      "context": "La maestra y se suele / Vamos una por vez / Mira, pregunto saludo",
+      "matches": [
+        {
+          "id": "IMG005",
+          "path": "03_assets/imagenes_16x9/05_miro_pregunto_saludo.png",
+          "score": 18,
+          "reasons": [
+            "pregunto",
+            "saludo"
+          ],
+          "sceneDescription": "Dinocho practica la herramienta: mirar, levantar la mano y saludar.",
+          "narrativeMoment": "Hook: Miro, pregunto, saludo."
+        },
+        {
+          "id": "IMG014",
+          "path": "03_assets/imagenes_16x9/14_coro_miro_pregunto_saludo.png",
+          "score": 18,
+          "reasons": [
+            "pregunto",
+            "saludo"
+          ],
+          "sceneDescription": "Dinocho repite la herramienta con tres gestos grandes y claros.",
+          "narrativeMoment": "Coro: Miro, pregunto, saludo, hola, hola, mundo."
+        },
+        {
+          "id": "IMG022",
+          "path": "03_assets/imagenes_16x9/22_coro_ronda_del_mundo.png",
+          "score": 16,
+          "reasons": [
+            "pregunto",
+            "saludo"
+          ],
+          "sceneDescription": "Todos hacen una ronda alrededor de un globo grande con banderas verificadas pequeñas.",
+          "narrativeMoment": "Coro: Miro, pregunto, saludo, aprendo y canto junto."
+        },
+        {
+          "id": "IMG027",
+          "path": "03_assets/imagenes_16x9/27_coro_final_hola_mundo.png",
+          "score": 16,
+          "reasons": [
+            "pregunto",
+            "saludo"
+          ],
+          "sceneDescription": "Gran coro final: banderas ondean arriba y Dinocho baila sin ropa ni accesorios.",
+          "narrativeMoment": "Coro final: Miro, pregunto, saludo, hola, hola, mundo."
+        },
+        {
+          "id": "IMG004",
+          "path": "03_assets/imagenes_16x9/04_vamos_una_por_vez.png",
+          "score": 12,
+          "reasons": [
+            "vamos",
+            "vez",
+            "pregunto",
+            "maestra",
+            "saludo"
+          ],
+          "sceneDescription": "La maestra muestra tres tarjetas de colores para enseñar paso a paso.",
+          "narrativeMoment": "Intro: \"Vamos una por vez\"."
+        }
+      ]
+    },
+    {
+      "start": 21,
+      "end": 28,
+      "time": "00:21-00:28",
+      "transcript": "saludo Hola, hola, hola, hola ¡Presisto! ¡Presisto! ¡Presisto! ¡Presisto!",
+      "context": "Mira, pregunto saludo / Hola, hola, hola, hola ¡Presisto! ¡Presisto! ¡Presisto! / ¡Presisto!",
+      "matches": [
+        {
+          "id": "IMG014",
+          "path": "03_assets/imagenes_16x9/14_coro_miro_pregunto_saludo.png",
+          "score": 34,
+          "reasons": [
+            "saludo",
+            "hola",
+            "pregunto"
+          ],
+          "sceneDescription": "Dinocho repite la herramienta con tres gestos grandes y claros.",
+          "narrativeMoment": "Coro: Miro, pregunto, saludo, hola, hola, mundo."
+        },
+        {
+          "id": "IMG027",
+          "path": "03_assets/imagenes_16x9/27_coro_final_hola_mundo.png",
+          "score": 32,
+          "reasons": [
+            "saludo",
+            "hola",
+            "pregunto"
+          ],
+          "sceneDescription": "Gran coro final: banderas ondean arriba y Dinocho baila sin ropa ni accesorios.",
+          "narrativeMoment": "Coro final: Miro, pregunto, saludo, hola, hola, mundo."
+        },
+        {
+          "id": "IMG005",
+          "path": "03_assets/imagenes_16x9/05_miro_pregunto_saludo.png",
+          "score": 18,
+          "reasons": [
+            "saludo",
+            "pregunto"
+          ],
+          "sceneDescription": "Dinocho practica la herramienta: mirar, levantar la mano y saludar.",
+          "narrativeMoment": "Hook: Miro, pregunto, saludo."
+        },
+        {
+          "id": "IMG006",
+          "path": "03_assets/imagenes_16x9/06_hola_hola_mundo.png",
+          "score": 16,
+          "reasons": [
+            "hola"
+          ],
+          "sceneDescription": "Dinocho y dos niños saludan alrededor del globo con banderines seguros.",
+          "narrativeMoment": "Hook: Hola, hola, mundo."
+        },
+        {
+          "id": "IMG022",
+          "path": "03_assets/imagenes_16x9/22_coro_ronda_del_mundo.png",
+          "score": 16,
+          "reasons": [
+            "saludo",
+            "pregunto"
+          ],
+          "sceneDescription": "Todos hacen una ronda alrededor de un globo grande con banderas verificadas pequeñas.",
+          "narrativeMoment": "Coro: Miro, pregunto, saludo, aprendo y canto junto."
+        }
+      ]
+    },
+    {
+      "start": 28,
+      "end": 35,
+      "time": "00:28-00:35",
+      "transcript": "¡Presisto! ¡Presisto! ¡Presisto! ¡Presisto!",
+      "context": "¡Presisto! / ¡Presisto! / ¡Presisto! / ¡Presisto!",
+      "matches": []
+    },
+    {
+      "start": 35,
+      "end": 42,
+      "time": "00:35-00:42",
+      "transcript": "¡Presisto! ¡Presisto! ¡Presisto!",
+      "context": "¡Presisto! / ¡Presisto! / ¡Presisto! / ¡Presisto!",
+      "matches": []
+    },
+    {
+      "start": 42,
+      "end": 49,
+      "time": "00:42-00:49",
+      "transcript": "¡Presisto! ¡Presisto! ¡Presisto! ¡Presisto! Para mirar México 3.0 y un escudo especial. Brasil tiene vero de grande. Amarillo y",
+      "context": "¡Presisto! / ¡Presisto! ¡Presisto! ¡Presisto! Para mirar México 3.0 y un escudo especial. / Brasil tiene vero de grande. / Amarillo y azul también.",
+      "matches": [
+        {
+          "id": "IMG010",
+          "path": "03_assets/imagenes_16x9/10_brasil_verde_amarillo_azul.png",
+          "score": 61,
+          "reasons": [
+            "brasil",
+            "tiene",
+            "grande",
+            "amarillo",
+            "azul",
+            "tambien"
+          ],
+          "sceneDescription": "Dinocho compara verde, amarillo y azul junto a la bandera de Brasil.",
+          "narrativeMoment": "Países 1: Brasil tiene verde grande, amarillo y azul también."
+        },
+        {
+          "id": "IMG028",
+          "path": "03_assets/imagenes_16x9/28_argentina_mexico_brasil.png",
+          "score": 38,
+          "reasons": [
+            "mexico",
+            "brasil"
+          ],
+          "sceneDescription": "Tres tarjetas verificadas: Argentina, México y Brasil, bien legibles.",
+          "narrativeMoment": "Coro final: Argentina, México, Brasil."
+        },
+        {
+          "id": "IMG009",
+          "path": "03_assets/imagenes_16x9/09_mexico_tres_colores_escudo.png",
+          "score": 36,
+          "reasons": [
+            "mexico",
+            "escudo",
+            "especial"
+          ],
+          "sceneDescription": "Dinocho observa la bandera de México con respeto, sin tocar el escudo.",
+          "narrativeMoment": "Países 1: México trae tres colores y un escudo especial."
+        },
+        {
+          "id": "IMG022",
+          "path": "03_assets/imagenes_16x9/22_coro_ronda_del_mundo.png",
+          "score": 21,
+          "reasons": [
+            "mexico",
+            "brasil",
+            "grande"
+          ],
+          "sceneDescription": "Todos hacen una ronda alrededor de un globo grande con banderas verificadas pequeñas.",
+          "narrativeMoment": "Coro: Miro, pregunto, saludo, aprendo y canto junto."
+        },
+        {
+          "id": "IMG008",
+          "path": "03_assets/imagenes_16x9/08_argentina_celeste_blanco_sol.png",
+          "score": 20,
+          "reasons": [
+            "mirar",
+            "tiene",
+            "para"
+          ],
+          "sceneDescription": "Dinocho señala la bandera de Argentina en una mesa de exploración.",
+          "narrativeMoment": "Países 1: Argentina tiene cielo, blanco y sol para mirar."
+        }
+      ]
+    },
+    {
+      "start": 49,
+      "end": 56,
+      "time": "00:49-00:56",
+      "transcript": "azul también. ¡Nadamos trao una obra! Roja roja la puedes ver. Nos carrerá",
+      "context": "Amarillo y azul también. / ¡Nadamos trao una obra! / Roja roja la puedes ver. / Nos carrerá nuestro curso.",
+      "matches": [
+        {
+          "id": "IMG010",
+          "path": "03_assets/imagenes_16x9/10_brasil_verde_amarillo_azul.png",
+          "score": 26,
+          "reasons": [
+            "azul",
+            "tambien",
+            "amarillo"
+          ],
+          "sceneDescription": "Dinocho compara verde, amarillo y azul junto a la bandera de Brasil.",
+          "narrativeMoment": "Países 1: Brasil tiene verde grande, amarillo y azul también."
+        },
+        {
+          "id": "IMG011",
+          "path": "03_assets/imagenes_16x9/11_canada_hoja_roja.png",
+          "score": 9,
+          "reasons": [
+            "roja"
+          ],
+          "sceneDescription": "La bandera de Canadá aparece clara con una hoja roja grande.",
+          "narrativeMoment": "Países 1: Canadá muestra una hoja roja."
+        },
+        {
+          "id": "IMG012",
+          "path": "03_assets/imagenes_16x9/12_no_es_carrera_ni_concurso.png",
+          "score": 9,
+          "reasons": [
+            "carrera"
+          ],
+          "sceneDescription": "La maestra retira un cronómetro y muestra una ronda tranquila, sin competir.",
+          "narrativeMoment": "Valor: No es carrera, no es concurso, nadie tiene que ganar."
+        },
+        {
+          "id": "IMG016",
+          "path": "03_assets/imagenes_16x9/16_espana_y_japon.png",
+          "score": 8,
+          "reasons": [
+            "amarillo"
+          ],
+          "sceneDescription": "Dinocho mira dos tarjetas: España y Japón, con sus banderas reales.",
+          "narrativeMoment": "Países 2: España rojo y amarillo; Japón tiene un círculo rojo."
+        },
+        {
+          "id": "IMG017",
+          "path": "03_assets/imagenes_16x9/17_india_y_sudafrica.png",
+          "score": 8,
+          "reasons": [
+            "azul"
+          ],
+          "sceneDescription": "Dinocho y la maestra observan banderas de India y Sudáfrica.",
+          "narrativeMoment": "Países 2: India tiene tres franjas y rueda azul; Sudáfrica muchos colores."
+        }
+      ]
+    },
+    {
+      "start": 56,
+      "end": 63,
+      "time": "00:56-01:03",
+      "transcript": "nuestro curso. La gente tiene que ganar cada hombre. ¡Nos veran el bien! Un",
+      "context": "Nos carrerá nuestro curso. / La gente tiene que ganar cada hombre. / ¡Nos veran el bien! / Un historia quiere contar",
+      "matches": [
+        {
+          "id": "IMG013",
+          "path": "03_assets/imagenes_16x9/13_cada_bandera_cuenta_historia.png",
+          "score": 32,
+          "reasons": [
+            "cada",
+            "historia",
+            "quiere",
+            "contar"
+          ],
+          "sceneDescription": "Banderas ondean como cuentos visuales alrededor de una biblioteca infantil.",
+          "narrativeMoment": "Valor: Cada bandera en el viento una historia quiere contar."
+        },
+        {
+          "id": "IMG012",
+          "path": "03_assets/imagenes_16x9/12_no_es_carrera_ni_concurso.png",
+          "score": 25,
+          "reasons": [
+            "tiene",
+            "ganar",
+            "carrera"
+          ],
+          "sceneDescription": "La maestra retira un cronómetro y muestra una ronda tranquila, sin competir.",
+          "narrativeMoment": "Valor: No es carrera, no es concurso, nadie tiene que ganar."
+        },
+        {
+          "id": "IMG008",
+          "path": "03_assets/imagenes_16x9/08_argentina_celeste_blanco_sol.png",
+          "score": 8,
+          "reasons": [
+            "tiene"
+          ],
+          "sceneDescription": "Dinocho señala la bandera de Argentina en una mesa de exploración.",
+          "narrativeMoment": "Países 1: Argentina tiene cielo, blanco y sol para mirar."
+        },
+        {
+          "id": "IMG010",
+          "path": "03_assets/imagenes_16x9/10_brasil_verde_amarillo_azul.png",
+          "score": 8,
+          "reasons": [
+            "tiene"
+          ],
+          "sceneDescription": "Dinocho compara verde, amarillo y azul junto a la bandera de Brasil.",
+          "narrativeMoment": "Países 1: Brasil tiene verde grande, amarillo y azul también."
+        },
+        {
+          "id": "IMG016",
+          "path": "03_assets/imagenes_16x9/16_espana_y_japon.png",
+          "score": 8,
+          "reasons": [
+            "tiene"
+          ],
+          "sceneDescription": "Dinocho mira dos tarjetas: España y Japón, con sus banderas reales.",
+          "narrativeMoment": "Países 2: España rojo y amarillo; Japón tiene un círculo rojo."
+        }
+      ]
+    },
+    {
+      "start": 63,
+      "end": 70,
+      "time": "01:03-01:10",
+      "transcript": "historia quiere contar Mira, preguntas al mundo",
+      "context": "Un historia quiere contar / Mira, preguntas al mundo",
+      "matches": [
+        {
+          "id": "IMG013",
+          "path": "03_assets/imagenes_16x9/13_cada_bandera_cuenta_historia.png",
+          "score": 24,
+          "reasons": [
+            "historia",
+            "quiere",
+            "contar"
+          ],
+          "sceneDescription": "Banderas ondean como cuentos visuales alrededor de una biblioteca infantil.",
+          "narrativeMoment": "Valor: Cada bandera en el viento una historia quiere contar."
+        },
+        {
+          "id": "IMG001",
+          "path": "03_assets/imagenes_16x9/01_feria_en_el_jardin.png",
+          "score": 10,
+          "reasons": [
+            "mira"
+          ],
+          "sceneDescription": "Dinocho llega a una feria cultural dentro del jardín y mira banderines de colores.",
+          "narrativeMoment": "Intro: Dinocho mira banderas, ¡cuántas hay para aprender!"
+        },
+        {
+          "id": "IMG031",
+          "path": "03_assets/imagenes_16x9/31_saludo_al_mundo.png",
+          "score": 10,
+          "reasons": [
+            "mundo"
+          ],
+          "sceneDescription": "Dinocho saluda al mundo con brillo suave, listo para el outro del canal.",
+          "narrativeMoment": "Outro: Con respeto y alegría, el mundo puedo saludar."
+        },
+        {
+          "id": "IMG006",
+          "path": "03_assets/imagenes_16x9/06_hola_hola_mundo.png",
+          "score": 8,
+          "reasons": [
+            "mundo"
+          ],
+          "sceneDescription": "Dinocho y dos niños saludan alrededor del globo con banderines seguros.",
+          "narrativeMoment": "Hook: Hola, hola, mundo."
+        },
+        {
+          "id": "IMG014",
+          "path": "03_assets/imagenes_16x9/14_coro_miro_pregunto_saludo.png",
+          "score": 8,
+          "reasons": [
+            "mundo"
+          ],
+          "sceneDescription": "Dinocho repite la herramienta con tres gestos grandes y claros.",
+          "narrativeMoment": "Coro: Miro, pregunto, saludo, hola, hola, mundo."
+        }
+      ]
+    },
+    {
+      "start": 70,
+      "end": 77,
+      "time": "01:10-01:17",
+      "transcript": "Hola, hola Hola, hola Hola, hola Hola, hola Mira,",
+      "context": "Hola, hola / Hola, hola / Hola, hola / Hola, hola / Mira, pregunta saludo",
+      "matches": [
+        {
+          "id": "IMG014",
+          "path": "03_assets/imagenes_16x9/14_coro_miro_pregunto_saludo.png",
+          "score": 25,
+          "reasons": [
+            "hola",
+            "saludo"
+          ],
+          "sceneDescription": "Dinocho repite la herramienta con tres gestos grandes y claros.",
+          "narrativeMoment": "Coro: Miro, pregunto, saludo, hola, hola, mundo."
+        },
+        {
+          "id": "IMG027",
+          "path": "03_assets/imagenes_16x9/27_coro_final_hola_mundo.png",
+          "score": 24,
+          "reasons": [
+            "hola",
+            "saludo"
+          ],
+          "sceneDescription": "Gran coro final: banderas ondean arriba y Dinocho baila sin ropa ni accesorios.",
+          "narrativeMoment": "Coro final: Miro, pregunto, saludo, hola, hola, mundo."
+        },
+        {
+          "id": "IMG006",
+          "path": "03_assets/imagenes_16x9/06_hola_hola_mundo.png",
+          "score": 16,
+          "reasons": [
+            "hola"
+          ],
+          "sceneDescription": "Dinocho y dos niños saludan alrededor del globo con banderines seguros.",
+          "narrativeMoment": "Hook: Hola, hola, mundo."
+        },
+        {
+          "id": "IMG001",
+          "path": "03_assets/imagenes_16x9/01_feria_en_el_jardin.png",
+          "score": 10,
+          "reasons": [
+            "mira"
+          ],
+          "sceneDescription": "Dinocho llega a una feria cultural dentro del jardín y mira banderines de colores.",
+          "narrativeMoment": "Intro: Dinocho mira banderas, ¡cuántas hay para aprender!"
+        },
+        {
+          "id": "IMG005",
+          "path": "03_assets/imagenes_16x9/05_miro_pregunto_saludo.png",
+          "score": 9,
+          "reasons": [
+            "saludo"
+          ],
+          "sceneDescription": "Dinocho practica la herramienta: mirar, levantar la mano y saludar.",
+          "narrativeMoment": "Hook: Miro, pregunto, saludo."
+        }
+      ]
+    },
+    {
+      "start": 77,
+      "end": 84,
+      "time": "01:17-01:24",
+      "transcript": "pregunta saludo Aprenden que tanto junto Con el error para el color Hola, oh, oh, oh, oh, oh,",
+      "context": "Mira, pregunta saludo / Aprenden que tanto junto / Con el error para el color Hola, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh Pero yo no puedo decir que no hay que ir a mi vida. Yo no puedo decir que no hay que ir a mi vida.",
+      "matches": [
+        {
+          "id": "IMG014",
+          "path": "03_assets/imagenes_16x9/14_coro_miro_pregunto_saludo.png",
+          "score": 25,
+          "reasons": [
+            "saludo",
+            "hola"
+          ],
+          "sceneDescription": "Dinocho repite la herramienta con tres gestos grandes y claros.",
+          "narrativeMoment": "Coro: Miro, pregunto, saludo, hola, hola, mundo."
+        },
+        {
+          "id": "IMG027",
+          "path": "03_assets/imagenes_16x9/27_coro_final_hola_mundo.png",
+          "score": 24,
+          "reasons": [
+            "saludo",
+            "hola"
+          ],
+          "sceneDescription": "Gran coro final: banderas ondean arriba y Dinocho baila sin ropa ni accesorios.",
+          "narrativeMoment": "Coro final: Miro, pregunto, saludo, hola, hola, mundo."
+        },
+        {
+          "id": "IMG006",
+          "path": "03_assets/imagenes_16x9/06_hola_hola_mundo.png",
+          "score": 16,
+          "reasons": [
+            "hola"
+          ],
+          "sceneDescription": "Dinocho y dos niños saludan alrededor del globo con banderines seguros.",
+          "narrativeMoment": "Hook: Hola, hola, mundo."
+        },
+        {
+          "id": "IMG015",
+          "path": "03_assets/imagenes_16x9/15_color_por_color_forma_por_forma.png",
+          "score": 16,
+          "reasons": [
+            "color"
+          ],
+          "sceneDescription": "Mesa educativa con círculos, franjas, estrellas, hojas y soles de juguete.",
+          "narrativeMoment": "Coro: Color por color, forma por forma."
+        },
+        {
+          "id": "IMG022",
+          "path": "03_assets/imagenes_16x9/22_coro_ronda_del_mundo.png",
+          "score": 16,
+          "reasons": [
+            "saludo",
+            "junto"
+          ],
+          "sceneDescription": "Todos hacen una ronda alrededor de un globo grande con banderas verificadas pequeñas.",
+          "narrativeMoment": "Coro: Miro, pregunto, saludo, aprendo y canto junto."
+        }
+      ]
+    },
+    {
+      "start": 84,
+      "end": 91,
+      "time": "01:24-01:31",
+      "transcript": "oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh,",
+      "context": "Con el error para el color Hola, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh Pero yo no puedo decir que no hay que ir a mi vida. Yo no puedo decir que no hay que ir a mi vida.",
+      "matches": [
+        {
+          "id": "IMG006",
+          "path": "03_assets/imagenes_16x9/06_hola_hola_mundo.png",
+          "score": 16,
+          "reasons": [
+            "hola"
+          ],
+          "sceneDescription": "Dinocho y dos niños saludan alrededor del globo con banderines seguros.",
+          "narrativeMoment": "Hook: Hola, hola, mundo."
+        },
+        {
+          "id": "IMG014",
+          "path": "03_assets/imagenes_16x9/14_coro_miro_pregunto_saludo.png",
+          "score": 16,
+          "reasons": [
+            "hola"
+          ],
+          "sceneDescription": "Dinocho repite la herramienta con tres gestos grandes y claros.",
+          "narrativeMoment": "Coro: Miro, pregunto, saludo, hola, hola, mundo."
+        },
+        {
+          "id": "IMG015",
+          "path": "03_assets/imagenes_16x9/15_color_por_color_forma_por_forma.png",
+          "score": 16,
+          "reasons": [
+            "color"
+          ],
+          "sceneDescription": "Mesa educativa con círculos, franjas, estrellas, hojas y soles de juguete.",
+          "narrativeMoment": "Coro: Color por color, forma por forma."
+        },
+        {
+          "id": "IMG027",
+          "path": "03_assets/imagenes_16x9/27_coro_final_hola_mundo.png",
+          "score": 16,
+          "reasons": [
+            "hola"
+          ],
+          "sceneDescription": "Gran coro final: banderas ondean arriba y Dinocho baila sin ropa ni accesorios.",
+          "narrativeMoment": "Coro final: Miro, pregunto, saludo, hola, hola, mundo."
+        },
+        {
+          "id": "IMG020",
+          "path": "03_assets/imagenes_16x9/20_no_sabe_todas_pero_empieza.png",
+          "score": 8,
+          "reasons": [
+            "pero"
+          ],
+          "sceneDescription": "Dinocho sostiene un cuaderno con dibujos de formas, acompañado por la maestra.",
+          "narrativeMoment": "Aprendizaje: Dinocho no sabe todas, pero ya sabe empezar."
+        }
+      ]
+    },
+    {
+      "start": 91,
+      "end": 98,
+      "time": "01:31-01:38",
+      "transcript": "oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh,",
+      "context": "Con el error para el color Hola, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh Pero yo no puedo decir que no hay que ir a mi vida. Yo no puedo decir que no hay que ir a mi vida.",
+      "matches": [
+        {
+          "id": "IMG006",
+          "path": "03_assets/imagenes_16x9/06_hola_hola_mundo.png",
+          "score": 16,
+          "reasons": [
+            "hola"
+          ],
+          "sceneDescription": "Dinocho y dos niños saludan alrededor del globo con banderines seguros.",
+          "narrativeMoment": "Hook: Hola, hola, mundo."
+        },
+        {
+          "id": "IMG014",
+          "path": "03_assets/imagenes_16x9/14_coro_miro_pregunto_saludo.png",
+          "score": 16,
+          "reasons": [
+            "hola"
+          ],
+          "sceneDescription": "Dinocho repite la herramienta con tres gestos grandes y claros.",
+          "narrativeMoment": "Coro: Miro, pregunto, saludo, hola, hola, mundo."
+        },
+        {
+          "id": "IMG015",
+          "path": "03_assets/imagenes_16x9/15_color_por_color_forma_por_forma.png",
+          "score": 16,
+          "reasons": [
+            "color"
+          ],
+          "sceneDescription": "Mesa educativa con círculos, franjas, estrellas, hojas y soles de juguete.",
+          "narrativeMoment": "Coro: Color por color, forma por forma."
+        },
+        {
+          "id": "IMG027",
+          "path": "03_assets/imagenes_16x9/27_coro_final_hola_mundo.png",
+          "score": 16,
+          "reasons": [
+            "hola"
+          ],
+          "sceneDescription": "Gran coro final: banderas ondean arriba y Dinocho baila sin ropa ni accesorios.",
+          "narrativeMoment": "Coro final: Miro, pregunto, saludo, hola, hola, mundo."
+        },
+        {
+          "id": "IMG020",
+          "path": "03_assets/imagenes_16x9/20_no_sabe_todas_pero_empieza.png",
+          "score": 8,
+          "reasons": [
+            "pero"
+          ],
+          "sceneDescription": "Dinocho sostiene un cuaderno con dibujos de formas, acompañado por la maestra.",
+          "narrativeMoment": "Aprendizaje: Dinocho no sabe todas, pero ya sabe empezar."
+        }
+      ]
+    },
+    {
+      "start": 98,
+      "end": 105,
+      "time": "01:38-01:45",
+      "transcript": "oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh Pero yo no puedo decir que no hay que ir a mi vida. Yo no puedo decir que no hay que ir a mi vida.",
+      "context": "Con el error para el color Hola, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh Pero yo no puedo decir que no hay que ir a mi vida. Yo no puedo decir que no hay que ir a mi vida.",
+      "matches": [
+        {
+          "id": "IMG006",
+          "path": "03_assets/imagenes_16x9/06_hola_hola_mundo.png",
+          "score": 16,
+          "reasons": [
+            "hola"
+          ],
+          "sceneDescription": "Dinocho y dos niños saludan alrededor del globo con banderines seguros.",
+          "narrativeMoment": "Hook: Hola, hola, mundo."
+        },
+        {
+          "id": "IMG014",
+          "path": "03_assets/imagenes_16x9/14_coro_miro_pregunto_saludo.png",
+          "score": 16,
+          "reasons": [
+            "hola"
+          ],
+          "sceneDescription": "Dinocho repite la herramienta con tres gestos grandes y claros.",
+          "narrativeMoment": "Coro: Miro, pregunto, saludo, hola, hola, mundo."
+        },
+        {
+          "id": "IMG015",
+          "path": "03_assets/imagenes_16x9/15_color_por_color_forma_por_forma.png",
+          "score": 16,
+          "reasons": [
+            "color"
+          ],
+          "sceneDescription": "Mesa educativa con círculos, franjas, estrellas, hojas y soles de juguete.",
+          "narrativeMoment": "Coro: Color por color, forma por forma."
+        },
+        {
+          "id": "IMG027",
+          "path": "03_assets/imagenes_16x9/27_coro_final_hola_mundo.png",
+          "score": 16,
+          "reasons": [
+            "hola"
+          ],
+          "sceneDescription": "Gran coro final: banderas ondean arriba y Dinocho baila sin ropa ni accesorios.",
+          "narrativeMoment": "Coro final: Miro, pregunto, saludo, hola, hola, mundo."
+        },
+        {
+          "id": "IMG020",
+          "path": "03_assets/imagenes_16x9/20_no_sabe_todas_pero_empieza.png",
+          "score": 8,
+          "reasons": [
+            "pero"
+          ],
+          "sceneDescription": "Dinocho sostiene un cuaderno con dibujos de formas, acompañado por la maestra.",
+          "narrativeMoment": "Aprendizaje: Dinocho no sabe todas, pero ya sabe empezar."
+        }
+      ]
+    },
+    {
+      "start": 105,
+      "end": 112,
+      "time": "01:45-01:52",
+      "transcript": "Yo no puedo decir que no hay que ir a mi vida. Yo no puedo decir que no hay que ir a mi vida. Yo no puedo decir que no hay que ir a mi vida.",
+      "context": "Yo no puedo decir que no hay que ir a mi vida. / Yo no puedo decir que no hay que ir a mi vida. / Yo no puedo decir que no hay que ir a mi vida.",
+      "matches": [
+        {
+          "id": "IMG024",
+          "path": "03_assets/imagenes_16x9/24_estrellas_circulos_colores.png",
+          "score": 8,
+          "reasons": [
+            "puedo"
+          ],
+          "sceneDescription": "Estrellas y círculos flotan como materiales de clase, con Dinocho preguntando.",
+          "narrativeMoment": "Puente: Estrellas, círculos y colores, todo puedo preguntar."
+        },
+        {
+          "id": "IMG026",
+          "path": "03_assets/imagenes_16x9/26_respeto_y_amigos.png",
+          "score": 8,
+          "reasons": [
+            "puedo"
+          ],
+          "sceneDescription": "Dinocho saluda con respeto a un niño que trae una banderita familiar.",
+          "narrativeMoment": "Puente: Si respeto lo que miro, un amigo puedo hacer."
+        },
+        {
+          "id": "IMG031",
+          "path": "03_assets/imagenes_16x9/31_saludo_al_mundo.png",
+          "score": 8,
+          "reasons": [
+            "puedo"
+          ],
+          "sceneDescription": "Dinocho saluda al mundo con brillo suave, listo para el outro del canal.",
+          "narrativeMoment": "Outro: Con respeto y alegría, el mundo puedo saludar."
+        },
+        {
+          "id": "IMG001",
+          "path": "03_assets/imagenes_16x9/01_feria_en_el_jardin.png",
+          "score": 1,
+          "reasons": [
+            "hay"
+          ],
+          "sceneDescription": "Dinocho llega a una feria cultural dentro del jardín y mira banderines de colores.",
+          "narrativeMoment": "Intro: Dinocho mira banderas, ¡cuántas hay para aprender!"
+        },
+        {
+          "id": "IMG002",
+          "path": "03_assets/imagenes_16x9/02_cuantas_hay_para_aprender.png",
+          "score": 1,
+          "reasons": [
+            "hay"
+          ],
+          "sceneDescription": "Dinocho abre los ojos al ver muchas banderas y un globo terráqueo.",
+          "narrativeMoment": "Intro: ¿Cuántas hay para aprender?"
+        }
+      ]
+    },
+    {
+      "start": 112,
+      "end": 119,
+      "time": "01:52-01:59",
+      "transcript": "Yo no puedo decir que no hay que ir a mi vida. Yo no puedo decir que no hay que ir a mi vida. Yo no puedo decir que no hay que ir a mi vida. Yo no puedo decir que no",
+      "context": "Yo no puedo decir que no hay que ir a mi vida. / Yo no puedo decir que no hay que ir a mi vida. / Yo no puedo decir que no hay que ir a mi vida. / Yo no puedo decir que no hay que ir a mi vida.",
+      "matches": [
+        {
+          "id": "IMG024",
+          "path": "03_assets/imagenes_16x9/24_estrellas_circulos_colores.png",
+          "score": 8,
+          "reasons": [
+            "puedo"
+          ],
+          "sceneDescription": "Estrellas y círculos flotan como materiales de clase, con Dinocho preguntando.",
+          "narrativeMoment": "Puente: Estrellas, círculos y colores, todo puedo preguntar."
+        },
+        {
+          "id": "IMG026",
+          "path": "03_assets/imagenes_16x9/26_respeto_y_amigos.png",
+          "score": 8,
+          "reasons": [
+            "puedo"
+          ],
+          "sceneDescription": "Dinocho saluda con respeto a un niño que trae una banderita familiar.",
+          "narrativeMoment": "Puente: Si respeto lo que miro, un amigo puedo hacer."
+        },
+        {
+          "id": "IMG031",
+          "path": "03_assets/imagenes_16x9/31_saludo_al_mundo.png",
+          "score": 8,
+          "reasons": [
+            "puedo"
+          ],
+          "sceneDescription": "Dinocho saluda al mundo con brillo suave, listo para el outro del canal.",
+          "narrativeMoment": "Outro: Con respeto y alegría, el mundo puedo saludar."
+        },
+        {
+          "id": "IMG001",
+          "path": "03_assets/imagenes_16x9/01_feria_en_el_jardin.png",
+          "score": 1,
+          "reasons": [
+            "hay"
+          ],
+          "sceneDescription": "Dinocho llega a una feria cultural dentro del jardín y mira banderines de colores.",
+          "narrativeMoment": "Intro: Dinocho mira banderas, ¡cuántas hay para aprender!"
+        },
+        {
+          "id": "IMG002",
+          "path": "03_assets/imagenes_16x9/02_cuantas_hay_para_aprender.png",
+          "score": 1,
+          "reasons": [
+            "hay"
+          ],
+          "sceneDescription": "Dinocho abre los ojos al ver muchas banderas y un globo terráqueo.",
+          "narrativeMoment": "Intro: ¿Cuántas hay para aprender?"
+        }
+      ]
+    },
+    {
+      "start": 119,
+      "end": 126,
+      "time": "01:59-02:06",
+      "transcript": "hay que ir a mi vida. Yo no puedo decir que no hay que ir a mi vida. Yo no puedo decir que no hay que ir a mi vida. Yo no puedo decir que no hay que ir a mi vida. Yo no puedo decir que no hay que ir a mi vida. Yo no puedo decir que no hay que ir a mi vida. Yo no puedo decir que ir a mi vida. Yo no puedo decir que no hay que ir a mi vida. Yo no puedo decir que ir a mi vida. Ahora el mundo, en mi noche no sabe todo Espero ya saben empezar Mira el",
+      "context": "Yo no puedo decir que no hay que ir a mi vida. / Yo no puedo decir que no hay que ir a mi vida. / Yo no puedo decir que no hay que ir a mi vida. / Yo no puedo decir que no hay que ir a mi vida. / Yo no puedo decir que no hay que ir a mi vida. / Yo no puedo decir que no hay que ir a mi vida. Yo no puedo decir que ir a mi vida. Yo no puedo decir que no hay que ir a mi vida. Yo no puedo decir que ir a mi vida. Ahora el mundo, en mi noche no sabe todo Espero ya saben empezar / Mira el conojo curioso",
+      "matches": [
+        {
+          "id": "IMG020",
+          "path": "03_assets/imagenes_16x9/20_no_sabe_todas_pero_empieza.png",
+          "score": 28,
+          "reasons": [
+            "sabe",
+            "empezar",
+            "pero"
+          ],
+          "sceneDescription": "Dinocho sostiene un cuaderno con dibujos de formas, acompañado por la maestra.",
+          "narrativeMoment": "Aprendizaje: Dinocho no sabe todas, pero ya sabe empezar."
+        },
+        {
+          "id": "IMG031",
+          "path": "03_assets/imagenes_16x9/31_saludo_al_mundo.png",
+          "score": 18,
+          "reasons": [
+            "puedo",
+            "mundo"
+          ],
+          "sceneDescription": "Dinocho saluda al mundo con brillo suave, listo para el outro del canal.",
+          "narrativeMoment": "Outro: Con respeto y alegría, el mundo puedo saludar."
+        },
+        {
+          "id": "IMG024",
+          "path": "03_assets/imagenes_16x9/24_estrellas_circulos_colores.png",
+          "score": 16,
+          "reasons": [
+            "puedo",
+            "todo"
+          ],
+          "sceneDescription": "Estrellas y círculos flotan como materiales de clase, con Dinocho preguntando.",
+          "narrativeMoment": "Puente: Estrellas, círculos y colores, todo puedo preguntar."
+        },
+        {
+          "id": "IMG001",
+          "path": "03_assets/imagenes_16x9/01_feria_en_el_jardin.png",
+          "score": 11,
+          "reasons": [
+            "hay",
+            "mira"
+          ],
+          "sceneDescription": "Dinocho llega a una feria cultural dentro del jardín y mira banderines de colores.",
+          "narrativeMoment": "Intro: Dinocho mira banderas, ¡cuántas hay para aprender!"
+        },
+        {
+          "id": "IMG019",
+          "path": "03_assets/imagenes_16x9/19_hay_muchas_mas_banderas.png",
+          "score": 9,
+          "reasons": [
+            "hay",
+            "mundo"
+          ],
+          "sceneDescription": "Un mapa infantil muestra muchos puntos de colores sin competir ni rankear.",
+          "narrativeMoment": "Países 3: Y hay muchas, muchas más banderas por el mundo."
+        }
+      ]
+    },
+    {
+      "start": 126,
+      "end": 133,
+      "time": "02:06-02:13",
+      "transcript": "conojo curioso Preguntar y saludo Me gusta",
+      "context": "Mira el conojo curioso / Preguntar y saludo / Me gusta saludo",
+      "matches": [
+        {
+          "id": "IMG001",
+          "path": "03_assets/imagenes_16x9/01_feria_en_el_jardin.png",
+          "score": 10,
+          "reasons": [
+            "mira"
+          ],
+          "sceneDescription": "Dinocho llega a una feria cultural dentro del jardín y mira banderines de colores.",
+          "narrativeMoment": "Intro: Dinocho mira banderas, ¡cuántas hay para aprender!"
+        },
+        {
+          "id": "IMG005",
+          "path": "03_assets/imagenes_16x9/05_miro_pregunto_saludo.png",
+          "score": 10,
+          "reasons": [
+            "preguntar",
+            "saludo"
+          ],
+          "sceneDescription": "Dinocho practica la herramienta: mirar, levantar la mano y saludar.",
+          "narrativeMoment": "Hook: Miro, pregunto, saludo."
+        },
+        {
+          "id": "IMG014",
+          "path": "03_assets/imagenes_16x9/14_coro_miro_pregunto_saludo.png",
+          "score": 10,
+          "reasons": [
+            "preguntar",
+            "saludo"
+          ],
+          "sceneDescription": "Dinocho repite la herramienta con tres gestos grandes y claros.",
+          "narrativeMoment": "Coro: Miro, pregunto, saludo, hola, hola, mundo."
+        },
+        {
+          "id": "IMG021",
+          "path": "03_assets/imagenes_16x9/21_mirar_con_ojos_curiosos.png",
+          "score": 10,
+          "reasons": [
+            "preguntar",
+            "mira"
+          ],
+          "sceneDescription": "Dinocho mira con lupa una bandera y luego saluda a un niño nuevo.",
+          "narrativeMoment": "Aprendizaje: Mirar con ojos curiosos, preguntar y saludar."
+        },
+        {
+          "id": "IMG022",
+          "path": "03_assets/imagenes_16x9/22_coro_ronda_del_mundo.png",
+          "score": 8,
+          "reasons": [
+            "saludo"
+          ],
+          "sceneDescription": "Todos hacen una ronda alrededor de un globo grande con banderas verificadas pequeñas.",
+          "narrativeMoment": "Coro: Miro, pregunto, saludo, aprendo y canto junto."
+        }
+      ]
+    },
+    {
+      "start": 133,
+      "end": 140,
+      "time": "02:13-02:20",
+      "transcript": "saludo Hola Hola Hola Hola Hola Hola",
+      "context": "Me gusta saludo / Hola Hola Hola Hola / Hola Hola",
+      "matches": [
+        {
+          "id": "IMG014",
+          "path": "03_assets/imagenes_16x9/14_coro_miro_pregunto_saludo.png",
+          "score": 25,
+          "reasons": [
+            "saludo",
+            "hola"
+          ],
+          "sceneDescription": "Dinocho repite la herramienta con tres gestos grandes y claros.",
+          "narrativeMoment": "Coro: Miro, pregunto, saludo, hola, hola, mundo."
+        },
+        {
+          "id": "IMG027",
+          "path": "03_assets/imagenes_16x9/27_coro_final_hola_mundo.png",
+          "score": 24,
+          "reasons": [
+            "saludo",
+            "hola"
+          ],
+          "sceneDescription": "Gran coro final: banderas ondean arriba y Dinocho baila sin ropa ni accesorios.",
+          "narrativeMoment": "Coro final: Miro, pregunto, saludo, hola, hola, mundo."
+        },
+        {
+          "id": "IMG006",
+          "path": "03_assets/imagenes_16x9/06_hola_hola_mundo.png",
+          "score": 16,
+          "reasons": [
+            "hola"
+          ],
+          "sceneDescription": "Dinocho y dos niños saludan alrededor del globo con banderines seguros.",
+          "narrativeMoment": "Hook: Hola, hola, mundo."
+        },
+        {
+          "id": "IMG005",
+          "path": "03_assets/imagenes_16x9/05_miro_pregunto_saludo.png",
+          "score": 9,
+          "reasons": [
+            "saludo"
+          ],
+          "sceneDescription": "Dinocho practica la herramienta: mirar, levantar la mano y saludar.",
+          "narrativeMoment": "Hook: Miro, pregunto, saludo."
+        },
+        {
+          "id": "IMG022",
+          "path": "03_assets/imagenes_16x9/22_coro_ronda_del_mundo.png",
+          "score": 8,
+          "reasons": [
+            "saludo"
+          ],
+          "sceneDescription": "Todos hacen una ronda alrededor de un globo grande con banderas verificadas pequeñas.",
+          "narrativeMoment": "Coro: Miro, pregunto, saludo, aprendo y canto junto."
+        }
+      ]
+    },
+    {
+      "start": 140,
+      "end": 147,
+      "time": "02:20-02:27",
+      "transcript": "Preguntar saludo ¡Muy! ¡Preguntas saludo! ¡Ah! ¡Aplenme en cuanto",
+      "context": "Preguntar saludo / ¡Muy! ¡Preguntas saludo! / ¡Ah! / ¡Aplenme en cuanto junto con la�!",
+      "matches": [
+        {
+          "id": "IMG022",
+          "path": "03_assets/imagenes_16x9/22_coro_ronda_del_mundo.png",
+          "score": 16,
+          "reasons": [
+            "saludo",
+            "junto"
+          ],
+          "sceneDescription": "Todos hacen una ronda alrededor de un globo grande con banderas verificadas pequeñas.",
+          "narrativeMoment": "Coro: Miro, pregunto, saludo, aprendo y canto junto."
+        },
+        {
+          "id": "IMG005",
+          "path": "03_assets/imagenes_16x9/05_miro_pregunto_saludo.png",
+          "score": 10,
+          "reasons": [
+            "preguntar",
+            "saludo"
+          ],
+          "sceneDescription": "Dinocho practica la herramienta: mirar, levantar la mano y saludar.",
+          "narrativeMoment": "Hook: Miro, pregunto, saludo."
+        },
+        {
+          "id": "IMG014",
+          "path": "03_assets/imagenes_16x9/14_coro_miro_pregunto_saludo.png",
+          "score": 10,
+          "reasons": [
+            "preguntar",
+            "saludo"
+          ],
+          "sceneDescription": "Dinocho repite la herramienta con tres gestos grandes y claros.",
+          "narrativeMoment": "Coro: Miro, pregunto, saludo, hola, hola, mundo."
+        },
+        {
+          "id": "IMG007",
+          "path": "03_assets/imagenes_16x9/07_aprendo_y_canto_junto.png",
+          "score": 8,
+          "reasons": [
+            "junto"
+          ],
+          "sceneDescription": "La ronda empieza a moverse con palmas suaves y banderas pequeñas.",
+          "narrativeMoment": "Hook: Aprendo y canto junto."
+        },
+        {
+          "id": "IMG021",
+          "path": "03_assets/imagenes_16x9/21_mirar_con_ojos_curiosos.png",
+          "score": 8,
+          "reasons": [
+            "preguntar"
+          ],
+          "sceneDescription": "Dinocho mira con lupa una bandera y luego saluda a un niño nuevo.",
+          "narrativeMoment": "Aprendizaje: Mirar con ojos curiosos, preguntar y saludar."
+        }
+      ]
+    },
+    {
+      "start": 147,
+      "end": 154,
+      "time": "02:27-02:34",
+      "transcript": "junto con la�! ¡Para más por forma! ¡Vinocho!",
+      "context": "¡Aplenme en cuanto junto con la�! / ¡Para más por forma! / ¡Vinocho!",
+      "matches": [
+        {
+          "id": "IMG015",
+          "path": "03_assets/imagenes_16x9/15_color_por_color_forma_por_forma.png",
+          "score": 16,
+          "reasons": [
+            "forma"
+          ],
+          "sceneDescription": "Mesa educativa con círculos, franjas, estrellas, hojas y soles de juguete.",
+          "narrativeMoment": "Coro: Color por color, forma por forma."
+        },
+        {
+          "id": "IMG007",
+          "path": "03_assets/imagenes_16x9/07_aprendo_y_canto_junto.png",
+          "score": 8,
+          "reasons": [
+            "junto"
+          ],
+          "sceneDescription": "La ronda empieza a moverse con palmas suaves y banderas pequeñas.",
+          "narrativeMoment": "Hook: Aprendo y canto junto."
+        },
+        {
+          "id": "IMG022",
+          "path": "03_assets/imagenes_16x9/22_coro_ronda_del_mundo.png",
+          "score": 8,
+          "reasons": [
+            "junto"
+          ],
+          "sceneDescription": "Todos hacen una ronda alrededor de un globo grande con banderas verificadas pequeñas.",
+          "narrativeMoment": "Coro: Miro, pregunto, saludo, aprendo y canto junto."
+        },
+        {
+          "id": "IMG001",
+          "path": "03_assets/imagenes_16x9/01_feria_en_el_jardin.png",
+          "score": 4,
+          "reasons": [
+            "para"
+          ],
+          "sceneDescription": "Dinocho llega a una feria cultural dentro del jardín y mira banderines de colores.",
+          "narrativeMoment": "Intro: Dinocho mira banderas, ¡cuántas hay para aprender!"
+        },
+        {
+          "id": "IMG002",
+          "path": "03_assets/imagenes_16x9/02_cuantas_hay_para_aprender.png",
+          "score": 4,
+          "reasons": [
+            "para"
+          ],
+          "sceneDescription": "Dinocho abre los ojos al ver muchas banderas y un globo terráqueo.",
+          "narrativeMoment": "Intro: ¿Cuántas hay para aprender?"
+        }
+      ]
+    },
+    {
+      "start": 154,
+      "end": 161,
+      "time": "02:34-02:41",
+      "transcript": "¡A mirando y superguntas y asumas! ¡Rajas! ¡Sos castores!",
+      "context": "¡A mirando y superguntas y asumas! / ¡Rajas! / ¡Sos castores!",
+      "matches": [
+        {
+          "id": "IMG001",
+          "path": "03_assets/imagenes_16x9/01_feria_en_el_jardin.png",
+          "score": 4,
+          "reasons": [
+            "mira"
+          ],
+          "sceneDescription": "Dinocho llega a una feria cultural dentro del jardín y mira banderines de colores.",
+          "narrativeMoment": "Intro: Dinocho mira banderas, ¡cuántas hay para aprender!"
+        }
+      ]
+    },
+    {
+      "start": 161,
+      "end": 168,
+      "time": "02:41-02:48",
+      "transcript": "¡Estejas junto al mal! ¡Sirculas! ¡Colores! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sir al mar! ¡Sir con los secos! ¡Sos! ¡Sos! ¡Sos! ¡Sos!",
+      "context": "¡Estejas junto al mal! / ¡Sirculas! / ¡Colores! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sir al mar! ¡Sir con los secos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡ saludo! ¡Hola! ¡Hola!",
+      "matches": [
+        {
+          "id": "IMG014",
+          "path": "03_assets/imagenes_16x9/14_coro_miro_pregunto_saludo.png",
+          "score": 25,
+          "reasons": [
+            "saludo",
+            "hola"
+          ],
+          "sceneDescription": "Dinocho repite la herramienta con tres gestos grandes y claros.",
+          "narrativeMoment": "Coro: Miro, pregunto, saludo, hola, hola, mundo."
+        },
+        {
+          "id": "IMG027",
+          "path": "03_assets/imagenes_16x9/27_coro_final_hola_mundo.png",
+          "score": 24,
+          "reasons": [
+            "saludo",
+            "hola"
+          ],
+          "sceneDescription": "Gran coro final: banderas ondean arriba y Dinocho baila sin ropa ni accesorios.",
+          "narrativeMoment": "Coro final: Miro, pregunto, saludo, hola, hola, mundo."
+        },
+        {
+          "id": "IMG006",
+          "path": "03_assets/imagenes_16x9/06_hola_hola_mundo.png",
+          "score": 16,
+          "reasons": [
+            "hola"
+          ],
+          "sceneDescription": "Dinocho y dos niños saludan alrededor del globo con banderines seguros.",
+          "narrativeMoment": "Hook: Hola, hola, mundo."
+        },
+        {
+          "id": "IMG022",
+          "path": "03_assets/imagenes_16x9/22_coro_ronda_del_mundo.png",
+          "score": 16,
+          "reasons": [
+            "junto",
+            "saludo"
+          ],
+          "sceneDescription": "Todos hacen una ronda alrededor de un globo grande con banderas verificadas pequeñas.",
+          "narrativeMoment": "Coro: Miro, pregunto, saludo, aprendo y canto junto."
+        },
+        {
+          "id": "IMG005",
+          "path": "03_assets/imagenes_16x9/05_miro_pregunto_saludo.png",
+          "score": 9,
+          "reasons": [
+            "saludo"
+          ],
+          "sceneDescription": "Dinocho practica la herramienta: mirar, levantar la mano y saludar.",
+          "narrativeMoment": "Hook: Miro, pregunto, saludo."
+        }
+      ]
+    },
+    {
+      "start": 168,
+      "end": 175,
+      "time": "02:48-02:55",
+      "transcript": "¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos!",
+      "context": "¡Colores! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sir al mar! ¡Sir con los secos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡ saludo! ¡Hola! ¡Hola!",
+      "matches": [
+        {
+          "id": "IMG014",
+          "path": "03_assets/imagenes_16x9/14_coro_miro_pregunto_saludo.png",
+          "score": 25,
+          "reasons": [
+            "saludo",
+            "hola"
+          ],
+          "sceneDescription": "Dinocho repite la herramienta con tres gestos grandes y claros.",
+          "narrativeMoment": "Coro: Miro, pregunto, saludo, hola, hola, mundo."
+        },
+        {
+          "id": "IMG027",
+          "path": "03_assets/imagenes_16x9/27_coro_final_hola_mundo.png",
+          "score": 24,
+          "reasons": [
+            "saludo",
+            "hola"
+          ],
+          "sceneDescription": "Gran coro final: banderas ondean arriba y Dinocho baila sin ropa ni accesorios.",
+          "narrativeMoment": "Coro final: Miro, pregunto, saludo, hola, hola, mundo."
+        },
+        {
+          "id": "IMG006",
+          "path": "03_assets/imagenes_16x9/06_hola_hola_mundo.png",
+          "score": 16,
+          "reasons": [
+            "hola"
+          ],
+          "sceneDescription": "Dinocho y dos niños saludan alrededor del globo con banderines seguros.",
+          "narrativeMoment": "Hook: Hola, hola, mundo."
+        },
+        {
+          "id": "IMG005",
+          "path": "03_assets/imagenes_16x9/05_miro_pregunto_saludo.png",
+          "score": 9,
+          "reasons": [
+            "saludo"
+          ],
+          "sceneDescription": "Dinocho practica la herramienta: mirar, levantar la mano y saludar.",
+          "narrativeMoment": "Hook: Miro, pregunto, saludo."
+        },
+        {
+          "id": "IMG009",
+          "path": "03_assets/imagenes_16x9/09_mexico_tres_colores_escudo.png",
+          "score": 8,
+          "reasons": [
+            "colores"
+          ],
+          "sceneDescription": "Dinocho observa la bandera de México con respeto, sin tocar el escudo.",
+          "narrativeMoment": "Países 1: México trae tres colores y un escudo especial."
+        }
+      ]
+    },
+    {
+      "start": 175,
+      "end": 182,
+      "time": "02:55-03:02",
+      "transcript": "¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos!",
+      "context": "¡Colores! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sir al mar! ¡Sir con los secos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡ saludo! ¡Hola! ¡Hola!",
+      "matches": [
+        {
+          "id": "IMG014",
+          "path": "03_assets/imagenes_16x9/14_coro_miro_pregunto_saludo.png",
+          "score": 25,
+          "reasons": [
+            "saludo",
+            "hola"
+          ],
+          "sceneDescription": "Dinocho repite la herramienta con tres gestos grandes y claros.",
+          "narrativeMoment": "Coro: Miro, pregunto, saludo, hola, hola, mundo."
+        },
+        {
+          "id": "IMG027",
+          "path": "03_assets/imagenes_16x9/27_coro_final_hola_mundo.png",
+          "score": 24,
+          "reasons": [
+            "saludo",
+            "hola"
+          ],
+          "sceneDescription": "Gran coro final: banderas ondean arriba y Dinocho baila sin ropa ni accesorios.",
+          "narrativeMoment": "Coro final: Miro, pregunto, saludo, hola, hola, mundo."
+        },
+        {
+          "id": "IMG006",
+          "path": "03_assets/imagenes_16x9/06_hola_hola_mundo.png",
+          "score": 16,
+          "reasons": [
+            "hola"
+          ],
+          "sceneDescription": "Dinocho y dos niños saludan alrededor del globo con banderines seguros.",
+          "narrativeMoment": "Hook: Hola, hola, mundo."
+        },
+        {
+          "id": "IMG005",
+          "path": "03_assets/imagenes_16x9/05_miro_pregunto_saludo.png",
+          "score": 9,
+          "reasons": [
+            "saludo"
+          ],
+          "sceneDescription": "Dinocho practica la herramienta: mirar, levantar la mano y saludar.",
+          "narrativeMoment": "Hook: Miro, pregunto, saludo."
+        },
+        {
+          "id": "IMG009",
+          "path": "03_assets/imagenes_16x9/09_mexico_tres_colores_escudo.png",
+          "score": 8,
+          "reasons": [
+            "colores"
+          ],
+          "sceneDescription": "Dinocho observa la bandera de México con respeto, sin tocar el escudo.",
+          "narrativeMoment": "Países 1: México trae tres colores y un escudo especial."
+        }
+      ]
+    },
+    {
+      "start": 182,
+      "end": 189,
+      "time": "03:02-03:09",
+      "transcript": "¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡ saludo! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola!",
+      "context": "¡Colores! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sir al mar! ¡Sir con los secos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡ saludo! ¡Hola! ¡Hola! / ¡Hola! / ¡Hola! / ¡Hola!",
+      "matches": [
+        {
+          "id": "IMG014",
+          "path": "03_assets/imagenes_16x9/14_coro_miro_pregunto_saludo.png",
+          "score": 25,
+          "reasons": [
+            "saludo",
+            "hola"
+          ],
+          "sceneDescription": "Dinocho repite la herramienta con tres gestos grandes y claros.",
+          "narrativeMoment": "Coro: Miro, pregunto, saludo, hola, hola, mundo."
+        },
+        {
+          "id": "IMG027",
+          "path": "03_assets/imagenes_16x9/27_coro_final_hola_mundo.png",
+          "score": 24,
+          "reasons": [
+            "saludo",
+            "hola"
+          ],
+          "sceneDescription": "Gran coro final: banderas ondean arriba y Dinocho baila sin ropa ni accesorios.",
+          "narrativeMoment": "Coro final: Miro, pregunto, saludo, hola, hola, mundo."
+        },
+        {
+          "id": "IMG006",
+          "path": "03_assets/imagenes_16x9/06_hola_hola_mundo.png",
+          "score": 16,
+          "reasons": [
+            "hola"
+          ],
+          "sceneDescription": "Dinocho y dos niños saludan alrededor del globo con banderines seguros.",
+          "narrativeMoment": "Hook: Hola, hola, mundo."
+        },
+        {
+          "id": "IMG005",
+          "path": "03_assets/imagenes_16x9/05_miro_pregunto_saludo.png",
+          "score": 9,
+          "reasons": [
+            "saludo"
+          ],
+          "sceneDescription": "Dinocho practica la herramienta: mirar, levantar la mano y saludar.",
+          "narrativeMoment": "Hook: Miro, pregunto, saludo."
+        },
+        {
+          "id": "IMG009",
+          "path": "03_assets/imagenes_16x9/09_mexico_tres_colores_escudo.png",
+          "score": 8,
+          "reasons": [
+            "colores"
+          ],
+          "sceneDescription": "Dinocho observa la bandera de México con respeto, sin tocar el escudo.",
+          "narrativeMoment": "Países 1: México trae tres colores y un escudo especial."
+        }
+      ]
+    },
+    {
+      "start": 189,
+      "end": 196,
+      "time": "03:09-03:16",
+      "transcript": "¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola!",
+      "context": "¡Hola! / ¡Hola! / ¡Hola! / ¡Hola! / ¡Hola! / ¡Hola!",
+      "matches": [
+        {
+          "id": "IMG006",
+          "path": "03_assets/imagenes_16x9/06_hola_hola_mundo.png",
+          "score": 16,
+          "reasons": [
+            "hola"
+          ],
+          "sceneDescription": "Dinocho y dos niños saludan alrededor del globo con banderines seguros.",
+          "narrativeMoment": "Hook: Hola, hola, mundo."
+        },
+        {
+          "id": "IMG014",
+          "path": "03_assets/imagenes_16x9/14_coro_miro_pregunto_saludo.png",
+          "score": 16,
+          "reasons": [
+            "hola"
+          ],
+          "sceneDescription": "Dinocho repite la herramienta con tres gestos grandes y claros.",
+          "narrativeMoment": "Coro: Miro, pregunto, saludo, hola, hola, mundo."
+        },
+        {
+          "id": "IMG027",
+          "path": "03_assets/imagenes_16x9/27_coro_final_hola_mundo.png",
+          "score": 16,
+          "reasons": [
+            "hola"
+          ],
+          "sceneDescription": "Gran coro final: banderas ondean arriba y Dinocho baila sin ropa ni accesorios.",
+          "narrativeMoment": "Coro final: Miro, pregunto, saludo, hola, hola, mundo."
+        }
+      ]
+    },
+    {
+      "start": 196,
+      "end": 203,
+      "time": "03:16-03:23",
+      "transcript": "¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola!",
+      "context": "¡Hola! / ¡Hola! / ¡Hola! ¡Hola! / ¡Hola! ¡Hola! / ¡Hola! / ¡Hola! ¡Hola! / ¡Hola! ¡Hola!",
+      "matches": [
+        {
+          "id": "IMG006",
+          "path": "03_assets/imagenes_16x9/06_hola_hola_mundo.png",
+          "score": 16,
+          "reasons": [
+            "hola"
+          ],
+          "sceneDescription": "Dinocho y dos niños saludan alrededor del globo con banderines seguros.",
+          "narrativeMoment": "Hook: Hola, hola, mundo."
+        },
+        {
+          "id": "IMG014",
+          "path": "03_assets/imagenes_16x9/14_coro_miro_pregunto_saludo.png",
+          "score": 16,
+          "reasons": [
+            "hola"
+          ],
+          "sceneDescription": "Dinocho repite la herramienta con tres gestos grandes y claros.",
+          "narrativeMoment": "Coro: Miro, pregunto, saludo, hola, hola, mundo."
+        },
+        {
+          "id": "IMG027",
+          "path": "03_assets/imagenes_16x9/27_coro_final_hola_mundo.png",
+          "score": 16,
+          "reasons": [
+            "hola"
+          ],
+          "sceneDescription": "Gran coro final: banderas ondean arriba y Dinocho baila sin ropa ni accesorios.",
+          "narrativeMoment": "Coro final: Miro, pregunto, saludo, hola, hola, mundo."
+        }
+      ]
+    },
+    {
+      "start": 203,
+      "end": 210,
+      "time": "03:23-03:30",
+      "transcript": "¡Hola! ¡Hola!",
+      "context": "¡Hola! ¡Hola! / ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! [Música]",
+      "matches": [
+        {
+          "id": "IMG006",
+          "path": "03_assets/imagenes_16x9/06_hola_hola_mundo.png",
+          "score": 16,
+          "reasons": [
+            "hola"
+          ],
+          "sceneDescription": "Dinocho y dos niños saludan alrededor del globo con banderines seguros.",
+          "narrativeMoment": "Hook: Hola, hola, mundo."
+        },
+        {
+          "id": "IMG014",
+          "path": "03_assets/imagenes_16x9/14_coro_miro_pregunto_saludo.png",
+          "score": 16,
+          "reasons": [
+            "hola"
+          ],
+          "sceneDescription": "Dinocho repite la herramienta con tres gestos grandes y claros.",
+          "narrativeMoment": "Coro: Miro, pregunto, saludo, hola, hola, mundo."
+        },
+        {
+          "id": "IMG027",
+          "path": "03_assets/imagenes_16x9/27_coro_final_hola_mundo.png",
+          "score": 16,
+          "reasons": [
+            "hola"
+          ],
+          "sceneDescription": "Gran coro final: banderas ondean arriba y Dinocho baila sin ropa ni accesorios.",
+          "narrativeMoment": "Coro final: Miro, pregunto, saludo, hola, hola, mundo."
+        }
+      ]
+    },
+    {
+      "start": 210,
+      "end": 217,
+      "time": "03:30-03:37",
+      "transcript": "",
+      "context": "¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! [Música]",
+      "matches": [
+        {
+          "id": "IMG006",
+          "path": "03_assets/imagenes_16x9/06_hola_hola_mundo.png",
+          "score": 16,
+          "reasons": [
+            "hola"
+          ],
+          "sceneDescription": "Dinocho y dos niños saludan alrededor del globo con banderines seguros.",
+          "narrativeMoment": "Hook: Hola, hola, mundo."
+        },
+        {
+          "id": "IMG014",
+          "path": "03_assets/imagenes_16x9/14_coro_miro_pregunto_saludo.png",
+          "score": 16,
+          "reasons": [
+            "hola"
+          ],
+          "sceneDescription": "Dinocho repite la herramienta con tres gestos grandes y claros.",
+          "narrativeMoment": "Coro: Miro, pregunto, saludo, hola, hola, mundo."
+        },
+        {
+          "id": "IMG027",
+          "path": "03_assets/imagenes_16x9/27_coro_final_hola_mundo.png",
+          "score": 16,
+          "reasons": [
+            "hola"
+          ],
+          "sceneDescription": "Gran coro final: banderas ondean arriba y Dinocho baila sin ropa ni accesorios.",
+          "narrativeMoment": "Coro final: Miro, pregunto, saludo, hola, hola, mundo."
+        }
+      ]
+    },
+    {
+      "start": 217,
+      "end": 224,
+      "time": "03:37-03:44",
+      "transcript": "",
+      "context": "¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! [Música]",
+      "matches": [
+        {
+          "id": "IMG006",
+          "path": "03_assets/imagenes_16x9/06_hola_hola_mundo.png",
+          "score": 16,
+          "reasons": [
+            "hola"
+          ],
+          "sceneDescription": "Dinocho y dos niños saludan alrededor del globo con banderines seguros.",
+          "narrativeMoment": "Hook: Hola, hola, mundo."
+        },
+        {
+          "id": "IMG014",
+          "path": "03_assets/imagenes_16x9/14_coro_miro_pregunto_saludo.png",
+          "score": 16,
+          "reasons": [
+            "hola"
+          ],
+          "sceneDescription": "Dinocho repite la herramienta con tres gestos grandes y claros.",
+          "narrativeMoment": "Coro: Miro, pregunto, saludo, hola, hola, mundo."
+        },
+        {
+          "id": "IMG027",
+          "path": "03_assets/imagenes_16x9/27_coro_final_hola_mundo.png",
+          "score": 16,
+          "reasons": [
+            "hola"
+          ],
+          "sceneDescription": "Gran coro final: banderas ondean arriba y Dinocho baila sin ropa ni accesorios.",
+          "narrativeMoment": "Coro final: Miro, pregunto, saludo, hola, hola, mundo."
+        }
+      ]
+    },
+    {
+      "start": 224,
+      "end": 228.92,
+      "time": "03:44-03:48",
+      "transcript": "",
+      "context": "¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! [Música]",
+      "matches": [
+        {
+          "id": "IMG006",
+          "path": "03_assets/imagenes_16x9/06_hola_hola_mundo.png",
+          "score": 16,
+          "reasons": [
+            "hola"
+          ],
+          "sceneDescription": "Dinocho y dos niños saludan alrededor del globo con banderines seguros.",
+          "narrativeMoment": "Hook: Hola, hola, mundo."
+        },
+        {
+          "id": "IMG014",
+          "path": "03_assets/imagenes_16x9/14_coro_miro_pregunto_saludo.png",
+          "score": 16,
+          "reasons": [
+            "hola"
+          ],
+          "sceneDescription": "Dinocho repite la herramienta con tres gestos grandes y claros.",
+          "narrativeMoment": "Coro: Miro, pregunto, saludo, hola, hola, mundo."
+        },
+        {
+          "id": "IMG027",
+          "path": "03_assets/imagenes_16x9/27_coro_final_hola_mundo.png",
+          "score": 16,
+          "reasons": [
+            "hola"
+          ],
+          "sceneDescription": "Gran coro final: banderas ondean arriba y Dinocho baila sin ropa ni accesorios.",
+          "narrativeMoment": "Coro final: Miro, pregunto, saludo, hola, hola, mundo."
+        }
+      ]
+    }
+  ]
+}

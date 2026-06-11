@@ -1,0 +1,8 @@
+date,channel_id,video_id,live_or_on_demand,subscribed_status,country_code,playback_location_type,traffic_source_type,device_type,operating_system,views,engaged_views,watch_time_minutes,average_view_duration_seconds,average_view_duration_percentage,red_views,red_watch_time_minutes
+20260520,UCUTmP0mMT7-rsk_khv_iHyQ,dVc3bpcAJFI,on_demand,not_subscribed,CO,0,9,104,4,11,11,21.021666666666668,114.66363636363636,102.37824675324676,1,1.8583333333333334
+20260520,UCUTmP0mMT7-rsk_khv_iHyQ,dVc3bpcAJFI,on_demand,not_subscribed,CO,0,0,104,4,2,2,3.2466666666666666,97.4,86.964285714285708,1,1.3383333333333334
+20260520,UCUTmP0mMT7-rsk_khv_iHyQ,dVc3bpcAJFI,on_demand,not_subscribed,CO,0,9,104,5,1,1,3.301,198.06,176.83928571428572,0,0
+20260520,UCUTmP0mMT7-rsk_khv_iHyQ,JlOVjdloSjs,on_demand,not_subscribed,PY,0,5,101,2,1,1,0.077166666666666661,4.63,5.716049382716049,0,0
+20260520,UCUTmP0mMT7-rsk_khv_iHyQ,dVc3bpcAJFI,on_demand,not_subscribed,CO,0,0,104,5,6,6,13.013433333333333,130.13433333333333,116.19136904761905,0,0
+20260520,UCUTmP0mMT7-rsk_khv_iHyQ,eO334ubuLIE,on_demand,not_subscribed,MX,10,5,104,4,4,0,0.041666666666666664,0,0,0,0
+20260520,UCUTmP0mMT7-rsk_khv_iHyQ,eO334ubuLIE,on_demand,not_subscribed,MX,10,24,104,4,1,0,0.0083333333333333332,0,0,0,0

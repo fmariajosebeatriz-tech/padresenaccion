@@ -1,0 +1,230 @@
+[
+  {
+    "updatedAt": "2026-05-31T15:07:48.780Z",
+    "videoId": "490gJ8nRMxs",
+    "thumbnailPath": "C:\\Users\\user\\Documents\\Proyectos\\Padresenaccion\\Videos\\Dinocho_Aprende_a_Compartir\\03_assets\\miniaturas\\miniatura_short_02_tu_turno_mi_turno.jpg",
+    "response": {
+      "kind": "youtube#thumbnailSetResponse",
+      "etag": "cOo55jZfndrn0BEVk-JSUe1EqOg",
+      "items": [
+        {
+          "default": {
+            "url": "https://i.ytimg.com/vi/490gJ8nRMxs/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/490gJ8nRMxs/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/490gJ8nRMxs/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/490gJ8nRMxs/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/490gJ8nRMxs/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        }
+      ]
+    }
+  },
+  {
+    "updatedAt": "2026-05-31T18:42:49.746Z",
+    "videoId": "WQ3hkF_LjiU",
+    "thumbnailPath": "C:\\Users\\user\\Documents\\Proyectos\\Padresenaccion\\Videos\\Dinocho_Aprende_a_Compartir\\03_assets\\miniaturas\\miniatura_video_largo_aprender_a_compartir.jpg",
+    "response": {
+      "kind": "youtube#thumbnailSetResponse",
+      "etag": "DoexGvn5rj1LhwR5wLpPmXoeS2g",
+      "items": [
+        {
+          "default": {
+            "url": "https://i.ytimg.com/vi/WQ3hkF_LjiU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/WQ3hkF_LjiU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/WQ3hkF_LjiU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/WQ3hkF_LjiU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/WQ3hkF_LjiU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        }
+      ]
+    }
+  },
+  {
+    "updatedAt": "2026-06-01T02:43:12.683Z",
+    "videoId": "rfTsVvA6b7M",
+    "thumbnailPath": "C:\\Users\\user\\Documents\\Proyectos\\Padresenaccion\\Videos\\Dinocho_Aprende_a_Perder\\03_assets\\miniaturas\\miniatura_perder_v2_aprender_a_perder.jpg",
+    "response": {
+      "kind": "youtube#thumbnailSetResponse",
+      "etag": "5cAfKkwE4-sASWn8MHk0pliVNYQ",
+      "items": [
+        {
+          "default": {
+            "url": "https://i.ytimg.com/vi/rfTsVvA6b7M/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/rfTsVvA6b7M/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/rfTsVvA6b7M/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/rfTsVvA6b7M/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/rfTsVvA6b7M/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        }
+      ]
+    }
+  },
+  {
+    "updatedAt": "2026-06-06T23:27:16.282Z",
+    "videoId": "n5OtEjMvGsw",
+    "thumbnailPath": "C:\\Users\\user\\Documents\\Proyectos\\Padresenaccion\\Videos\\Dinocho_y_las_Banderas_del_Mundo\\03_assets\\miniaturas\\miniatura_dinocho_banderas_del_mundo.jpg",
+    "response": {
+      "kind": "youtube#thumbnailSetResponse",
+      "etag": "QIi4dKfjGPNkbHYTDP-GRHLRcYo",
+      "items": [
+        {
+          "default": {
+            "url": "https://i9.ytimg.com/vi/n5OtEjMvGsw/default.jpg?sqp=CMzYktEG&rs=AOn4CLA4MD2ResnPLRUHxKsvgGo61LVQog",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i9.ytimg.com/vi/n5OtEjMvGsw/mqdefault.jpg?sqp=CMzYktEG&rs=AOn4CLBWFWD_bVSemN3X-zZF1TUOSivx1Q",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i9.ytimg.com/vi/n5OtEjMvGsw/hqdefault.jpg?sqp=CMzYktEG&rs=AOn4CLD8DUPCqj4oazmML73jl2_NSk4Utg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i9.ytimg.com/vi/n5OtEjMvGsw/sddefault.jpg?sqp=CMzYktEG&rs=AOn4CLBhVMBVYNQTkgCEOWizdZgjljQbeg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i9.ytimg.com/vi/n5OtEjMvGsw/maxresdefault.jpg?sqp=CMzYktEG&rs=AOn4CLCvPWBc8B8cnubWzOBYzZJ7kpHpcQ",
+            "width": 1280,
+            "height": 720
+          }
+        }
+      ]
+    }
+  },
+  {
+    "updatedAt": "2026-06-10T04:54:34.870Z",
+    "videoId": "unmaqN0WXzs",
+    "thumbnailPath": "C:\\Users\\user\\Documents\\Proyectos\\Padresenaccion\\Videos\\Dinocho_Se_Cepilla_Los_Dientes\\03_assets\\miniaturas\\miniatura_dinocho_cepilla_dientes_youtube.jpg",
+    "response": {
+      "kind": "youtube#thumbnailSetResponse",
+      "etag": "eFP8FZk8wPdRtRN72s1XyIPx24o",
+      "items": [
+        {
+          "default": {
+            "url": "https://i9.ytimg.com/vi/unmaqN0WXzs/default.jpg?sqp=CPjZo9EG&rs=AOn4CLAKZbyZSULrD1LqECiFdtShpGq8jg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i9.ytimg.com/vi/unmaqN0WXzs/mqdefault.jpg?sqp=CPjZo9EG&rs=AOn4CLAFozpprg6Z7o7pXWZJAKI8_2qxrQ",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i9.ytimg.com/vi/unmaqN0WXzs/hqdefault.jpg?sqp=CPjZo9EG&rs=AOn4CLA8fSSSUdBo63oWLMXwnhrXHrhhVg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i9.ytimg.com/vi/unmaqN0WXzs/sddefault.jpg?sqp=CPjZo9EG&rs=AOn4CLC3X_Z4-CHhf5RlokEKxvEOJesBtQ",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i9.ytimg.com/vi/unmaqN0WXzs/maxresdefault.jpg?sqp=CPjZo9EG&rs=AOn4CLBtGDTc5HUAODKLRvb_3hcz-sCySA",
+            "width": 1280,
+            "height": 720
+          }
+        }
+      ]
+    }
+  },
+  {
+    "updatedAt": "2026-06-10T07:18:11.213Z",
+    "videoId": "unmaqN0WXzs",
+    "thumbnailPath": "C:\\Users\\user\\Documents\\Proyectos\\Padresenaccion\\Videos\\Dinocho_Se_Cepilla_Los_Dientes\\03_assets\\miniaturas\\miniatura_dinocho_cepilla_dientes_logo_canal_cepillo_3d.jpg",
+    "response": {
+      "kind": "youtube#thumbnailSetResponse",
+      "etag": "0MoTgqAAPtJ9nvzd34XNJ_T9S8Y",
+      "items": [
+        {
+          "default": {
+            "url": "https://i.ytimg.com/vi/unmaqN0WXzs/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/unmaqN0WXzs/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/unmaqN0WXzs/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/unmaqN0WXzs/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/unmaqN0WXzs/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        }
+      ]
+    }
+  }
+]

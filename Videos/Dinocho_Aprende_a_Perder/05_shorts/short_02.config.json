@@ -1,0 +1,47 @@
+{
+  "slug": "dinocho-short-vuelvo-a-intentar",
+  "title": "Vuelvo a intentar | Dinocho Aprende a Perder #Shorts",
+  "description": "Cuando la torre cae, Dinocho aprende que perder no es el final: puede respirar, volver a armar y seguir jugando.\n\nUn Short infantil sobre frustración, paciencia y volver a intentar.\n\nSuscríbete a Padres en Acción para más canciones infantiles, cuentos y aventuras para crecer jugando.\n\n#Shorts #Dinocho #VolverAIntentar #AprenderAPerder #CancionesInfantiles",
+  "tags": [
+    "shorts",
+    "Dinocho",
+    "volver a intentar",
+    "aprender a perder",
+    "paciencia para niños",
+    "frustración infantil",
+    "canciones infantiles",
+    "educación emocional infantil",
+    "videos para niños",
+    "Padres en Acción"
+  ],
+  "categoryId": "27",
+  "privacyStatus": "public",
+  "madeForKids": true,
+  "language": "es",
+  "thumbnail": "03_assets/miniaturas/miniatura_short_02_vuelvo_a_intentar.jpg",
+  "output": "05_shorts/render/short_02_vuelvo_a_intentar_limpio_con_saludo.mp4",
+  "source": "04_render/dinocho_aprende_a_perder_v2_final_con_outro.mp4",
+  "channelOutro": {
+    "enabled": true,
+    "video": "../../Canal/01_branding/outro/outro_dinocho_heygen_aprobado_9x16_saludo.mp4",
+    "note": "Cierre vertical limpio: Dinocho aparece y saluda al final del Short."
+  },
+  "shortTiming": {
+    "startSeconds": 154,
+    "contentDurationSeconds": 15,
+    "outroDurationSeconds": 5.526,
+    "idea": "Resolución limpia: la torre cae, Dinocho vuelve a intentarlo y cierra saludando."
+  },
+  "youtubeVideoId": "piEVK1pvQlI",
+  "youtubeUrl": "https://www.youtube.com/watch?v=piEVK1pvQlI",
+  "youtubeVerification": {
+    "privacyStatus": "public",
+    "madeForKids": true,
+    "duration": "PT21S",
+    "uploadStatus": "processed",
+    "verifiedAt": "2026-06-01"
+  },
+  "replacesPrivateVideoIds": [
+    "flQoViU6HdQ"
+  ]
+}

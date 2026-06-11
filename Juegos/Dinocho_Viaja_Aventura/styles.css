@@ -1,0 +1,257 @@
+:root {
+  --ink: #1f3c47;
+  --cream: #fff7d9;
+  --sky: #c6f1ff;
+  --leaf: #64c96b;
+  --yellow: #ffd25b;
+  --orange: #ff9b57;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  font-family: "Trebuchet MS", "Arial Rounded MT Bold", Arial, sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 12% 18%, rgba(255, 210, 91, 0.35), transparent 22%),
+    radial-gradient(circle at 92% 22%, rgba(255, 155, 87, 0.28), transparent 20%),
+    linear-gradient(135deg, #e9ffd7 0%, var(--sky) 52%, #ffe6d0 100%);
+}
+
+button {
+  border: 0;
+  cursor: pointer;
+  font: inherit;
+}
+
+.shell {
+  width: 100vw;
+  height: 100vh;
+  display: grid;
+  grid-template-rows: auto 1fr;
+  gap: clamp(10px, 1.6vw, 18px);
+  padding: clamp(12px, 2vw, 24px);
+}
+
+.topbar {
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: clamp(18px, 2vw, 28px);
+  font-weight: 1000;
+}
+
+.badge {
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  border-radius: 16px;
+  background: linear-gradient(180deg, var(--yellow), var(--orange));
+  color: #513816;
+  box-shadow: inset 0 -6px 0 rgba(126, 74, 24, 0.12), 0 12px 26px rgba(255, 155, 87, 0.26);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.actions button {
+  min-width: 114px;
+  padding: 12px 18px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.76);
+  color: var(--ink);
+  font-weight: 900;
+  box-shadow: 0 10px 20px rgba(48, 90, 99, 0.13);
+}
+
+.actions button:hover,
+.actions button:focus-visible {
+  transform: translateY(-2px);
+  outline: 3px solid rgba(255, 210, 91, 0.74);
+  outline-offset: 3px;
+}
+
+.actions button[aria-pressed="true"] {
+  background: #fff0f0;
+  color: #9b2a2a;
+}
+
+.actions #formatButton[aria-pressed="true"],
+.actions #fpsButton[aria-pressed="true"] {
+  background: #fff7d9;
+  color: #63420f;
+}
+
+.actions .auto-record-button {
+  min-width: 128px;
+  background: #dcf8e9;
+  color: #17583d;
+}
+
+.actions .auto-record-shorts {
+  background: #e7f0ff;
+  color: #214a88;
+}
+
+.actions button:disabled {
+  cursor: not-allowed;
+  opacity: 0.64;
+  transform: none;
+}
+
+.game-frame {
+  width: min(100%, calc((100vh - 108px) * 16 / 9));
+  max-height: calc(100vh - 98px);
+  aspect-ratio: 16 / 9;
+  justify-self: center;
+  align-self: center;
+  overflow: hidden;
+  border-radius: clamp(18px, 2.2vw, 30px);
+  background: #9ee8ff;
+  box-shadow: 0 20px 54px rgba(34, 80, 91, 0.22);
+}
+
+#game-root,
+#game-root canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+  image-rendering: auto;
+}
+
+.shell.is-recording {
+  padding: 0;
+  gap: 0;
+  background: #9ee8ff;
+}
+
+.shell.is-recording .topbar {
+  display: none;
+}
+
+.shell.is-recording .game-frame {
+  width: 100vw;
+  height: 100vh;
+  max-height: none;
+  border-radius: 0;
+}
+
+.shell.is-recording #game-root,
+.shell.is-recording #game-root canvas {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  margin: 0 !important;
+  transform: none !important;
+}
+
+.recording-controls {
+  position: fixed;
+  top: 18px;
+  right: 18px;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 12px 32px rgba(31, 60, 71, 0.18);
+  color: #8c2323;
+  font-weight: 1000;
+}
+
+.recording-controls[hidden],
+.download-link[hidden] {
+  display: none;
+}
+
+.recording-controls button {
+  padding: 10px 14px;
+  border-radius: 999px;
+  background: #ff5f57;
+  color: #fff;
+  font-weight: 1000;
+}
+
+.rec-dot {
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: #ff2d2d;
+  box-shadow: 0 0 0 6px rgba(255, 45, 45, 0.16);
+  animation: recPulse 1s ease-in-out infinite;
+}
+
+.download-link {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 20;
+  padding: 12px 18px;
+  border-radius: 999px;
+  background: #fff7d9;
+  color: var(--ink);
+  font-weight: 1000;
+  text-decoration: none;
+  box-shadow: 0 12px 32px rgba(31, 60, 71, 0.18);
+}
+
+@keyframes recPulse {
+  0%,
+  100% {
+    transform: scale(0.9);
+    opacity: 0.75;
+  }
+  50% {
+    transform: scale(1.12);
+    opacity: 1;
+  }
+}
+
+@media (max-width: 860px) {
+  body {
+    overflow: auto;
+  }
+
+  .shell {
+    min-height: 100vh;
+    height: auto;
+  }
+
+  .topbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .game-frame {
+    width: 100%;
+    max-height: none;
+    min-height: min(76vh, 720px);
+  }
+}

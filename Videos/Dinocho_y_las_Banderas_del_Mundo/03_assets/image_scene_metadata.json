@@ -1,0 +1,1089 @@
+{
+  "project": "Dinocho y las Banderas del Mundo",
+  "generatedAt": "2026-06-06T16:55:44.137Z",
+  "continuityRules": {
+    "dinocho": "Dinocho siempre verde, panza crema, espinas naranjas, sin ropa ni accesorios.",
+    "flags": "Las banderas de países nombrados se insertan como PNG verificados, no generadas por IA.",
+    "safety": "Sin competencia, burla, sustos, castigos ni estereotipos."
+  },
+  "assets": [
+    {
+      "id": "IMG001",
+      "audioCueId": "A001",
+      "time": "00:00-00:05",
+      "path": "03_assets/imagenes_16x9/01_feria_en_el_jardin.png",
+      "sceneDescription": "Dinocho llega a una feria cultural dentro del jardín y mira banderines de colores.",
+      "action": "Dinocho llega a una feria cultural dentro del jardín y mira banderines de colores.",
+      "characters": [
+        "Dinocho",
+        "maestra",
+        "niños"
+      ],
+      "visibleEmotion": [
+        "curious"
+      ],
+      "props": [
+        "globo terráqueo",
+        "banderines",
+        "mesa de aula"
+      ],
+      "location": "Feria cultural del jardín infantil",
+      "onScreenText": "",
+      "audioKeywords": [
+        "Intro",
+        "Dinocho",
+        "mira",
+        "banderas",
+        "cuántas",
+        "para",
+        "aprender"
+      ],
+      "narrativeMoment": "Intro: Dinocho mira banderas, ¡cuántas hay para aprender!",
+      "visualPrompt": "Ilustración infantil 16:9 para video musical de Dinocho. Dinocho llega a una feria cultural dentro del jardín y mira banderines de colores. Dinocho debe verse siempre igual: dinosaurio pequeño verde, panza crema, espinas naranjas, sin ropa ni accesorios, ojos grandes y expresión curious. Estilo cuento infantil 3D/cartoon limpio, luz cálida, aula segura, colores vivos, sin marcas de agua, sin texto accidental.",
+      "safetyNotes": "Escena segura, amable, sin burlas ni ranking de países. Banderas exactas como overlays verificados cuando corresponde."
+    },
+    {
+      "id": "IMG002",
+      "audioCueId": "A002",
+      "time": "00:05-00:10",
+      "path": "03_assets/imagenes_16x9/02_cuantas_hay_para_aprender.png",
+      "sceneDescription": "Dinocho abre los ojos al ver muchas banderas y un globo terráqueo.",
+      "action": "Dinocho abre los ojos al ver muchas banderas y un globo terráqueo.",
+      "characters": [
+        "Dinocho",
+        "maestra",
+        "niños"
+      ],
+      "visibleEmotion": [
+        "surprised"
+      ],
+      "props": [
+        "globo terráqueo",
+        "banderines",
+        "mesa de aula"
+      ],
+      "location": "Feria cultural del jardín infantil",
+      "onScreenText": "",
+      "audioKeywords": [
+        "Intro",
+        "Cuántas",
+        "para",
+        "aprender"
+      ],
+      "narrativeMoment": "Intro: ¿Cuántas hay para aprender?",
+      "visualPrompt": "Ilustración infantil 16:9 para video musical de Dinocho. Dinocho abre los ojos al ver muchas banderas y un globo terráqueo. Dinocho debe verse siempre igual: dinosaurio pequeño verde, panza crema, espinas naranjas, sin ropa ni accesorios, ojos grandes y expresión surprised. Estilo cuento infantil 3D/cartoon limpio, luz cálida, aula segura, colores vivos, sin marcas de agua, sin texto accidental.",
+      "safetyNotes": "Escena segura, amable, sin burlas ni ranking de países. Banderas exactas como overlays verificados cuando corresponde."
+    },
+    {
+      "id": "IMG003",
+      "audioCueId": "A003",
+      "time": "00:10-00:15",
+      "path": "03_assets/imagenes_16x9/03_maestra_acompana.png",
+      "sceneDescription": "La maestra se agacha a su altura y lo acompaña con una sonrisa.",
+      "action": "La maestra se agacha a su altura y lo acompaña con una sonrisa.",
+      "characters": [
+        "Dinocho",
+        "maestra",
+        "niños"
+      ],
+      "visibleEmotion": [
+        "calm"
+      ],
+      "props": [
+        "globo terráqueo",
+        "banderines",
+        "mesa de aula"
+      ],
+      "location": "Feria cultural del jardín infantil",
+      "onScreenText": "",
+      "audioKeywords": [
+        "Intro",
+        "maestra",
+        "dice",
+        "suave"
+      ],
+      "narrativeMoment": "Intro: La maestra dice suave...",
+      "visualPrompt": "Ilustración infantil 16:9 para video musical de Dinocho. La maestra se agacha a su altura y lo acompaña con una sonrisa. Dinocho debe verse siempre igual: dinosaurio pequeño verde, panza crema, espinas naranjas, sin ropa ni accesorios, ojos grandes y expresión calm. Estilo cuento infantil 3D/cartoon limpio, luz cálida, aula segura, colores vivos, sin marcas de agua, sin texto accidental.",
+      "safetyNotes": "Escena segura, amable, sin burlas ni ranking de países. Banderas exactas como overlays verificados cuando corresponde."
+    },
+    {
+      "id": "IMG004",
+      "audioCueId": "A004",
+      "time": "00:15-00:19",
+      "path": "03_assets/imagenes_16x9/04_vamos_una_por_vez.png",
+      "sceneDescription": "La maestra muestra tres tarjetas de colores para enseñar paso a paso.",
+      "action": "Dinocho practica mirar, preguntar y saludar.",
+      "characters": [
+        "Dinocho",
+        "maestra",
+        "niños"
+      ],
+      "visibleEmotion": [
+        "relieved"
+      ],
+      "props": [
+        "globo terráqueo",
+        "banderines",
+        "mesa de aula"
+      ],
+      "location": "Feria cultural del jardín infantil",
+      "onScreenText": "Miro · pregunto · saludo",
+      "audioKeywords": [
+        "Intro",
+        "Vamos"
+      ],
+      "narrativeMoment": "Intro: \"Vamos una por vez\".",
+      "visualPrompt": "Ilustración infantil 16:9 para video musical de Dinocho. La maestra muestra tres tarjetas de colores para enseñar paso a paso. Dinocho debe verse siempre igual: dinosaurio pequeño verde, panza crema, espinas naranjas, sin ropa ni accesorios, ojos grandes y expresión relieved. Estilo cuento infantil 3D/cartoon limpio, luz cálida, aula segura, colores vivos, sin marcas de agua, sin texto accidental.",
+      "safetyNotes": "Escena segura, amable, sin burlas ni ranking de países. Banderas exactas como overlays verificados cuando corresponde."
+    },
+    {
+      "id": "IMG005",
+      "audioCueId": "A005",
+      "time": "00:19-00:24",
+      "path": "03_assets/imagenes_16x9/05_miro_pregunto_saludo.png",
+      "sceneDescription": "Dinocho practica la herramienta: mirar, levantar la mano y saludar.",
+      "action": "Dinocho practica mirar, preguntar y saludar.",
+      "characters": [
+        "Dinocho",
+        "maestra",
+        "niños"
+      ],
+      "visibleEmotion": [
+        "happy"
+      ],
+      "props": [
+        "globo terráqueo",
+        "banderines",
+        "mesa de aula"
+      ],
+      "location": "Feria cultural del jardín infantil",
+      "onScreenText": "Miro · pregunto · saludo",
+      "audioKeywords": [
+        "Hook",
+        "Miro",
+        "pregunto",
+        "saludo"
+      ],
+      "narrativeMoment": "Hook: Miro, pregunto, saludo.",
+      "visualPrompt": "Ilustración infantil 16:9 para video musical de Dinocho. Dinocho practica la herramienta: mirar, levantar la mano y saludar. Dinocho debe verse siempre igual: dinosaurio pequeño verde, panza crema, espinas naranjas, sin ropa ni accesorios, ojos grandes y expresión happy. Estilo cuento infantil 3D/cartoon limpio, luz cálida, aula segura, colores vivos, sin marcas de agua, sin texto accidental.",
+      "safetyNotes": "Escena segura, amable, sin burlas ni ranking de países. Banderas exactas como overlays verificados cuando corresponde."
+    },
+    {
+      "id": "IMG006",
+      "audioCueId": "A006",
+      "time": "00:24-00:31",
+      "path": "03_assets/imagenes_16x9/06_hola_hola_mundo.png",
+      "sceneDescription": "Dinocho y dos niños saludan alrededor del globo con banderines seguros.",
+      "action": "Dinocho y dos niños saludan alrededor del globo con banderines seguros.",
+      "characters": [
+        "Dinocho",
+        "maestra",
+        "niños"
+      ],
+      "visibleEmotion": [
+        "dance"
+      ],
+      "props": [
+        "globo terráqueo",
+        "banderines",
+        "mesa de aula"
+      ],
+      "location": "Feria cultural del jardín infantil",
+      "onScreenText": "",
+      "audioKeywords": [
+        "Hook",
+        "Hola",
+        "hola",
+        "mundo"
+      ],
+      "narrativeMoment": "Hook: Hola, hola, mundo.",
+      "visualPrompt": "Ilustración infantil 16:9 para video musical de Dinocho. Dinocho y dos niños saludan alrededor del globo con banderines seguros. Dinocho debe verse siempre igual: dinosaurio pequeño verde, panza crema, espinas naranjas, sin ropa ni accesorios, ojos grandes y expresión dance. Estilo cuento infantil 3D/cartoon limpio, luz cálida, aula segura, colores vivos, sin marcas de agua, sin texto accidental.",
+      "safetyNotes": "Escena segura, amable, sin burlas ni ranking de países. Banderas exactas como overlays verificados cuando corresponde."
+    },
+    {
+      "id": "IMG007",
+      "audioCueId": "A007",
+      "time": "00:31-00:38",
+      "path": "03_assets/imagenes_16x9/07_aprendo_y_canto_junto.png",
+      "sceneDescription": "La ronda empieza a moverse con palmas suaves y banderas pequeñas.",
+      "action": "La ronda empieza a moverse con palmas suaves y banderas pequeñas.",
+      "characters": [
+        "Dinocho",
+        "maestra",
+        "niños"
+      ],
+      "visibleEmotion": [
+        "dance"
+      ],
+      "props": [
+        "globo terráqueo",
+        "banderines",
+        "mesa de aula"
+      ],
+      "location": "Feria cultural del jardín infantil",
+      "onScreenText": "",
+      "audioKeywords": [
+        "Hook",
+        "Aprendo",
+        "canto",
+        "junto"
+      ],
+      "narrativeMoment": "Hook: Aprendo y canto junto.",
+      "visualPrompt": "Ilustración infantil 16:9 para video musical de Dinocho. La ronda empieza a moverse con palmas suaves y banderas pequeñas. Dinocho debe verse siempre igual: dinosaurio pequeño verde, panza crema, espinas naranjas, sin ropa ni accesorios, ojos grandes y expresión dance. Estilo cuento infantil 3D/cartoon limpio, luz cálida, aula segura, colores vivos, sin marcas de agua, sin texto accidental.",
+      "safetyNotes": "Escena segura, amable, sin burlas ni ranking de países. Banderas exactas como overlays verificados cuando corresponde."
+    },
+    {
+      "id": "IMG008",
+      "audioCueId": "A008",
+      "time": "00:38-00:44",
+      "path": "03_assets/imagenes_16x9/08_argentina_celeste_blanco_sol.png",
+      "sceneDescription": "Dinocho señala la bandera de Argentina en una mesa de exploración.",
+      "action": "Dinocho observa con respeto Argentina.",
+      "characters": [
+        "Dinocho"
+      ],
+      "visibleEmotion": [
+        "curious"
+      ],
+      "props": [
+        "globo terráqueo",
+        "banderines",
+        "mesa de aula",
+        "bandera verificada de Argentina"
+      ],
+      "location": "Feria cultural del jardín infantil",
+      "onScreenText": "Argentina",
+      "audioKeywords": [
+        "Países 1",
+        "Argentina",
+        "tiene",
+        "cielo",
+        "blanco",
+        "para",
+        "mirar",
+        "Argentina"
+      ],
+      "narrativeMoment": "Países 1: Argentina tiene cielo, blanco y sol para mirar.",
+      "visualPrompt": "Ilustración infantil 16:9 para video musical de Dinocho. Dinocho señala la bandera de Argentina en una mesa de exploración. Dinocho debe verse siempre igual: dinosaurio pequeño verde, panza crema, espinas naranjas, sin ropa ni accesorios, ojos grandes y expresión curious. Estilo cuento infantil 3D/cartoon limpio, luz cálida, aula segura, colores vivos, sin marcas de agua, sin texto accidental. Usar overlays verificados de: Argentina.",
+      "safetyNotes": "Escena segura, amable, sin burlas ni ranking de países. Banderas exactas como overlays verificados cuando corresponde."
+    },
+    {
+      "id": "IMG009",
+      "audioCueId": "A009",
+      "time": "00:44-00:48",
+      "path": "03_assets/imagenes_16x9/09_mexico_tres_colores_escudo.png",
+      "sceneDescription": "Dinocho observa la bandera de México con respeto, sin tocar el escudo.",
+      "action": "Dinocho observa con respeto México.",
+      "characters": [
+        "Dinocho"
+      ],
+      "visibleEmotion": [
+        "curious"
+      ],
+      "props": [
+        "globo terráqueo",
+        "banderines",
+        "mesa de aula",
+        "bandera verificada de México"
+      ],
+      "location": "Feria cultural del jardín infantil",
+      "onScreenText": "México",
+      "audioKeywords": [
+        "Países 1",
+        "México",
+        "trae",
+        "tres",
+        "colores",
+        "escudo",
+        "especial",
+        "México"
+      ],
+      "narrativeMoment": "Países 1: México trae tres colores y un escudo especial.",
+      "visualPrompt": "Ilustración infantil 16:9 para video musical de Dinocho. Dinocho observa la bandera de México con respeto, sin tocar el escudo. Dinocho debe verse siempre igual: dinosaurio pequeño verde, panza crema, espinas naranjas, sin ropa ni accesorios, ojos grandes y expresión curious. Estilo cuento infantil 3D/cartoon limpio, luz cálida, aula segura, colores vivos, sin marcas de agua, sin texto accidental. Usar overlays verificados de: México.",
+      "safetyNotes": "Escena segura, amable, sin burlas ni ranking de países. Banderas exactas como overlays verificados cuando corresponde."
+    },
+    {
+      "id": "IMG010",
+      "audioCueId": "A010",
+      "time": "00:48-00:52",
+      "path": "03_assets/imagenes_16x9/10_brasil_verde_amarillo_azul.png",
+      "sceneDescription": "Dinocho compara verde, amarillo y azul junto a la bandera de Brasil.",
+      "action": "Dinocho observa con respeto Brasil.",
+      "characters": [
+        "Dinocho"
+      ],
+      "visibleEmotion": [
+        "happy"
+      ],
+      "props": [
+        "globo terráqueo",
+        "banderines",
+        "mesa de aula",
+        "bandera verificada de Brasil"
+      ],
+      "location": "Feria cultural del jardín infantil",
+      "onScreenText": "Brasil",
+      "audioKeywords": [
+        "Países 1",
+        "Brasil",
+        "tiene",
+        "verde",
+        "grande",
+        "amarillo",
+        "azul",
+        "también",
+        "Brasil"
+      ],
+      "narrativeMoment": "Países 1: Brasil tiene verde grande, amarillo y azul también.",
+      "visualPrompt": "Ilustración infantil 16:9 para video musical de Dinocho. Dinocho compara verde, amarillo y azul junto a la bandera de Brasil. Dinocho debe verse siempre igual: dinosaurio pequeño verde, panza crema, espinas naranjas, sin ropa ni accesorios, ojos grandes y expresión happy. Estilo cuento infantil 3D/cartoon limpio, luz cálida, aula segura, colores vivos, sin marcas de agua, sin texto accidental. Usar overlays verificados de: Brasil.",
+      "safetyNotes": "Escena segura, amable, sin burlas ni ranking de países. Banderas exactas como overlays verificados cuando corresponde."
+    },
+    {
+      "id": "IMG011",
+      "audioCueId": "A011",
+      "time": "00:52-00:55",
+      "path": "03_assets/imagenes_16x9/11_canada_hoja_roja.png",
+      "sceneDescription": "La bandera de Canadá aparece clara con una hoja roja grande.",
+      "action": "Dinocho observa con respeto Canadá.",
+      "characters": [
+        "Dinocho"
+      ],
+      "visibleEmotion": [
+        "happy"
+      ],
+      "props": [
+        "globo terráqueo",
+        "banderines",
+        "mesa de aula",
+        "bandera verificada de Canadá"
+      ],
+      "location": "Feria cultural del jardín infantil",
+      "onScreenText": "Canadá",
+      "audioKeywords": [
+        "Países 1",
+        "Canadá",
+        "muestra",
+        "hoja",
+        "roja",
+        "Canadá"
+      ],
+      "narrativeMoment": "Países 1: Canadá muestra una hoja roja.",
+      "visualPrompt": "Ilustración infantil 16:9 para video musical de Dinocho. La bandera de Canadá aparece clara con una hoja roja grande. Dinocho debe verse siempre igual: dinosaurio pequeño verde, panza crema, espinas naranjas, sin ropa ni accesorios, ojos grandes y expresión happy. Estilo cuento infantil 3D/cartoon limpio, luz cálida, aula segura, colores vivos, sin marcas de agua, sin texto accidental. Usar overlays verificados de: Canadá.",
+      "safetyNotes": "Escena segura, amable, sin burlas ni ranking de países. Banderas exactas como overlays verificados cuando corresponde."
+    },
+    {
+      "id": "IMG012",
+      "audioCueId": "A012",
+      "time": "00:55-01:02",
+      "path": "03_assets/imagenes_16x9/12_no_es_carrera_ni_concurso.png",
+      "sceneDescription": "La maestra retira un cronómetro y muestra una ronda tranquila, sin competir.",
+      "action": "La maestra muestra que aprender banderas no es una carrera.",
+      "characters": [
+        "Dinocho",
+        "maestra",
+        "niños"
+      ],
+      "visibleEmotion": [
+        "calm"
+      ],
+      "props": [
+        "globo terráqueo",
+        "banderines",
+        "mesa de aula"
+      ],
+      "location": "Feria cultural del jardín infantil",
+      "onScreenText": "No es concurso",
+      "audioKeywords": [
+        "Valor",
+        "carrera",
+        "concurso",
+        "nadie",
+        "tiene",
+        "ganar"
+      ],
+      "narrativeMoment": "Valor: No es carrera, no es concurso, nadie tiene que ganar.",
+      "visualPrompt": "Ilustración infantil 16:9 para video musical de Dinocho. La maestra retira un cronómetro y muestra una ronda tranquila, sin competir. Dinocho debe verse siempre igual: dinosaurio pequeño verde, panza crema, espinas naranjas, sin ropa ni accesorios, ojos grandes y expresión calm. Estilo cuento infantil 3D/cartoon limpio, luz cálida, aula segura, colores vivos, sin marcas de agua, sin texto accidental.",
+      "safetyNotes": "Escena segura, amable, sin burlas ni ranking de países. Banderas exactas como overlays verificados cuando corresponde."
+    },
+    {
+      "id": "IMG013",
+      "audioCueId": "A013",
+      "time": "01:02-01:07",
+      "path": "03_assets/imagenes_16x9/13_cada_bandera_cuenta_historia.png",
+      "sceneDescription": "Banderas ondean como cuentos visuales alrededor de una biblioteca infantil.",
+      "action": "Banderas ondean como cuentos visuales alrededor de una biblioteca infantil.",
+      "characters": [
+        "Dinocho",
+        "maestra",
+        "niños"
+      ],
+      "visibleEmotion": [
+        "wonder"
+      ],
+      "props": [
+        "globo terráqueo",
+        "banderines",
+        "mesa de aula"
+      ],
+      "location": "Feria cultural del jardín infantil",
+      "onScreenText": "",
+      "audioKeywords": [
+        "Valor",
+        "Cada",
+        "bandera",
+        "viento",
+        "historia",
+        "quiere",
+        "contar"
+      ],
+      "narrativeMoment": "Valor: Cada bandera en el viento una historia quiere contar.",
+      "visualPrompt": "Ilustración infantil 16:9 para video musical de Dinocho. Banderas ondean como cuentos visuales alrededor de una biblioteca infantil. Dinocho debe verse siempre igual: dinosaurio pequeño verde, panza crema, espinas naranjas, sin ropa ni accesorios, ojos grandes y expresión wonder. Estilo cuento infantil 3D/cartoon limpio, luz cálida, aula segura, colores vivos, sin marcas de agua, sin texto accidental.",
+      "safetyNotes": "Escena segura, amable, sin burlas ni ranking de países. Banderas exactas como overlays verificados cuando corresponde."
+    },
+    {
+      "id": "IMG014",
+      "audioCueId": "A014",
+      "time": "01:07-01:16",
+      "path": "03_assets/imagenes_16x9/14_coro_miro_pregunto_saludo.png",
+      "sceneDescription": "Dinocho repite la herramienta con tres gestos grandes y claros.",
+      "action": "Dinocho practica mirar, preguntar y saludar.",
+      "characters": [
+        "Dinocho",
+        "maestra",
+        "niños"
+      ],
+      "visibleEmotion": [
+        "dance"
+      ],
+      "props": [
+        "globo terráqueo",
+        "banderines",
+        "mesa de aula"
+      ],
+      "location": "Feria cultural del jardín infantil",
+      "onScreenText": "Miro · pregunto · saludo",
+      "audioKeywords": [
+        "Coro",
+        "Miro",
+        "pregunto",
+        "saludo",
+        "hola",
+        "hola",
+        "mundo"
+      ],
+      "narrativeMoment": "Coro: Miro, pregunto, saludo, hola, hola, mundo.",
+      "visualPrompt": "Ilustración infantil 16:9 para video musical de Dinocho. Dinocho repite la herramienta con tres gestos grandes y claros. Dinocho debe verse siempre igual: dinosaurio pequeño verde, panza crema, espinas naranjas, sin ropa ni accesorios, ojos grandes y expresión dance. Estilo cuento infantil 3D/cartoon limpio, luz cálida, aula segura, colores vivos, sin marcas de agua, sin texto accidental.",
+      "safetyNotes": "Escena segura, amable, sin burlas ni ranking de países. Banderas exactas como overlays verificados cuando corresponde."
+    },
+    {
+      "id": "IMG015",
+      "audioCueId": "A015",
+      "time": "01:16-01:25",
+      "path": "03_assets/imagenes_16x9/15_color_por_color_forma_por_forma.png",
+      "sceneDescription": "Mesa educativa con círculos, franjas, estrellas, hojas y soles de juguete.",
+      "action": "Mesa educativa con círculos, franjas, estrellas, hojas y soles de juguete.",
+      "characters": [
+        "Dinocho",
+        "maestra",
+        "niños"
+      ],
+      "visibleEmotion": [
+        "curious"
+      ],
+      "props": [
+        "globo terráqueo",
+        "banderines",
+        "mesa de aula"
+      ],
+      "location": "Feria cultural del jardín infantil",
+      "onScreenText": "",
+      "audioKeywords": [
+        "Coro",
+        "Color",
+        "color",
+        "forma",
+        "forma"
+      ],
+      "narrativeMoment": "Coro: Color por color, forma por forma.",
+      "visualPrompt": "Ilustración infantil 16:9 para video musical de Dinocho. Mesa educativa con círculos, franjas, estrellas, hojas y soles de juguete. Dinocho debe verse siempre igual: dinosaurio pequeño verde, panza crema, espinas naranjas, sin ropa ni accesorios, ojos grandes y expresión curious. Estilo cuento infantil 3D/cartoon limpio, luz cálida, aula segura, colores vivos, sin marcas de agua, sin texto accidental.",
+      "safetyNotes": "Escena segura, amable, sin burlas ni ranking de países. Banderas exactas como overlays verificados cuando corresponde."
+    },
+    {
+      "id": "IMG016",
+      "audioCueId": "A016",
+      "time": "01:25-01:40",
+      "path": "03_assets/imagenes_16x9/16_espana_y_japon.png",
+      "sceneDescription": "Dinocho mira dos tarjetas: España y Japón, con sus banderas reales.",
+      "action": "Dinocho observa con respeto España, Japón.",
+      "characters": [
+        "Dinocho",
+        "maestra",
+        "niños"
+      ],
+      "visibleEmotion": [
+        "curious"
+      ],
+      "props": [
+        "globo terráqueo",
+        "banderines",
+        "mesa de aula",
+        "bandera verificada de España",
+        "bandera verificada de Japón"
+      ],
+      "location": "Feria cultural del jardín infantil",
+      "onScreenText": "España, Japón",
+      "audioKeywords": [
+        "Países 2",
+        "España",
+        "rojo",
+        "amarillo",
+        "Japón",
+        "tiene",
+        "círculo",
+        "rojo",
+        "España",
+        "Japón"
+      ],
+      "narrativeMoment": "Países 2: España rojo y amarillo; Japón tiene un círculo rojo.",
+      "visualPrompt": "Ilustración infantil 16:9 para video musical de Dinocho. Dinocho mira dos tarjetas: España y Japón, con sus banderas reales. Dinocho debe verse siempre igual: dinosaurio pequeño verde, panza crema, espinas naranjas, sin ropa ni accesorios, ojos grandes y expresión curious. Estilo cuento infantil 3D/cartoon limpio, luz cálida, aula segura, colores vivos, sin marcas de agua, sin texto accidental. Usar overlays verificados de: España, Japón.",
+      "safetyNotes": "Escena segura, amable, sin burlas ni ranking de países. Banderas exactas como overlays verificados cuando corresponde."
+    },
+    {
+      "id": "IMG017",
+      "audioCueId": "A017",
+      "time": "01:40-01:56",
+      "path": "03_assets/imagenes_16x9/17_india_y_sudafrica.png",
+      "sceneDescription": "Dinocho y la maestra observan banderas de India y Sudáfrica.",
+      "action": "Dinocho observa con respeto India, Sudáfrica.",
+      "characters": [
+        "Dinocho",
+        "maestra",
+        "niños"
+      ],
+      "visibleEmotion": [
+        "happy"
+      ],
+      "props": [
+        "globo terráqueo",
+        "banderines",
+        "mesa de aula",
+        "bandera verificada de India",
+        "bandera verificada de Sudáfrica"
+      ],
+      "location": "Feria cultural del jardín infantil",
+      "onScreenText": "India, Sudáfrica",
+      "audioKeywords": [
+        "Países 2",
+        "India",
+        "tiene",
+        "tres",
+        "franjas",
+        "rueda",
+        "azul",
+        "Sudáfrica",
+        "muchos",
+        "colores",
+        "India",
+        "Sudáfrica"
+      ],
+      "narrativeMoment": "Países 2: India tiene tres franjas y rueda azul; Sudáfrica muchos colores.",
+      "visualPrompt": "Ilustración infantil 16:9 para video musical de Dinocho. Dinocho y la maestra observan banderas de India y Sudáfrica. Dinocho debe verse siempre igual: dinosaurio pequeño verde, panza crema, espinas naranjas, sin ropa ni accesorios, ojos grandes y expresión happy. Estilo cuento infantil 3D/cartoon limpio, luz cálida, aula segura, colores vivos, sin marcas de agua, sin texto accidental. Usar overlays verificados de: India, Sudáfrica.",
+      "safetyNotes": "Escena segura, amable, sin burlas ni ranking de países. Banderas exactas como overlays verificados cuando corresponde."
+    },
+    {
+      "id": "IMG018",
+      "audioCueId": "A018",
+      "time": "01:56-02:04",
+      "path": "03_assets/imagenes_16x9/18_australia_estrellas.png",
+      "sceneDescription": "La bandera de Australia aparece como una tarjeta grande junto a estrellas decorativas.",
+      "action": "Dinocho observa con respeto Australia.",
+      "characters": [
+        "Dinocho"
+      ],
+      "visibleEmotion": [
+        "wonder"
+      ],
+      "props": [
+        "globo terráqueo",
+        "banderines",
+        "mesa de aula",
+        "bandera verificada de Australia"
+      ],
+      "location": "Feria cultural del jardín infantil",
+      "onScreenText": "Australia",
+      "audioKeywords": [
+        "Países 3",
+        "Australia",
+        "tiene",
+        "estrellas",
+        "cielo",
+        "azul",
+        "profundo",
+        "Australia"
+      ],
+      "narrativeMoment": "Países 3: Australia tiene estrellas en un cielo azul profundo.",
+      "visualPrompt": "Ilustración infantil 16:9 para video musical de Dinocho. La bandera de Australia aparece como una tarjeta grande junto a estrellas decorativas. Dinocho debe verse siempre igual: dinosaurio pequeño verde, panza crema, espinas naranjas, sin ropa ni accesorios, ojos grandes y expresión wonder. Estilo cuento infantil 3D/cartoon limpio, luz cálida, aula segura, colores vivos, sin marcas de agua, sin texto accidental. Usar overlays verificados de: Australia.",
+      "safetyNotes": "Escena segura, amable, sin burlas ni ranking de países. Banderas exactas como overlays verificados cuando corresponde."
+    },
+    {
+      "id": "IMG019",
+      "audioCueId": "A019",
+      "time": "02:04-02:12",
+      "path": "03_assets/imagenes_16x9/19_hay_muchas_mas_banderas.png",
+      "sceneDescription": "Un mapa infantil muestra muchos puntos de colores sin competir ni rankear.",
+      "action": "Un mapa infantil muestra muchos puntos de colores sin competir ni rankear.",
+      "characters": [
+        "Dinocho",
+        "maestra",
+        "niños"
+      ],
+      "visibleEmotion": [
+        "wonder"
+      ],
+      "props": [
+        "globo terráqueo",
+        "banderines",
+        "mesa de aula"
+      ],
+      "location": "Feria cultural del jardín infantil",
+      "onScreenText": "",
+      "audioKeywords": [
+        "Países 3",
+        "muchas",
+        "muchas",
+        "banderas",
+        "mundo"
+      ],
+      "narrativeMoment": "Países 3: Y hay muchas, muchas más banderas por el mundo.",
+      "visualPrompt": "Ilustración infantil 16:9 para video musical de Dinocho. Un mapa infantil muestra muchos puntos de colores sin competir ni rankear. Dinocho debe verse siempre igual: dinosaurio pequeño verde, panza crema, espinas naranjas, sin ropa ni accesorios, ojos grandes y expresión wonder. Estilo cuento infantil 3D/cartoon limpio, luz cálida, aula segura, colores vivos, sin marcas de agua, sin texto accidental.",
+      "safetyNotes": "Escena segura, amable, sin burlas ni ranking de países. Banderas exactas como overlays verificados cuando corresponde."
+    },
+    {
+      "id": "IMG020",
+      "audioCueId": "A020",
+      "time": "02:12-02:19",
+      "path": "03_assets/imagenes_16x9/20_no_sabe_todas_pero_empieza.png",
+      "sceneDescription": "Dinocho sostiene un cuaderno con dibujos de formas, acompañado por la maestra.",
+      "action": "Dinocho sostiene un cuaderno con dibujos de formas, acompañado por la maestra.",
+      "characters": [
+        "Dinocho",
+        "maestra",
+        "niños"
+      ],
+      "visibleEmotion": [
+        "relieved"
+      ],
+      "props": [
+        "globo terráqueo",
+        "banderines",
+        "mesa de aula"
+      ],
+      "location": "Feria cultural del jardín infantil",
+      "onScreenText": "",
+      "audioKeywords": [
+        "Aprendizaje",
+        "Dinocho",
+        "sabe",
+        "todas",
+        "pero",
+        "sabe",
+        "empezar"
+      ],
+      "narrativeMoment": "Aprendizaje: Dinocho no sabe todas, pero ya sabe empezar.",
+      "visualPrompt": "Ilustración infantil 16:9 para video musical de Dinocho. Dinocho sostiene un cuaderno con dibujos de formas, acompañado por la maestra. Dinocho debe verse siempre igual: dinosaurio pequeño verde, panza crema, espinas naranjas, sin ropa ni accesorios, ojos grandes y expresión relieved. Estilo cuento infantil 3D/cartoon limpio, luz cálida, aula segura, colores vivos, sin marcas de agua, sin texto accidental.",
+      "safetyNotes": "Escena segura, amable, sin burlas ni ranking de países. Banderas exactas como overlays verificados cuando corresponde."
+    },
+    {
+      "id": "IMG021",
+      "audioCueId": "A021",
+      "time": "02:19-02:28",
+      "path": "03_assets/imagenes_16x9/21_mirar_con_ojos_curiosos.png",
+      "sceneDescription": "Dinocho mira con lupa una bandera y luego saluda a un niño nuevo.",
+      "action": "Dinocho mira con lupa una bandera y luego saluda a un niño nuevo.",
+      "characters": [
+        "Dinocho",
+        "maestra",
+        "niños"
+      ],
+      "visibleEmotion": [
+        "curious"
+      ],
+      "props": [
+        "globo terráqueo",
+        "banderines",
+        "mesa de aula"
+      ],
+      "location": "Feria cultural del jardín infantil",
+      "onScreenText": "",
+      "audioKeywords": [
+        "Aprendizaje",
+        "Mirar",
+        "ojos",
+        "curiosos",
+        "preguntar",
+        "saludar"
+      ],
+      "narrativeMoment": "Aprendizaje: Mirar con ojos curiosos, preguntar y saludar.",
+      "visualPrompt": "Ilustración infantil 16:9 para video musical de Dinocho. Dinocho mira con lupa una bandera y luego saluda a un niño nuevo. Dinocho debe verse siempre igual: dinosaurio pequeño verde, panza crema, espinas naranjas, sin ropa ni accesorios, ojos grandes y expresión curious. Estilo cuento infantil 3D/cartoon limpio, luz cálida, aula segura, colores vivos, sin marcas de agua, sin texto accidental.",
+      "safetyNotes": "Escena segura, amable, sin burlas ni ranking de países. Banderas exactas como overlays verificados cuando corresponde."
+    },
+    {
+      "id": "IMG022",
+      "audioCueId": "A022",
+      "time": "02:28-02:40",
+      "path": "03_assets/imagenes_16x9/22_coro_ronda_del_mundo.png",
+      "sceneDescription": "Todos hacen una ronda alrededor de un globo grande con banderas verificadas pequeñas.",
+      "action": "Dinocho observa con respeto Argentina, México, Brasil, Canadá.",
+      "characters": [
+        "Dinocho",
+        "maestra",
+        "niños"
+      ],
+      "visibleEmotion": [
+        "dance"
+      ],
+      "props": [
+        "globo terráqueo",
+        "banderines",
+        "mesa de aula",
+        "bandera verificada de Argentina",
+        "bandera verificada de México",
+        "bandera verificada de Brasil",
+        "bandera verificada de Canadá"
+      ],
+      "location": "Feria cultural del jardín infantil",
+      "onScreenText": "Argentina, México, Brasil, Canadá",
+      "audioKeywords": [
+        "Coro",
+        "Miro",
+        "pregunto",
+        "saludo",
+        "aprendo",
+        "canto",
+        "junto",
+        "Argentina",
+        "México",
+        "Brasil",
+        "Canadá"
+      ],
+      "narrativeMoment": "Coro: Miro, pregunto, saludo, aprendo y canto junto.",
+      "visualPrompt": "Ilustración infantil 16:9 para video musical de Dinocho. Todos hacen una ronda alrededor de un globo grande con banderas verificadas pequeñas. Dinocho debe verse siempre igual: dinosaurio pequeño verde, panza crema, espinas naranjas, sin ropa ni accesorios, ojos grandes y expresión dance. Estilo cuento infantil 3D/cartoon limpio, luz cálida, aula segura, colores vivos, sin marcas de agua, sin texto accidental. Usar overlays verificados de: Argentina, México, Brasil, Canadá.",
+      "safetyNotes": "Escena segura, amable, sin burlas ni ranking de países. Banderas exactas como overlays verificados cuando corresponde."
+    },
+    {
+      "id": "IMG023",
+      "audioCueId": "A023",
+      "time": "02:40-02:48",
+      "path": "03_assets/imagenes_16x9/23_rayas_hojas_soles.png",
+      "sceneDescription": "Dinocho organiza tarjetas de rayas, hojas y soles por forma, no por país.",
+      "action": "Dinocho organiza tarjetas de rayas, hojas y soles por forma, no por país.",
+      "characters": [
+        "Dinocho",
+        "maestra",
+        "niños"
+      ],
+      "visibleEmotion": [
+        "focused"
+      ],
+      "props": [
+        "globo terráqueo",
+        "banderines",
+        "mesa de aula"
+      ],
+      "location": "Feria cultural del jardín infantil",
+      "onScreenText": "",
+      "audioKeywords": [
+        "Puente",
+        "Rayas",
+        "hojas",
+        "soles"
+      ],
+      "narrativeMoment": "Puente: Rayas, hojas, soles.",
+      "visualPrompt": "Ilustración infantil 16:9 para video musical de Dinocho. Dinocho organiza tarjetas de rayas, hojas y soles por forma, no por país. Dinocho debe verse siempre igual: dinosaurio pequeño verde, panza crema, espinas naranjas, sin ropa ni accesorios, ojos grandes y expresión focused. Estilo cuento infantil 3D/cartoon limpio, luz cálida, aula segura, colores vivos, sin marcas de agua, sin texto accidental.",
+      "safetyNotes": "Escena segura, amable, sin burlas ni ranking de países. Banderas exactas como overlays verificados cuando corresponde."
+    },
+    {
+      "id": "IMG024",
+      "audioCueId": "A024",
+      "time": "02:48-02:56",
+      "path": "03_assets/imagenes_16x9/24_estrellas_circulos_colores.png",
+      "sceneDescription": "Estrellas y círculos flotan como materiales de clase, con Dinocho preguntando.",
+      "action": "Estrellas y círculos flotan como materiales de clase, con Dinocho preguntando.",
+      "characters": [
+        "Dinocho",
+        "maestra",
+        "niños"
+      ],
+      "visibleEmotion": [
+        "curious"
+      ],
+      "props": [
+        "globo terráqueo",
+        "banderines",
+        "mesa de aula"
+      ],
+      "location": "Feria cultural del jardín infantil",
+      "onScreenText": "",
+      "audioKeywords": [
+        "Puente",
+        "Estrellas",
+        "círculos",
+        "colores",
+        "todo",
+        "puedo",
+        "preguntar"
+      ],
+      "narrativeMoment": "Puente: Estrellas, círculos y colores, todo puedo preguntar.",
+      "visualPrompt": "Ilustración infantil 16:9 para video musical de Dinocho. Estrellas y círculos flotan como materiales de clase, con Dinocho preguntando. Dinocho debe verse siempre igual: dinosaurio pequeño verde, panza crema, espinas naranjas, sin ropa ni accesorios, ojos grandes y expresión curious. Estilo cuento infantil 3D/cartoon limpio, luz cálida, aula segura, colores vivos, sin marcas de agua, sin texto accidental.",
+      "safetyNotes": "Escena segura, amable, sin burlas ni ranking de países. Banderas exactas como overlays verificados cuando corresponde."
+    },
+    {
+      "id": "IMG025",
+      "audioCueId": "A025",
+      "time": "02:56-03:06",
+      "path": "03_assets/imagenes_16x9/25_palmas_una_vez_otra_vez.png",
+      "sceneDescription": "Dinocho y los niños dan palmas suaves en la ronda.",
+      "action": "Dinocho y los niños siguen el ritmo con palmas suaves.",
+      "characters": [
+        "Dinocho",
+        "maestra",
+        "niños"
+      ],
+      "visibleEmotion": [
+        "dance"
+      ],
+      "props": [
+        "globo terráqueo",
+        "banderines",
+        "mesa de aula"
+      ],
+      "location": "Feria cultural del jardín infantil",
+      "onScreenText": "",
+      "audioKeywords": [
+        "Puente",
+        "Palmas",
+        "palmas",
+        "Palmas",
+        "palmas",
+        "otra"
+      ],
+      "narrativeMoment": "Puente: Palmas, palmas, una vez. Palmas, palmas, otra vez.",
+      "visualPrompt": "Ilustración infantil 16:9 para video musical de Dinocho. Dinocho y los niños dan palmas suaves en la ronda. Dinocho debe verse siempre igual: dinosaurio pequeño verde, panza crema, espinas naranjas, sin ropa ni accesorios, ojos grandes y expresión dance. Estilo cuento infantil 3D/cartoon limpio, luz cálida, aula segura, colores vivos, sin marcas de agua, sin texto accidental.",
+      "safetyNotes": "Escena segura, amable, sin burlas ni ranking de países. Banderas exactas como overlays verificados cuando corresponde."
+    },
+    {
+      "id": "IMG026",
+      "audioCueId": "A026",
+      "time": "03:06-03:16",
+      "path": "03_assets/imagenes_16x9/26_respeto_y_amigos.png",
+      "sceneDescription": "Dinocho saluda con respeto a un niño que trae una banderita familiar.",
+      "action": "Dinocho saluda con respeto a un niño que trae una banderita familiar.",
+      "characters": [
+        "Dinocho",
+        "maestra",
+        "niños"
+      ],
+      "visibleEmotion": [
+        "warm"
+      ],
+      "props": [
+        "globo terráqueo",
+        "banderines",
+        "mesa de aula"
+      ],
+      "location": "Feria cultural del jardín infantil",
+      "onScreenText": "",
+      "audioKeywords": [
+        "Puente",
+        "respeto",
+        "miro",
+        "amigo",
+        "puedo",
+        "hacer"
+      ],
+      "narrativeMoment": "Puente: Si respeto lo que miro, un amigo puedo hacer.",
+      "visualPrompt": "Ilustración infantil 16:9 para video musical de Dinocho. Dinocho saluda con respeto a un niño que trae una banderita familiar. Dinocho debe verse siempre igual: dinosaurio pequeño verde, panza crema, espinas naranjas, sin ropa ni accesorios, ojos grandes y expresión warm. Estilo cuento infantil 3D/cartoon limpio, luz cálida, aula segura, colores vivos, sin marcas de agua, sin texto accidental.",
+      "safetyNotes": "Escena segura, amable, sin burlas ni ranking de países. Banderas exactas como overlays verificados cuando corresponde."
+    },
+    {
+      "id": "IMG027",
+      "audioCueId": "A027",
+      "time": "03:16-03:26",
+      "path": "03_assets/imagenes_16x9/27_coro_final_hola_mundo.png",
+      "sceneDescription": "Gran coro final: banderas ondean arriba y Dinocho baila sin ropa ni accesorios.",
+      "action": "Gran coro final: banderas ondean arriba y Dinocho baila sin ropa ni accesorios.",
+      "characters": [
+        "Dinocho",
+        "maestra",
+        "niños"
+      ],
+      "visibleEmotion": [
+        "dance"
+      ],
+      "props": [
+        "globo terráqueo",
+        "banderines",
+        "mesa de aula"
+      ],
+      "location": "Feria cultural del jardín infantil",
+      "onScreenText": "",
+      "audioKeywords": [
+        "Coro final",
+        "Miro",
+        "pregunto",
+        "saludo",
+        "hola",
+        "hola",
+        "mundo"
+      ],
+      "narrativeMoment": "Coro final: Miro, pregunto, saludo, hola, hola, mundo.",
+      "visualPrompt": "Ilustración infantil 16:9 para video musical de Dinocho. Gran coro final: banderas ondean arriba y Dinocho baila sin ropa ni accesorios. Dinocho debe verse siempre igual: dinosaurio pequeño verde, panza crema, espinas naranjas, sin ropa ni accesorios, ojos grandes y expresión dance. Estilo cuento infantil 3D/cartoon limpio, luz cálida, aula segura, colores vivos, sin marcas de agua, sin texto accidental.",
+      "safetyNotes": "Escena segura, amable, sin burlas ni ranking de países. Banderas exactas como overlays verificados cuando corresponde."
+    },
+    {
+      "id": "IMG028",
+      "audioCueId": "A028",
+      "time": "03:26-03:34",
+      "path": "03_assets/imagenes_16x9/28_argentina_mexico_brasil.png",
+      "sceneDescription": "Tres tarjetas verificadas: Argentina, México y Brasil, bien legibles.",
+      "action": "Dinocho observa con respeto Argentina, México, Brasil.",
+      "characters": [
+        "Dinocho"
+      ],
+      "visibleEmotion": [
+        "happy"
+      ],
+      "props": [
+        "globo terráqueo",
+        "banderines",
+        "mesa de aula",
+        "bandera verificada de Argentina",
+        "bandera verificada de México",
+        "bandera verificada de Brasil"
+      ],
+      "location": "Feria cultural del jardín infantil",
+      "onScreenText": "Argentina, México, Brasil",
+      "audioKeywords": [
+        "Coro final",
+        "Argentina",
+        "México",
+        "Brasil",
+        "Argentina",
+        "México",
+        "Brasil"
+      ],
+      "narrativeMoment": "Coro final: Argentina, México, Brasil.",
+      "visualPrompt": "Ilustración infantil 16:9 para video musical de Dinocho. Tres tarjetas verificadas: Argentina, México y Brasil, bien legibles. Dinocho debe verse siempre igual: dinosaurio pequeño verde, panza crema, espinas naranjas, sin ropa ni accesorios, ojos grandes y expresión happy. Estilo cuento infantil 3D/cartoon limpio, luz cálida, aula segura, colores vivos, sin marcas de agua, sin texto accidental. Usar overlays verificados de: Argentina, México, Brasil.",
+      "safetyNotes": "Escena segura, amable, sin burlas ni ranking de países. Banderas exactas como overlays verificados cuando corresponde."
+    },
+    {
+      "id": "IMG029",
+      "audioCueId": "A029",
+      "time": "03:34-03:41",
+      "path": "03_assets/imagenes_16x9/29_canada_espana_japon_india.png",
+      "sceneDescription": "Cuatro tarjetas verificadas: Canadá, España, Japón e India.",
+      "action": "Dinocho observa con respeto Canadá, España, Japón, India.",
+      "characters": [
+        "Dinocho"
+      ],
+      "visibleEmotion": [
+        "happy"
+      ],
+      "props": [
+        "globo terráqueo",
+        "banderines",
+        "mesa de aula",
+        "bandera verificada de Canadá",
+        "bandera verificada de España",
+        "bandera verificada de Japón",
+        "bandera verificada de India"
+      ],
+      "location": "Feria cultural del jardín infantil",
+      "onScreenText": "Canadá, España, Japón, India",
+      "audioKeywords": [
+        "Coro final",
+        "Canadá",
+        "España",
+        "también",
+        "Japón",
+        "India",
+        "Canadá",
+        "España",
+        "Japón",
+        "India"
+      ],
+      "narrativeMoment": "Coro final: Canadá y España también. Japón, India...",
+      "visualPrompt": "Ilustración infantil 16:9 para video musical de Dinocho. Cuatro tarjetas verificadas: Canadá, España, Japón e India. Dinocho debe verse siempre igual: dinosaurio pequeño verde, panza crema, espinas naranjas, sin ropa ni accesorios, ojos grandes y expresión happy. Estilo cuento infantil 3D/cartoon limpio, luz cálida, aula segura, colores vivos, sin marcas de agua, sin texto accidental. Usar overlays verificados de: Canadá, España, Japón, India.",
+      "safetyNotes": "Escena segura, amable, sin burlas ni ranking de países. Banderas exactas como overlays verificados cuando corresponde."
+    },
+    {
+      "id": "IMG030",
+      "audioCueId": "A030",
+      "time": "03:41-03:46",
+      "path": "03_assets/imagenes_16x9/30_sudafrica_australia.png",
+      "sceneDescription": "Dos tarjetas verificadas: Sudáfrica y Australia con Dinocho celebrando.",
+      "action": "Dinocho observa con respeto Sudáfrica, Australia.",
+      "characters": [
+        "Dinocho"
+      ],
+      "visibleEmotion": [
+        "dance"
+      ],
+      "props": [
+        "globo terráqueo",
+        "banderines",
+        "mesa de aula",
+        "bandera verificada de Sudáfrica",
+        "bandera verificada de Australia"
+      ],
+      "location": "Feria cultural del jardín infantil",
+      "onScreenText": "Sudáfrica, Australia",
+      "audioKeywords": [
+        "Coro final",
+        "Sudáfrica",
+        "Australia",
+        "quiero",
+        "aprender",
+        "Sudáfrica",
+        "Australia"
+      ],
+      "narrativeMoment": "Coro final: Sudáfrica, Australia quiero aprender.",
+      "visualPrompt": "Ilustración infantil 16:9 para video musical de Dinocho. Dos tarjetas verificadas: Sudáfrica y Australia con Dinocho celebrando. Dinocho debe verse siempre igual: dinosaurio pequeño verde, panza crema, espinas naranjas, sin ropa ni accesorios, ojos grandes y expresión dance. Estilo cuento infantil 3D/cartoon limpio, luz cálida, aula segura, colores vivos, sin marcas de agua, sin texto accidental. Usar overlays verificados de: Sudáfrica, Australia.",
+      "safetyNotes": "Escena segura, amable, sin burlas ni ranking de países. Banderas exactas como overlays verificados cuando corresponde."
+    },
+    {
+      "id": "IMG031",
+      "audioCueId": "A031",
+      "time": "03:46-03:48",
+      "path": "03_assets/imagenes_16x9/31_saludo_al_mundo.png",
+      "sceneDescription": "Dinocho saluda al mundo con brillo suave, listo para el outro del canal.",
+      "action": "Dinocho saluda al mundo con brillo suave, listo para el outro del canal.",
+      "characters": [
+        "Dinocho",
+        "maestra",
+        "niños"
+      ],
+      "visibleEmotion": [
+        "warm"
+      ],
+      "props": [
+        "globo terráqueo",
+        "banderines",
+        "mesa de aula"
+      ],
+      "location": "Feria cultural del jardín infantil",
+      "onScreenText": "Respeto y alegría",
+      "audioKeywords": [
+        "Outro",
+        "respeto",
+        "alegría",
+        "mundo",
+        "puedo",
+        "saludar"
+      ],
+      "narrativeMoment": "Outro: Con respeto y alegría, el mundo puedo saludar.",
+      "visualPrompt": "Ilustración infantil 16:9 para video musical de Dinocho. Dinocho saluda al mundo con brillo suave, listo para el outro del canal. Dinocho debe verse siempre igual: dinosaurio pequeño verde, panza crema, espinas naranjas, sin ropa ni accesorios, ojos grandes y expresión warm. Estilo cuento infantil 3D/cartoon limpio, luz cálida, aula segura, colores vivos, sin marcas de agua, sin texto accidental.",
+      "safetyNotes": "Escena segura, amable, sin burlas ni ranking de países. Banderas exactas como overlays verificados cuando corresponde."
+    }
+  ]
+}

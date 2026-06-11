@@ -1,0 +1,145 @@
+{
+  "slug": "dinocho-apaga-la-pantalla",
+  "title": "Dinocho Apaga la Pantalla | Canción Infantil sobre Tiempo de Pantallas",
+  "description": "Dinocho está mirando la pantalla y quiere un ratito más. Con ayuda de mamá, un timer suave y una respiración de uno, dos, tres, aprende a apagar, descansar los ojitos y volver a jugar.\n\nUna canción infantil para acompañar el momento de dejar la tablet, el celular o la televisión con calma, juego y cariño.\n\nEn este video:\n- Tiempo de pantallas para niños\n- Apagar la pantalla sin pelea\n- Respirar uno, dos, tres\n- Descansar los ojitos\n- Volver al juego con Dinocho\n\nSuscríbete a Padres en Acción para más canciones infantiles, cuentos y aventuras para crecer jugando.\n\n#Dinocho #CancionesInfantiles #TiempoDePantallas #VideosParaNiños #PadresEnAccion",
+  "tags": [
+    "canciones infantiles",
+    "Dinocho",
+    "tiempo de pantallas",
+    "pantallas para niños",
+    "apagar la tablet",
+    "dejar el celular",
+    "rutinas para niños",
+    "educación emocional",
+    "respirar uno dos tres",
+    "videos para niños",
+    "Padres en Acción"
+  ],
+  "categoryId": "27",
+  "privacyStatus": "private",
+  "madeForKids": true,
+  "language": "es",
+  "thumbnail": "03_assets/miniaturas/miniatura_dinocho_apaga_la_pantalla.jpg",
+  "audio": "03_assets/audio/dinocho_apaga_la_pantalla.mp3",
+  "audioDir": "03_assets/audio",
+  "imageMetadata": "03_assets/image_scene_metadata.json",
+  "output": "04_render/dinocho_apaga_la_pantalla.mp4",
+  "finalOutput": "04_render/dinocho_apaga_la_pantalla_final_con_outro.mp4",
+  "format": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "videoCrf": 18,
+    "audioBitrate": "192k"
+  },
+  "targetDuration": 135,
+  "fitScenesToAudio": true,
+  "motion": {
+    "enabled": true,
+    "zoom": 0.045,
+    "transitionDuration": 0.7,
+    "transitions": ["fade"],
+    "variants": ["zoomIn", "panRight", "zoomOut", "panLeft", "panDown", "panUp"]
+  },
+  "effects": {
+    "enabled": true,
+    "colorPop": true,
+    "sparkles": true,
+    "lightSweep": true,
+    "vignette": true,
+    "finale": true,
+    "finaleDuration": 18
+  },
+  "channelOutro": {
+    "enabled": true,
+    "video": "Canal/01_branding/outro/outro_dinocho_heygen_aprobado_16x9_suscribete_estrellas_megusta.mp4",
+    "note": "Video largo 16:9: agregar despedida aprobada del canal al final."
+  },
+  "scenes": [
+    {
+      "image": "03_assets/imagenes_16x9/01_pantallita_brilla.png",
+      "duration": 8,
+      "note": "Intro instrumental: Dinocho mira la tablet con curiosidad tranquila."
+    },
+    {
+      "image": "03_assets/imagenes_16x9/02_mirada_absorta.png",
+      "duration": 8,
+      "note": "Dinocho esta absorbido por la pantalla, sin tension."
+    },
+    {
+      "image": "03_assets/imagenes_16x9/03_timer_suave.png",
+      "duration": 8,
+      "note": "El timer amable anuncia que termino el tiempo."
+    },
+    {
+      "image": "03_assets/imagenes_16x9/04_momento_de_cambiar.png",
+      "duration": 8,
+      "note": "Dinocho mira la alternativa de juego y empieza el cambio."
+    },
+    {
+      "image": "03_assets/imagenes_16x9/05_un_ratito_mas.png",
+      "duration": 8,
+      "note": "Pequena frustracion: quiere un ratito mas."
+    },
+    {
+      "image": "03_assets/imagenes_16x9/06_mama_acompana.png",
+      "duration": 8,
+      "note": "Mama Dino acompana y muestra el reloj con ternura."
+    },
+    {
+      "image": "03_assets/imagenes_16x9/07_abrazo_con_amor.png",
+      "duration": 8,
+      "note": "Mama valida con un abrazo suave."
+    },
+    {
+      "image": "03_assets/imagenes_16x9/08_mano_al_pecho.png",
+      "duration": 8,
+      "note": "Dinocho pone la mano al pecho para respirar."
+    },
+    {
+      "image": "03_assets/imagenes_16x9/09_respiro_suave.png",
+      "duration": 8,
+      "note": "Respiracion uno, dos, tres con luces seguras."
+    },
+    {
+      "image": "03_assets/imagenes_16x9/10_pantallita_hasta_despues.png",
+      "duration": 8,
+      "note": "Dinocho se despide de la pantalla."
+    },
+    {
+      "image": "03_assets/imagenes_16x9/11_guardo_y_apago.png",
+      "duration": 8,
+      "note": "Guarda la tablet y se siente orgulloso."
+    },
+    {
+      "image": "03_assets/imagenes_16x9/12_ojitos_van_a_ver.png",
+      "duration": 8,
+      "note": "Descubre juguetes, libros y juego sin pantalla."
+    },
+    {
+      "image": "03_assets/imagenes_16x9/13_salto_y_juego.png",
+      "duration": 8,
+      "note": "Dinocho salta y juega con el cuerpo."
+    },
+    {
+      "image": "03_assets/imagenes_16x9/14_bloques_y_cancion.png",
+      "duration": 8,
+      "note": "Construye con bloques durante el cierre musical."
+    },
+    {
+      "image": "03_assets/imagenes_16x9/15_cuentos_con_mama.png",
+      "duration": 8,
+      "note": "Lee un cuento con Mama Dino."
+    },
+    {
+      "image": "03_assets/imagenes_16x9/16_bailo_mas.png",
+      "duration": 8,
+      "note": "Baila feliz con Mama Dino."
+    },
+    {
+      "image": "03_assets/imagenes_16x9/17_dinocho_brilla_sin_pantalla.png",
+      "duration": 7,
+      "note": "Cierre feliz del video principal: Dinocho brilla sin pantalla."
+    }
+  ]
+}

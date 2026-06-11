@@ -1,0 +1,16 @@
+{
+  "purpose": "Placa final estándar para Shorts del canal Padres en Acción.",
+  "format": "1080x1920, 9:16",
+  "usage": "Usar como cierre estático o placa animada simple en Shorts. No usar el video final/outro 16:9 de videos largos.",
+  "text": [
+    "Padres en Acción",
+    "Suscríbete",
+    "Canciones y cuentos para crecer jugando"
+  ],
+  "sourceLogo": "Canal/01_branding/assets_recomendados/picture_dinocho_800x800.png",
+  "outputs": {
+    "png": "Canal/01_branding/shorts/shorts_endcard_logo_suscribete_1080x1920.png",
+    "video": "Canal/01_branding/shorts/shorts_endcard_logo_suscribete_4s.mp4",
+    "preview": "Canal/01_branding/shorts/shorts_endcard_logo_suscribete_preview.jpg"
+  }
+}

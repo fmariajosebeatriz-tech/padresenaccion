@@ -1,0 +1,42 @@
+{
+  "generatedAt": "2026-06-05T02:27:41.784Z",
+  "status": "ok",
+  "project": "Videos/Dinocho_Palabras_Magicas",
+  "video": "Videos/Dinocho_Palabras_Magicas/04_render/dinocho_palabras_magicas_profesional_nueva_cancion_letras_sincronizadas_final_con_outro.mp4",
+  "expected": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "aspect": "16:9"
+  },
+  "media": {
+    "durationSeconds": 91.454,
+    "duration": "1:31",
+    "size": "50.1 MB",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "hasAudio": true
+  },
+  "captures": [
+    "Videos/Dinocho_Palabras_Magicas/01_documentos/qa_letras_sincronizadas/captures/inicio_0002s.jpg",
+    "Videos/Dinocho_Palabras_Magicas/01_documentos/qa_letras_sincronizadas/captures/medio_0046s.jpg",
+    "Videos/Dinocho_Palabras_Magicas/01_documentos/qa_letras_sincronizadas/captures/cierre_0089s.jpg"
+  ],
+  "contactSheet": "Videos/Dinocho_Palabras_Magicas/01_documentos/qa_letras_sincronizadas/contact_sheet.jpg",
+  "silence": {
+    "count": 0,
+    "longestSeconds": 0,
+    "summary": null
+  },
+  "black": {
+    "count": 0,
+    "longestSeconds": 0,
+    "summary": null
+  },
+  "errors": [],
+  "warnings": [],
+  "suggestions": []
+}

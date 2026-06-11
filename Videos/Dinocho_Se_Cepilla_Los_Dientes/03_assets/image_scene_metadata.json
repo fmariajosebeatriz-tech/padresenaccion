@@ -1,0 +1,390 @@
+[
+  {
+    "id": "IMG011",
+    "image": "03_assets/imagenes/11_despues_de_cenar_pasillo.png",
+    "scene": "Despu?s de cenar",
+    "visualDescription": "Dinocho camina desde la zona de cena hacia el ba?o con pijama y un juguete peque?o.",
+    "mainAction": "Dinocho se acerca al ba?o para empezar la rutina.",
+    "emotion": "Curiosidad con un poquito de resistencia",
+    "props": [
+      "pijama",
+      "juguete peque?o",
+      "puerta del ba?o",
+      "luz c?lida"
+    ],
+    "audioKeywords": [
+      "termin? la cena",
+      "vamos al ba?o",
+      "rutina"
+    ],
+    "safetyNotes": "Mostrar transici?n suave, sin apuro ni reto."
+  },
+  {
+    "id": "IMG001",
+    "image": "03_assets/imagenes/01_bano_calido_rutina.png",
+    "scene": "Ba?o c?lido de rutina",
+    "visualDescription": "Dinocho entra al ba?o antes de dormir, con cepillo y vasito visibles en el lavamanos.",
+    "mainAction": "Dinocho descubre que lleg? el momento de cepillarse.",
+    "emotion": "Curiosidad tranquila",
+    "props": [
+      "cepillo infantil",
+      "vasito",
+      "lavamanos",
+      "espejo",
+      "pijama"
+    ],
+    "audioKeywords": [
+      "cepillo",
+      "comenzar"
+    ],
+    "safetyNotes": "No mostrar presi?n ni reto adulto."
+  },
+  {
+    "id": "IMG002",
+    "image": "03_assets/imagenes/02_quiere_seguir_jugando.png",
+    "scene": "Dinocho quiere seguir jugando",
+    "visualDescription": "Dinocho mira el cepillo mientras sostiene un juguete peque?o.",
+    "mainAction": "Dinocho muestra que le cuesta empezar.",
+    "emotion": "Duda suave",
+    "props": [
+      "juguete peque?o",
+      "cepillo",
+      "vasito"
+    ],
+    "audioKeywords": [
+      "me cuesta empezar",
+      "jugar un ratito m?s"
+    ],
+    "safetyNotes": "Evitar berrinche intenso o verg?enza."
+  },
+  {
+    "id": "IMG003",
+    "image": "03_assets/imagenes/03_papa_dino_acompana.png",
+    "scene": "Pap? Dino acompa?a",
+    "visualDescription": "Pap? Dino se agacha a la altura de Dinocho y le muestra el cepillo con paciencia.",
+    "mainAction": "Pap? Dino valida y propone cantar.",
+    "emotion": "Confianza",
+    "props": [
+      "cepillo",
+      "vasito",
+      "toalla"
+    ],
+    "audioKeywords": [
+      "lo s?",
+      "podemos cantar",
+      "paso a paso"
+    ],
+    "safetyNotes": "Pap? Dino no reta ni se?ala."
+  },
+  {
+    "id": "IMG012",
+    "image": "03_assets/imagenes/12_elige_cepillo.png",
+    "scene": "Elijo mi cepillo",
+    "visualDescription": "Dinocho elige entre cepillos infantiles mientras Pap? Dino acompa?a con paciencia.",
+    "mainAction": "Dinocho participa en la rutina tomando una decisi?n peque?a.",
+    "emotion": "Inter?s y autonom?a",
+    "props": [
+      "cepillos infantiles",
+      "vasito",
+      "lavamanos",
+      "espejo"
+    ],
+    "audioKeywords": [
+      "elige",
+      "mi cepillo",
+      "vamos a empezar"
+    ],
+    "safetyNotes": "Cepillos sin marca y de tama?o infantil."
+  },
+  {
+    "id": "IMG013",
+    "image": "03_assets/imagenes/13_pasta_poquito.png",
+    "scene": "Poquita pasta",
+    "visualDescription": "Pap? Dino ayuda a poner una cantidad peque?a de pasta dental sobre el cepillo.",
+    "mainAction": "Dinocho aprende que alcanza con poquito.",
+    "emotion": "Confianza pr?ctica",
+    "props": [
+      "cepillo",
+      "pasta sin marca",
+      "vasito",
+      "lavamanos"
+    ],
+    "audioKeywords": [
+      "poquito",
+      "pasta",
+      "suavecito"
+    ],
+    "safetyNotes": "No usar marcas ni cantidades exageradas."
+  },
+  {
+    "id": "IMG014",
+    "image": "03_assets/imagenes/14_moja_cepillo.png",
+    "scene": "Mojo el cepillo",
+    "visualDescription": "Dinocho moja el cepillo con un chorrito peque?o de agua.",
+    "mainAction": "Dinocho prepara el cepillo antes de empezar.",
+    "emotion": "Concentraci?n tranquila",
+    "props": [
+      "grifo",
+      "cepillo",
+      "vasito",
+      "toalla"
+    ],
+    "audioKeywords": [
+      "agua",
+      "preparo",
+      "cepillo"
+    ],
+    "safetyNotes": "Agua controlada, sin salpicaduras peligrosas."
+  },
+  {
+    "id": "IMG004",
+    "image": "03_assets/imagenes/04_cepillo_juego_timer.png",
+    "scene": "El cepillo se vuelve juego",
+    "visualDescription": "Cepillo, vasito y timer brillan suavemente como una mini aventura.",
+    "mainAction": "La rutina se transforma en juego cantable.",
+    "emotion": "Entusiasmo",
+    "props": [
+      "cepillo",
+      "reloj de arena",
+      "burbujas",
+      "estrellas"
+    ],
+    "audioKeywords": [
+      "cosquillas",
+      "la canci?n empieza"
+    ],
+    "safetyNotes": "Brillo m?gico suave, no saturado."
+  },
+  {
+    "id": "IMG015",
+    "image": "03_assets/imagenes/15_primer_intento_ritmo.png",
+    "scene": "Primer intento con ritmo",
+    "visualDescription": "Dinocho hace el primer movimiento de cepillado mirando el espejo.",
+    "mainAction": "Dinocho empieza a cepillarse siguiendo la canci?n.",
+    "emotion": "Orgullo inicial",
+    "props": [
+      "cepillo",
+      "espejo",
+      "timer",
+      "vasito"
+    ],
+    "audioKeywords": [
+      "empiezo",
+      "ritmo",
+      "suavecito"
+    ],
+    "safetyNotes": "Espuma m?nima y gesto amable."
+  },
+  {
+    "id": "IMG005",
+    "image": "03_assets/imagenes/05_arriba_abajo.png",
+    "scene": "Arriba y abajo",
+    "visualDescription": "Dinocho practica cepillado vertical frente al espejo.",
+    "mainAction": "Dinocho cepilla arriba y abajo.",
+    "emotion": "Concentraci?n alegre",
+    "props": [
+      "cepillo",
+      "espejo",
+      "espuma m?nima"
+    ],
+    "audioKeywords": [
+      "arriba",
+      "abajo",
+      "suavecito"
+    ],
+    "safetyNotes": "Espuma m?nima y gesto seguro."
+  },
+  {
+    "id": "IMG006",
+    "image": "03_assets/imagenes/06_atras_adelante.png",
+    "scene": "Atr?s y adelante",
+    "visualDescription": "Dinocho practica el movimiento de atr?s y adelante con cuidado.",
+    "mainAction": "Dinocho completa otra parte de la rutina.",
+    "emotion": "Orgullo tranquilo",
+    "props": [
+      "cepillo",
+      "timer",
+      "lavamanos"
+    ],
+    "audioKeywords": [
+      "atr?s",
+      "adelante",
+      "dientes de atr?s"
+    ],
+    "safetyNotes": "No mostrar interior de boca de forma desagradable."
+  },
+  {
+    "id": "IMG016",
+    "image": "03_assets/imagenes/16_papa_imita_espejo.png",
+    "scene": "Juego de imitar",
+    "visualDescription": "Pap? Dino imita el movimiento de cepillado junto a Dinocho frente al espejo.",
+    "mainAction": "El adulto convierte el aprendizaje en un juego compartido.",
+    "emotion": "Complicidad alegre",
+    "props": [
+      "cepillos",
+      "espejo",
+      "lavamanos",
+      "vasito"
+    ],
+    "audioKeywords": [
+      "como juego",
+      "me acompa?a",
+      "cantamos"
+    ],
+    "safetyNotes": "Acompa?amiento sin burla ni presi?n."
+  },
+  {
+    "id": "IMG017",
+    "image": "03_assets/imagenes/17_muelitas_suaves.png",
+    "scene": "Muelitas suaves",
+    "visualDescription": "Dinocho cepilla la zona de atr?s de forma amigable y no cl?nica.",
+    "mainAction": "Dinocho recuerda cepillar tambi?n las muelitas.",
+    "emotion": "Atenci?n y confianza",
+    "props": [
+      "cepillo",
+      "espejo",
+      "timer",
+      "espuma m?nima"
+    ],
+    "audioKeywords": [
+      "muelitas",
+      "atr?s",
+      "suave"
+    ],
+    "safetyNotes": "Evitar primer?simos planos de boca o detalles desagradables."
+  },
+  {
+    "id": "IMG007",
+    "image": "03_assets/imagenes/07_dos_minutitos.png",
+    "scene": "Dos minutitos",
+    "visualDescription": "Timer infantil con Dinocho bailando suavemente mientras se cepilla.",
+    "mainAction": "La canci?n ayuda a esperar el tiempo de cepillado.",
+    "emotion": "Juego y paciencia",
+    "props": [
+      "reloj de arena",
+      "burbujas",
+      "cepillo"
+    ],
+    "audioKeywords": [
+      "tic tac",
+      "dos minutitos",
+      "campana"
+    ],
+    "safetyNotes": "No convertir el tiempo en presi?n."
+  },
+  {
+    "id": "IMG008",
+    "image": "03_assets/imagenes/08_pido_ayuda.png",
+    "scene": "Pido ayuda para terminar",
+    "visualDescription": "Dinocho mira a Pap? Dino y pide ayuda con el cepillo.",
+    "mainAction": "Dinocho aprende a pedir ayuda para continuar una rutina.",
+    "emotion": "Seguridad",
+    "props": [
+      "cepillo",
+      "vasito",
+      "toalla"
+    ],
+    "audioKeywords": [
+      "ay?dame",
+      "rutina puedo cuidar"
+    ],
+    "safetyNotes": "Mostrar autonom?a acompa?ada."
+  },
+  {
+    "id": "IMG018",
+    "image": "03_assets/imagenes/18_enjuague_vasito.png",
+    "scene": "Enjuague con vasito",
+    "visualDescription": "Dinocho se enjuaga con un vasito peque?o mientras Pap? Dino celebra el avance.",
+    "mainAction": "Dinocho completa el paso de enjuague.",
+    "emotion": "Orgullo sereno",
+    "props": [
+      "vasito",
+      "lavamanos",
+      "cepillo",
+      "toalla"
+    ],
+    "audioKeywords": [
+      "enjuago",
+      "vasito",
+      "ya casi est?"
+    ],
+    "safetyNotes": "No mostrar salpicaduras ni escupida directa."
+  },
+  {
+    "id": "IMG019",
+    "image": "03_assets/imagenes/19_guarda_cepillo.png",
+    "scene": "Guardo mi cepillo",
+    "visualDescription": "Dinocho guarda el cepillo en el vaso y deja el lavamanos ordenado.",
+    "mainAction": "Dinocho cierra la rutina con orden y calma.",
+    "emotion": "Responsabilidad alegre",
+    "props": [
+      "vasito",
+      "cepillo",
+      "toallita",
+      "lavamanos"
+    ],
+    "audioKeywords": [
+      "guardo",
+      "listo",
+      "rutina"
+    ],
+    "safetyNotes": "Orden sin exigencia adulta."
+  },
+  {
+    "id": "IMG009",
+    "image": "03_assets/imagenes/09_sonrisa_brillante.png",
+    "scene": "Sonrisa brillante",
+    "visualDescription": "Dinocho sostiene el cepillo y sonr?e con brillo suave.",
+    "mainAction": "Dinocho termina la rutina y se siente bien.",
+    "emotion": "Alegr?a serena",
+    "props": [
+      "cepillo",
+      "vasito",
+      "estrellas suaves"
+    ],
+    "audioKeywords": [
+      "sonrisa brillante",
+      "listo"
+    ],
+    "safetyNotes": "No exagerar dientes perfectos ni promesas m?dicas."
+  },
+  {
+    "id": "IMG020",
+    "image": "03_assets/imagenes/20_rutina_lograda.png",
+    "scene": "Rutina lograda",
+    "visualDescription": "Dinocho y Pap? Dino celebran con un choque de manos suave y estrellas peque?as.",
+    "mainAction": "La familia celebra el logro sin presi?n.",
+    "emotion": "Alegr?a y conexi?n",
+    "props": [
+      "cepillo guardado",
+      "estrellas suaves",
+      "lavamanos",
+      "pijama"
+    ],
+    "audioKeywords": [
+      "lo logr?",
+      "sonrisa",
+      "bien hecho"
+    ],
+    "safetyNotes": "Celebraci?n suave, sin exceso de est?mulos."
+  },
+  {
+    "id": "IMG010",
+    "image": "03_assets/imagenes/10_listo_para_cuento.png",
+    "scene": "Listo para cuento",
+    "visualDescription": "Dinocho con pijama escucha un cuento junto a Pap? Dino.",
+    "mainAction": "La rutina termina con calma familiar.",
+    "emotion": "Calma y conexi?n",
+    "props": [
+      "cuento",
+      "pijama",
+      "luz c?lida"
+    ],
+    "audioKeywords": [
+      "cuento",
+      "descansar",
+      "ma?ana vuelve"
+    ],
+    "safetyNotes": "Cierre reparador, sin presi?n comercial."
+  }
+]

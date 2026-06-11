@@ -1,0 +1,111 @@
+{
+  "slug": "dinocho-maravillas-del-mundo",
+  "title": "Dinocho y las maravillas del mundo | Cancion infantil para aprender y cuidar",
+  "descriptionFile": "01_documentos/youtube_pack.md",
+  "madeForKids": true,
+  "language": "es",
+  "categoryId": "27",
+  "thumbnail": "03_assets/miniaturas/miniatura_dinocho_maravillas.png",
+  "audioDir": "03_assets/audio",
+  "output": "04_render/dinocho_maravillas_del_mundo.mp4",
+  "format": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "videoCrf": 18,
+    "audioBitrate": "192k"
+  },
+  "motion": {
+    "enabled": true,
+    "zoom": 0.06,
+    "transitionDuration": 0.9,
+    "transitions": ["fade", "mapGlow"],
+    "variants": ["zoomIn", "panRight", "zoomOut", "panLeft"]
+  },
+  "effects": {
+    "enabled": true,
+    "colorPop": true,
+    "sparkles": true,
+    "lightSweep": true,
+    "vignette": false,
+    "finale": true
+  },
+  "scenes": [
+    {
+      "image": "03_assets/imagenes/01_mapa_magico_apertura.png",
+      "duration": 10,
+      "note": "Dinocho descubre el mapa."
+    },
+    {
+      "image": "03_assets/finales/iguazu_falls_dinocho.png",
+      "duration": 12,
+      "note": "Agua: cataratas."
+    },
+    {
+      "image": "03_assets/finales/grand_canyon_dinocho.png",
+      "duration": 12,
+      "note": "Piedra: canon."
+    },
+    {
+      "image": "03_assets/finales/aurora_boreal_dinocho.png",
+      "duration": 12,
+      "note": "Cielo: aurora."
+    },
+    {
+      "image": "03_assets/finales/everest_dinocho.png",
+      "duration": 12,
+      "note": "Montana: Everest."
+    },
+    {
+      "image": "03_assets/imagenes/20_recap_agua_piedra_cielo_flor.png",
+      "duration": 10,
+      "note": "Recap sensorial."
+    },
+    {
+      "image": "03_assets/finales/great_wall_dinocho.png",
+      "duration": 12,
+      "note": "Historia: muralla."
+    },
+    {
+      "image": "03_assets/finales/chichen_itza_dinocho.png",
+      "duration": 12,
+      "note": "Historia: Chichen Itza."
+    },
+    {
+      "image": "03_assets/finales/machu_picchu_dinocho.png",
+      "duration": 12,
+      "note": "Historia: Machu Picchu."
+    },
+    {
+      "image": "03_assets/finales/colosseum_dinocho.png",
+      "duration": 12,
+      "note": "Historia: Coliseo, sin violencia."
+    },
+    {
+      "image": "03_assets/imagenes/50_dinocho_cuida_flor_y_papel.png",
+      "duration": 12,
+      "note": "Herramienta de cuidado."
+    },
+    {
+      "image": "03_assets/finales/petra_dinocho.png",
+      "duration": 12,
+      "note": "Petra: roca y camino."
+    },
+    {
+      "image": "03_assets/finales/taj_mahal_dinocho.png",
+      "duration": 12,
+      "note": "Taj Mahal: luz."
+    },
+    {
+      "image": "03_assets/finales/great_barrier_reef_dinocho.png",
+      "duration": 12,
+      "note": "Arrecife: cuidado del mar."
+    },
+    {
+      "image": "03_assets/imagenes/99_vuelta_a_casa.png",
+      "duration": 8,
+      "note": "Cierre feliz antes del outro."
+    }
+  ]
+}
+

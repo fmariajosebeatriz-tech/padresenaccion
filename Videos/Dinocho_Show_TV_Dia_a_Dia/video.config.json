@@ -1,0 +1,26 @@
+{
+  "project": "Dinocho_Show_TV_Dia_a_Dia",
+  "title": "El Show de Dinocho | Cosas que me pasaron",
+  "format": "short",
+  "aspectRatio": "9:16",
+  "targetResolution": "1080x1920",
+  "durationTargetSeconds": 42,
+  "concept": "Dinocho habla a cámara como en un show de TV infantil y recuerda situaciones reales de sus videos anteriores para generar empatía.",
+  "character": "Dinocho",
+  "sourceVideos": [
+    "Dinocho Va a la Escuela",
+    "Dinocho Va al Jardín",
+    "Dinocho Tiene Miedo a la Oscuridad",
+    "Dinocho Aprende a Perder",
+    "Dinocho Aprende a Compartir"
+  ],
+  "heygen": {
+    "avatarLookId": "559d4f8634f5432aa07aefae19065198",
+    "avatarLookName": "Dino the Happy Explorer",
+    "voiceId": "2c5a205f23e54a46a124f94d53f250d8",
+    "voiceName": "Curious Diego - Excited",
+    "resolution": "1080p",
+    "expressiveness": "high"
+  },
+  "shortsEndcard": "Canal/01_branding/shorts/shorts_endcard_logo_suscribete_4s.mp4"
+}

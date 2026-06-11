@@ -1,0 +1,23 @@
+# Revision de frames
+
+Video: Videos/Dinocho_Palabras_Magicas/04_render/dinocho_palabras_magicas_calmado_hola_gracias_final_con_outro.mp4
+Duracion: 1:31
+Contact sheet: Videos/Dinocho_Palabras_Magicas/01_documentos/qa_calmado_hola_gracias_frames/contact_sheet.jpg
+
+## Frames
+
+- Videos/Dinocho_Palabras_Magicas/01_documentos/qa_calmado_hola_gracias_frames/frame_0001s.jpg
+- Videos/Dinocho_Palabras_Magicas/01_documentos/qa_calmado_hola_gracias_frames/frame_0005s.jpg
+- Videos/Dinocho_Palabras_Magicas/01_documentos/qa_calmado_hola_gracias_frames/frame_0012s.jpg
+- Videos/Dinocho_Palabras_Magicas/01_documentos/qa_calmado_hola_gracias_frames/frame_0020s.jpg
+- Videos/Dinocho_Palabras_Magicas/01_documentos/qa_calmado_hola_gracias_frames/frame_0024s.jpg
+- Videos/Dinocho_Palabras_Magicas/01_documentos/qa_calmado_hola_gracias_frames/frame_0030s.jpg
+- Videos/Dinocho_Palabras_Magicas/01_documentos/qa_calmado_hola_gracias_frames/frame_0033s.jpg
+- Videos/Dinocho_Palabras_Magicas/01_documentos/qa_calmado_hola_gracias_frames/frame_0044s.jpg
+- Videos/Dinocho_Palabras_Magicas/01_documentos/qa_calmado_hola_gracias_frames/frame_0063s.jpg
+- Videos/Dinocho_Palabras_Magicas/01_documentos/qa_calmado_hola_gracias_frames/frame_0067s.jpg
+- Videos/Dinocho_Palabras_Magicas/01_documentos/qa_calmado_hola_gracias_frames/frame_0073s.jpg
+- Videos/Dinocho_Palabras_Magicas/01_documentos/qa_calmado_hola_gracias_frames/frame_0076s.jpg
+- Videos/Dinocho_Palabras_Magicas/01_documentos/qa_calmado_hola_gracias_frames/frame_0084s.jpg
+- Videos/Dinocho_Palabras_Magicas/01_documentos/qa_calmado_hola_gracias_frames/frame_0089s.jpg
+- Videos/Dinocho_Palabras_Magicas/01_documentos/qa_calmado_hola_gracias_frames/frame_0090s.jpg

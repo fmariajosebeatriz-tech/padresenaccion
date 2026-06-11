@@ -1,0 +1,22 @@
+{
+  "status": "aprobado",
+  "approved_at": "2026-05-31",
+  "brand": "Padres en Acción",
+  "character": "Dinocho",
+  "source": "HeyGen",
+  "heygen_video_id": "db081f77daa04770b84d046969c908a3",
+  "heygen_avatar_look_id": "67f73155b3464fc9834130ad3f0094b0",
+  "file": "outro_dinocho_heygen_aprobado_16x9.mp4",
+  "format": {
+    "aspect_ratio": "16:9",
+    "resolution": "720p",
+    "duration_seconds": 5.496
+  },
+  "script": "Más canciones y cuentos para crecer jugando. Suscríbete a Padres en Acción.",
+  "creative_notes": [
+    "Versión elegida como cierre ganador.",
+    "Piel verde mate, más suave y menos brillante.",
+    "Evitar en futuras variantes el aspecto de peluche, tela, escamas duras, aceite o plástico brillante."
+  ],
+  "recommended_use": "Agregar al final de videos largos como cierre visual de suscripción integrado."
+}

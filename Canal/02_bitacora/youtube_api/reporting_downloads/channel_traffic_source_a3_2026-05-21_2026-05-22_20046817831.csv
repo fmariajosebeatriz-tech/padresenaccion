@@ -1,0 +1,10 @@
+date,channel_id,video_id,live_or_on_demand,subscribed_status,country_code,traffic_source_type,traffic_source_detail,views,engaged_views,watch_time_minutes,average_view_duration_seconds,average_view_duration_percentage,red_views,red_watch_time_minutes
+20260521,UCUTmP0mMT7-rsk_khv_iHyQ,6weX6-hkE48,on_demand,not_subscribed,BR,5,,2,0,0.061666666666666668,0,0,0,0
+20260521,UCUTmP0mMT7-rsk_khv_iHyQ,g24g_ZTmbTI,on_demand,not_subscribed,ES,5,,1,1,0.24741666666666667,14.845,26.043859649122808,0,0
+20260521,UCUTmP0mMT7-rsk_khv_iHyQ,ptuvbwbngIM,on_demand,not_subscribed,ES,5,,1,1,0.15833333333333333,9.5,13.013698630136986,0,0
+20260521,UCUTmP0mMT7-rsk_khv_iHyQ,dVc3bpcAJFI,on_demand,not_subscribed,CO,9,com.xiaomi.scanner,1,1,1.8583333333333334,111.5,99.553571428571431,0,0
+20260521,UCUTmP0mMT7-rsk_khv_iHyQ,6weX6-hkE48,on_demand,not_subscribed,BR,24,unknown,1,1,0.12666666666666668,7.6,24.516129032258064,0,0
+20260521,UCUTmP0mMT7-rsk_khv_iHyQ,gXhDGZFjjiY,on_demand,not_subscribed,MX,5,,1,1,0.57833333333333337,34.7,32.735849056603776,0,0
+20260521,UCUTmP0mMT7-rsk_khv_iHyQ,dVc3bpcAJFI,on_demand,not_subscribed,CO,9,Google Search,2,2,5.5666666666666664,167,149.10714285714286,0,0
+20260521,UCUTmP0mMT7-rsk_khv_iHyQ,3sSiCQy_9rU,on_demand,not_subscribed,NI,5,,1,1,0.015,0.9,0.44554455445544555,0,0
+20260521,UCUTmP0mMT7-rsk_khv_iHyQ,dVc3bpcAJFI,on_demand,not_subscribed,CO,0,unknown,2,2,4.2816666666666663,128.45,114.6875,0,0

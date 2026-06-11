@@ -1,0 +1,42 @@
+{
+  "slug": "dinocho-short-gracias",
+  "title": "Gracias con Dinocho | Palabras Mágicas #Shorts",
+  "description": "Dinocho descubre que decir gracias hace que el día se sienta más amable.\n\nUn Short infantil para practicar buenos modales con música, ternura y juego.\n\nSuscríbete a Padres en Acción para más canciones infantiles, cuentos y aventuras para crecer jugando.\n\n#Shorts #Dinocho #Gracias #CancionesInfantiles #BuenosModales",
+  "tags": [
+    "shorts",
+    "Dinocho",
+    "gracias para niños",
+    "palabras mágicas",
+    "buenos modales infantiles",
+    "canciones infantiles",
+    "educación emocional",
+    "videos para niños",
+    "Padres en Acción"
+  ],
+  "categoryId": "27",
+  "privacyStatus": "private",
+  "madeForKids": true,
+  "language": "es",
+  "thumbnail": "03_assets/miniaturas/miniatura_short_02_gracias_palabra_magica.jpg",
+  "output": "05_shorts/render/short_02_gracias_palabra_magica.mp4",
+  "source": "04_render/dinocho_palabras_magicas_calmado_hola_gracias_final_con_outro.mp4",
+  "image": "03_assets/imagenes_shorts_9x16/short_02_gracias_vertical.png",
+  "durationSeconds": 17.816,
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "aspect": "9:16"
+  },
+  "channelOutro": {
+    "enabled": true,
+    "video": "Canal/01_branding/shorts/shorts_endcard_logo_suscribete_4s.mp4",
+    "note": "Cierre vertical estándar de Shorts; no usa el outro 16:9 del video largo."
+  },
+  "shortTiming": {
+    "startSeconds": 31.6,
+    "contentDurationSeconds": 13.8,
+    "endcardDurationSeconds": 4,
+    "idea": "Momento de gratitud: imagen nueva vertical y letra enfocada en gracias, brillar y palabras mágicas."
+  }
+}

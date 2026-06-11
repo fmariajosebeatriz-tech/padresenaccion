@@ -1,0 +1,44 @@
+{
+  "generatedAt": "2026-06-02T23:30:10.348Z",
+  "status": "ok",
+  "project": "Videos/Dinocho_Aprende_a_Compartir",
+  "video": "Videos/Dinocho_Aprende_a_Compartir/04_render/dinocho_aprende_a_compartir.mp4",
+  "expected": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "aspect": "16:9"
+  },
+  "media": {
+    "durationSeconds": 162.467,
+    "duration": "2:42",
+    "size": "35.6 MB",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "hasAudio": true
+  },
+  "captures": [
+    "Videos/Dinocho_Aprende_a_Compartir/01_documentos/qa_render/captures/inicio_0002s.jpg",
+    "Videos/Dinocho_Aprende_a_Compartir/01_documentos/qa_render/captures/medio_0081s.jpg",
+    "Videos/Dinocho_Aprende_a_Compartir/01_documentos/qa_render/captures/cierre_0160s.jpg"
+  ],
+  "contactSheet": "Videos/Dinocho_Aprende_a_Compartir/01_documentos/qa_render/contact_sheet.jpg",
+  "silence": {
+    "count": 1,
+    "longestSeconds": 2.351,
+    "summary": "Silencios detectados: 1; mas largo 2.351s."
+  },
+  "black": {
+    "count": 0,
+    "longestSeconds": 0,
+    "summary": null
+  },
+  "errors": [],
+  "warnings": [],
+  "suggestions": [
+    "Silencios detectados: 1; mas largo 2.351s."
+  ]
+}

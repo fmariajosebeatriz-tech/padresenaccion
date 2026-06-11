@@ -1,0 +1,42 @@
+{
+  "generatedAt": "2026-06-10T04:49:45.234Z",
+  "status": "ok",
+  "project": "Videos/Dinocho_Se_Cepilla_Los_Dientes",
+  "video": "Videos/Dinocho_Se_Cepilla_Los_Dientes/04_render/dinocho_se_cepilla_los_dientes_final_con_outro.mp4",
+  "expected": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "aspect": "16:9"
+  },
+  "media": {
+    "durationSeconds": 156.779,
+    "duration": "2:37",
+    "size": "52.4 MB",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "hasAudio": true
+  },
+  "captures": [
+    "Videos/Dinocho_Se_Cepilla_Los_Dientes/01_documentos/qa_render/captures/inicio_0002s.jpg",
+    "Videos/Dinocho_Se_Cepilla_Los_Dientes/01_documentos/qa_render/captures/medio_0078s.jpg",
+    "Videos/Dinocho_Se_Cepilla_Los_Dientes/01_documentos/qa_render/captures/cierre_0155s.jpg"
+  ],
+  "contactSheet": "Videos/Dinocho_Se_Cepilla_Los_Dientes/01_documentos/qa_render/contact_sheet.jpg",
+  "silence": {
+    "count": 0,
+    "longestSeconds": 0,
+    "summary": null
+  },
+  "black": {
+    "count": 0,
+    "longestSeconds": 0,
+    "summary": null
+  },
+  "errors": [],
+  "warnings": [],
+  "suggestions": []
+}

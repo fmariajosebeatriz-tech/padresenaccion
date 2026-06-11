@@ -1,0 +1,56 @@
+[
+  {
+    "country": "Argentina",
+    "file": "03_assets/banderas_verificadas/argentina_w640.png",
+    "source": "https://flagcdn.com/w640/ar.png",
+    "use": "Overlay exacto en escena 10."
+  },
+  {
+    "country": "México",
+    "file": "03_assets/banderas_verificadas/mexico_w640.png",
+    "source": "https://flagcdn.com/w640/mx.png",
+    "use": "Overlay exacto en escena 11."
+  },
+  {
+    "country": "Brasil",
+    "file": "03_assets/banderas_verificadas/brasil_w640.png",
+    "source": "https://flagcdn.com/w640/br.png",
+    "use": "Overlay exacto en escena 12."
+  },
+  {
+    "country": "Canadá",
+    "file": "03_assets/banderas_verificadas/canada_w640.png",
+    "source": "https://flagcdn.com/w640/ca.png",
+    "use": "Overlay exacto en escena 13."
+  },
+  {
+    "country": "España",
+    "file": "03_assets/banderas_verificadas/espana_w640.png",
+    "source": "https://flagcdn.com/w640/es.png",
+    "use": "Overlay de apoyo si se decide ampliar países."
+  },
+  {
+    "country": "Japón",
+    "file": "03_assets/banderas_verificadas/japon_w640.png",
+    "source": "https://flagcdn.com/w640/jp.png",
+    "use": "Overlay exacto en escena 14."
+  },
+  {
+    "country": "India",
+    "file": "03_assets/banderas_verificadas/india_w640.png",
+    "source": "https://flagcdn.com/w640/in.png",
+    "use": "Overlay exacto en escena 15."
+  },
+  {
+    "country": "Sudáfrica",
+    "file": "03_assets/banderas_verificadas/sudafrica_w640.png",
+    "source": "https://flagcdn.com/w640/za.png",
+    "use": "Overlay exacto en escena 16."
+  },
+  {
+    "country": "Australia",
+    "file": "03_assets/banderas_verificadas/australia_w640.png",
+    "source": "https://flagcdn.com/w640/au.png",
+    "use": "Overlay de apoyo si se decide ampliar países."
+  }
+]

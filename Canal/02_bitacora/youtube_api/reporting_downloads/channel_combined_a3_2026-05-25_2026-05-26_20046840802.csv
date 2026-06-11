@@ -1,0 +1,9 @@
+date,channel_id,video_id,live_or_on_demand,subscribed_status,country_code,playback_location_type,traffic_source_type,device_type,operating_system,views,engaged_views,watch_time_minutes,average_view_duration_seconds,average_view_duration_percentage,red_views,red_watch_time_minutes
+20260525,UCUTmP0mMT7-rsk_khv_iHyQ,WVS2BNQgYkQ,on_demand,not_subscribed,AR,10,5,102,4,1,1,0.3145,18.87,72.57692307692308,0,0
+20260525,UCUTmP0mMT7-rsk_khv_iHyQ,dVc3bpcAJFI,on_demand,not_subscribed,CO,0,9,104,4,6,6,10.846666666666666,108.46666666666665,96.8452380952381,0,0
+20260525,UCUTmP0mMT7-rsk_khv_iHyQ,dVc3bpcAJFI,on_demand,not_subscribed,CO,0,0,104,4,1,1,2.5339,152.034,135.74464285714285,0,0
+20260525,UCUTmP0mMT7-rsk_khv_iHyQ,-0IrxEVd7OM,on_demand,not_subscribed,PE,0,5,101,2,1,1,0.2178,13.068,15.936585365853659,0,0
+20260525,UCUTmP0mMT7-rsk_khv_iHyQ,SjCFcSFi55Y,on_demand,not_subscribed,CO,10,5,104,4,2,1,0.85,50.5,88.596491228070178,0,0
+20260525,UCUTmP0mMT7-rsk_khv_iHyQ,dVc3bpcAJFI,on_demand,not_subscribed,CO,0,0,104,5,1,1,1.8586666666666667,111.52,99.571428571428569,0,0
+20260525,UCUTmP0mMT7-rsk_khv_iHyQ,QFv9a7AZYn8,on_demand,not_subscribed,MX,1,9,104,4,1,1,0.012483333333333334,0.749,1.3870370370370371,0,0
+20260525,UCUTmP0mMT7-rsk_khv_iHyQ,adVFytd6Npw,on_demand,not_subscribed,MX,0,5,105,4,1,1,0.033333333333333333,2,1.941747572815534,0,0

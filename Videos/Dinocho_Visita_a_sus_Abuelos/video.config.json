@@ -1,0 +1,221 @@
+{
+  "slug": "dinocho-visita-a-sus-abuelos",
+  "title": "Dinocho visita a sus abuelos | Canción infantil para la familia",
+  "description": "Dinocho está muy emocionado porque va a visitar a sus abuelos. Quiere correr, saltar y contar todo de golpe, pero aprende una forma dulce de disfrutar la visita: saludar con cariño, escuchar con atención, ayudar suavecito y guardar los momentos lindos en el corazón.\n\nUna canción infantil tierna para valorar a los abuelos, compartir historias, practicar la paciencia y vivir el amor familiar con juego y ternura.\n\n#Dinocho #CancionesInfantiles #Abuelos #Familia #VideosParaNiños #PadresEnAccion",
+  "tags": [
+    "Dinocho",
+    "abuelos",
+    "canción para abuelos",
+    "canciones infantiles",
+    "amor familiar",
+    "familia para niños",
+    "visitas familiares",
+    "educación emocional",
+    "videos para niños",
+    "Padres en Acción",
+    "canciones para niños",
+    "aprender jugando"
+  ],
+  "categoryId": "27",
+  "privacyStatus": "private",
+  "madeForKids": true,
+  "language": "es",
+  "thumbnail": "03_assets/miniaturas/miniatura_dinocho_visita_abuelos.jpg",
+  "audio": "03_assets/audio/dinocho_visita_a_sus_abuelos.mp3",
+  "audioDir": "03_assets/audio",
+  "imageMetadata": "03_assets/image_scene_metadata.json",
+  "output": "04_render/dinocho_visita_a_sus_abuelos.mp4",
+  "finalOutput": "04_render/dinocho_visita_a_sus_abuelos_final_con_outro.mp4",
+  "targetDuration": 173.112,
+  "format": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "videoCrf": 18,
+    "audioBitrate": "192k"
+  },
+  "fitScenesToAudio": true,
+  "motion": {
+    "enabled": true,
+    "zoom": 0.045,
+    "transitionDuration": 0.55,
+    "transitions": [
+      "fade"
+    ],
+    "variants": [
+      "zoomIn",
+      "panRight",
+      "zoomOut",
+      "panLeft",
+      "panDown",
+      "panUp"
+    ]
+  },
+  "effects": {
+    "enabled": true,
+    "colorPop": true,
+    "sparkles": true,
+    "lightSweep": true,
+    "vignette": true,
+    "finale": true,
+    "saturation": 1.05,
+    "contrast": 1.03,
+    "brightness": 0.01
+  },
+  "channelOutro": {
+    "enabled": true,
+    "video": "Canal/01_branding/outro/outro_dinocho_heygen_aprobado_16x9_suscribete_estrellas_megusta.mp4"
+  },
+  "scenes": [
+    {
+      "image": "03_assets/imagenes/01_prepara_dibujo.png",
+      "duration": 5.77,
+      "note": "Dinocho prepara un dibujo para los abuelos."
+    },
+    {
+      "image": "03_assets/imagenes/02_elige_flor.png",
+      "duration": 5.77,
+      "note": "Dinocho elige una flor de papel."
+    },
+    {
+      "image": "03_assets/imagenes/03_sale_con_papa.png",
+      "duration": 5.77,
+      "note": "Dinocho sale con Papá Dino hacia la visita."
+    },
+    {
+      "image": "03_assets/imagenes/04_camina_jardin.png",
+      "duration": 5.77,
+      "note": "Camina por un jardín tranquilo."
+    },
+    {
+      "image": "03_assets/imagenes/05_ve_casa_abuelos.png",
+      "duration": 5.77,
+      "note": "Ve la casa cálida de sus abuelos."
+    },
+    {
+      "image": "03_assets/imagenes/06_abuelos_en_puerta.png",
+      "duration": 5.77,
+      "note": "Abuela Dina y Abuelo Tato esperan en la puerta."
+    },
+    {
+      "image": "03_assets/imagenes/07_quiere_correr.png",
+      "duration": 5.77,
+      "note": "Dinocho quiere correr de emoción."
+    },
+    {
+      "image": "03_assets/imagenes/08_respira_123.png",
+      "duration": 5.77,
+      "note": "Dinocho respira uno, dos, tres."
+    },
+    {
+      "image": "03_assets/imagenes/09_toca_puerta.png",
+      "duration": 5.77,
+      "note": "Toca la puerta con suavidad."
+    },
+    {
+      "image": "03_assets/imagenes/10_saludo_carinio.png",
+      "duration": 5.77,
+      "note": "Saluda con cariño antes de entrar."
+    },
+    {
+      "image": "03_assets/imagenes/11_abrazo_suavecito.png",
+      "duration": 5.77,
+      "note": "Abrazo suavecito con los abuelos."
+    },
+    {
+      "image": "03_assets/imagenes/12_muestra_dibujo.png",
+      "duration": 5.77,
+      "note": "Dinocho muestra su dibujo."
+    },
+    {
+      "image": "03_assets/imagenes/13_merienda_mantel.png",
+      "duration": 5.77,
+      "note": "Abuela Dina prepara la merienda."
+    },
+    {
+      "image": "03_assets/imagenes/14_pan_con_miel.png",
+      "duration": 5.77,
+      "note": "Pan, fruta y vasitos en la mesa."
+    },
+    {
+      "image": "03_assets/imagenes/15_album_familiar.png",
+      "duration": 5.77,
+      "note": "Abuela Dina abre el álbum familiar."
+    },
+    {
+      "image": "03_assets/imagenes/16_mira_fotos.png",
+      "duration": 5.77,
+      "note": "Dinocho mira las fotos con atención."
+    },
+    {
+      "image": "03_assets/imagenes/17_abuelo_cuenta.png",
+      "duration": 5.77,
+      "note": "Abuelo Tato cuenta una historia."
+    },
+    {
+      "image": "03_assets/imagenes/18_dinocho_pregunta.png",
+      "duration": 5.77,
+      "note": "Dinocho pregunta con la manito levantada."
+    },
+    {
+      "image": "03_assets/imagenes/19_tren_bloques.png",
+      "duration": 5.77,
+      "note": "Arman un tren de bloques."
+    },
+    {
+      "image": "03_assets/imagenes/20_turno_abuelo.png",
+      "duration": 5.77,
+      "note": "El abuelo mueve el tren por turnos."
+    },
+    {
+      "image": "03_assets/imagenes/21_turno_dinocho.png",
+      "duration": 5.77,
+      "note": "Dinocho espera y juega su turno."
+    },
+    {
+      "image": "03_assets/imagenes/22_abuela_canta.png",
+      "duration": 5.77,
+      "note": "Abuela Dina canta con dulzura."
+    },
+    {
+      "image": "03_assets/imagenes/23_palmas_familia.png",
+      "duration": 5.77,
+      "note": "Todos hacen palmas suaves."
+    },
+    {
+      "image": "03_assets/imagenes/24_pone_servilletas.png",
+      "duration": 5.77,
+      "note": "Dinocho pone servilletas en la mesa."
+    },
+    {
+      "image": "03_assets/imagenes/25_lleva_flor.png",
+      "duration": 5.77,
+      "note": "Dinocho lleva una flor para decorar."
+    },
+    {
+      "image": "03_assets/imagenes/26_riega_planta.png",
+      "duration": 5.77,
+      "note": "Riega una planta con Abuelo Tato."
+    },
+    {
+      "image": "03_assets/imagenes/27_merienda_todos.png",
+      "duration": 5.77,
+      "note": "Todos comparten la merienda."
+    },
+    {
+      "image": "03_assets/imagenes/28_foto_familiar.png",
+      "duration": 5.77,
+      "note": "Foto familiar imaginaria."
+    },
+    {
+      "image": "03_assets/imagenes/29_guarda_corazon.png",
+      "duration": 5.77,
+      "note": "Dinocho guarda el recuerdo en el corazón."
+    },
+    {
+      "image": "03_assets/imagenes/30_hasta_pronto.png",
+      "duration": 5.77,
+      "note": "Hasta pronto en la puerta, con alegría."
+    }
+  ]
+}

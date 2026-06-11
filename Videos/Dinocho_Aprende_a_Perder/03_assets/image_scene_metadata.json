@@ -1,0 +1,1036 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Metadata narrativa para cruzar cada imagen con la transcripción del audio y sincronizar escenas por intención, emoción y palabras clave.",
+  "requiredFields": [
+    "id",
+    "path",
+    "sceneDescription",
+    "characters",
+    "action",
+    "visibleEmotion",
+    "location",
+    "props",
+    "onScreenText",
+    "audioKeywords",
+    "narrativeMoment",
+    "safetyNotes"
+  ],
+  "matchingStrategy": "Cruzar audioKeywords, sceneDescription, action, visibleEmotion y narrativeMoment contra texto/contexto de la transcripción por intervalos.",
+  "assets": [
+    {
+      "id": "portada_bloques",
+      "path": "03_assets/imagenes/01_portada_bloques.png",
+      "type": "illustration",
+      "sceneDescription": "Dinocho aparece feliz en un cuarto de juegos luminoso, rodeado de bloques de colores listos para construir.",
+      "characters": [
+        "Dinocho"
+      ],
+      "action": "Presentar el juego y abrir la historia con energía alegre.",
+      "visibleEmotion": [
+        "alegría",
+        "curiosidad",
+        "entusiasmo"
+      ],
+      "location": "cuarto de juegos infantil",
+      "props": [
+        "bloques",
+        "juguetes",
+        "alfombra"
+      ],
+      "onScreenText": "",
+      "audioKeywords": [
+        "música",
+        "Dinocho",
+        "jugar",
+        "bloques",
+        "empezar",
+        "construir"
+      ],
+      "narrativeMoment": "intro alegre antes del conflicto",
+      "safetyNotes": "Escena calma, colorida y segura."
+    },
+    {
+      "id": "numa_gana",
+      "path": "03_assets/imagenes/02_numa_gana.png",
+      "type": "illustration",
+      "sceneDescription": "Numa muestra su torre terminada y se ve contenta mientras Dinocho observa el resultado del juego.",
+      "characters": [
+        "Dinocho",
+        "Numa"
+      ],
+      "action": "Mostrar que Numa termina primero o gana la ronda.",
+      "visibleEmotion": [
+        "alegría de Numa",
+        "sorpresa de Dinocho"
+      ],
+      "location": "cuarto de juegos infantil",
+      "props": [
+        "torre de bloques",
+        "bloques de colores"
+      ],
+      "onScreenText": "",
+      "audioKeywords": [
+        "Numa",
+        "gana",
+        "termina",
+        "torre",
+        "firme",
+        "primero"
+      ],
+      "narrativeMoment": "inicio de la pérdida",
+      "safetyNotes": "La victoria se muestra sin burla ni humillación."
+    },
+    {
+      "id": "torre_caida_enojo",
+      "path": "03_assets/imagenes/03_torre_caida_enojo.png",
+      "type": "illustration",
+      "sceneDescription": "La torre de Dinocho está caída y Dinocho expresa enojo infantil con el cuerpo tenso.",
+      "characters": [
+        "Dinocho"
+      ],
+      "action": "Mostrar la frustración después de que los bloques caen.",
+      "visibleEmotion": [
+        "enojo",
+        "frustración",
+        "tristeza suave"
+      ],
+      "location": "cuarto de juegos infantil",
+      "props": [
+        "bloques caídos",
+        "torre desarmada"
+      ],
+      "onScreenText": "",
+      "audioKeywords": [
+        "perder",
+        "enojo",
+        "gritar",
+        "no quiero jugar",
+        "torre",
+        "piso",
+        "cae"
+      ],
+      "narrativeMoment": "conflicto emocional",
+      "safetyNotes": "Enojo visible pero no agresivo; no mostrar violencia."
+    },
+    {
+      "id": "papa_nombra_enojo",
+      "path": "03_assets/imagenes/04_papa_nombra_enojo.png",
+      "type": "illustration",
+      "sceneDescription": "Papá Dino se acerca a Dinocho con calma para validar lo que siente y ayudarlo a ponerle nombre al enojo.",
+      "characters": [
+        "Dinocho",
+        "Papá Dino"
+      ],
+      "action": "Acompañar, validar y nombrar la emoción.",
+      "visibleEmotion": [
+        "calma adulta",
+        "enojo bajando",
+        "contención"
+      ],
+      "location": "cuarto de juegos infantil",
+      "props": [
+        "bloques",
+        "juguetes"
+      ],
+      "onScreenText": "",
+      "audioKeywords": [
+        "no soy malo",
+        "perder",
+        "enojo",
+        "papá",
+        "nombrar",
+        "calma"
+      ],
+      "narrativeMoment": "adulto contenedor",
+      "safetyNotes": "Adulto cercano, respetuoso y no punitivo."
+    },
+    {
+      "id": "respiro_y_felicito",
+      "path": "03_assets/imagenes/05_respiro_y_felicito.png",
+      "type": "illustration",
+      "sceneDescription": "Dinocho respira más tranquilo y felicita a Numa por su juego.",
+      "characters": [
+        "Dinocho",
+        "Numa"
+      ],
+      "action": "Mostrar reparación social: respirar, mirar al amigo y decir bien jugado.",
+      "visibleEmotion": [
+        "calma",
+        "amabilidad",
+        "orgullo suave"
+      ],
+      "location": "cuarto de juegos infantil",
+      "props": [
+        "bloques",
+        "torre"
+      ],
+      "onScreenText": "",
+      "audioKeywords": [
+        "respiro",
+        "bien jugado",
+        "felicito",
+        "amigo",
+        "calma",
+        "Numa"
+      ],
+      "narrativeMoment": "reparación después del enojo",
+      "safetyNotes": "No forzar disculpa; mostrar aprendizaje positivo."
+    },
+    {
+      "id": "vuelven_a_intentar",
+      "path": "03_assets/imagenes/06_vuelven_a_intentar.png",
+      "type": "illustration",
+      "sceneDescription": "Dinocho y Numa vuelven a jugar juntos y reconstruyen con bloques en un ambiente alegre.",
+      "characters": [
+        "Dinocho",
+        "Numa"
+      ],
+      "action": "Retomar el juego y volver a intentar.",
+      "visibleEmotion": [
+        "alegría",
+        "cooperación",
+        "confianza"
+      ],
+      "location": "cuarto de juegos infantil",
+      "props": [
+        "bloques",
+        "torres",
+        "juguetes"
+      ],
+      "onScreenText": "",
+      "audioKeywords": [
+        "volver a intentar",
+        "otra vez",
+        "jugar",
+        "armar",
+        "empezar de nuevo",
+        "amigo"
+      ],
+      "narrativeMoment": "resolución alegre",
+      "safetyNotes": "Juego compartido sin competencia hostil."
+    },
+    {
+      "id": "dinocho_elige_bloques",
+      "path": "03_assets/imagenes/07_dinocho_elige_bloques.png",
+      "type": "illustration",
+      "sceneDescription": "Dinocho elige bloques de colores con entusiasmo antes de comenzar a construir.",
+      "characters": [
+        "Dinocho"
+      ],
+      "action": "Preparar el juego y presentar la intención de construir.",
+      "visibleEmotion": [
+        "curiosidad",
+        "alegría",
+        "concentración"
+      ],
+      "location": "cuarto de juegos infantil",
+      "props": [
+        "bloques de colores"
+      ],
+      "onScreenText": "",
+      "audioKeywords": [
+        "bloques",
+        "elegir",
+        "jugar",
+        "construir",
+        "empezar"
+      ],
+      "narrativeMoment": "preparación del juego",
+      "safetyNotes": "Actividad infantil simple y segura."
+    },
+    {
+      "id": "numa_llega_a_jugar",
+      "path": "03_assets/imagenes/08_numa_llega_a_jugar.png",
+      "type": "illustration",
+      "sceneDescription": "Numa llega al espacio de juego y se suma a Dinocho para jugar con bloques.",
+      "characters": [
+        "Dinocho",
+        "Numa"
+      ],
+      "action": "Introducir a la amiga y activar el juego compartido.",
+      "visibleEmotion": [
+        "alegría",
+        "amistad",
+        "expectativa"
+      ],
+      "location": "cuarto de juegos infantil",
+      "props": [
+        "bloques",
+        "juguetes"
+      ],
+      "onScreenText": "",
+      "audioKeywords": [
+        "Numa",
+        "amiga",
+        "jugar",
+        "llega",
+        "compartir"
+      ],
+      "narrativeMoment": "presentación de compañera de juego",
+      "safetyNotes": "Vínculo amistoso y cálido."
+    },
+    {
+      "id": "torre_crece_dinocho",
+      "path": "03_assets/imagenes/09_torre_crece_dinocho.png",
+      "type": "illustration",
+      "sceneDescription": "Dinocho construye una torre de bloques que empieza a crecer.",
+      "characters": [
+        "Dinocho"
+      ],
+      "action": "Mostrar progreso y concentración en la construcción.",
+      "visibleEmotion": [
+        "concentración",
+        "alegría",
+        "orgullo"
+      ],
+      "location": "cuarto de juegos infantil",
+      "props": [
+        "torre",
+        "bloques"
+      ],
+      "onScreenText": "",
+      "audioKeywords": [
+        "torre",
+        "crece",
+        "bloques",
+        "construir",
+        "jugar"
+      ],
+      "narrativeMoment": "progreso antes del problema",
+      "safetyNotes": "Escena positiva sin tensión."
+    },
+    {
+      "id": "numa_termina_torre",
+      "path": "03_assets/imagenes/10_numa_termina_torre.png",
+      "type": "illustration",
+      "sceneDescription": "Numa termina su torre antes que Dinocho y la torre se ve firme.",
+      "characters": [
+        "Numa",
+        "Dinocho"
+      ],
+      "action": "Preparar el momento donde Dinocho percibe que perdió.",
+      "visibleEmotion": [
+        "alegría de Numa",
+        "tensión suave de Dinocho"
+      ],
+      "location": "cuarto de juegos infantil",
+      "props": [
+        "torre firme",
+        "bloques"
+      ],
+      "onScreenText": "",
+      "audioKeywords": [
+        "termina",
+        "primero",
+        "torre firme",
+        "Numa",
+        "gana"
+      ],
+      "narrativeMoment": "comparación del resultado",
+      "safetyNotes": "No mostrar burla; solo resultado del juego."
+    },
+    {
+      "id": "torre_tambalea",
+      "path": "03_assets/imagenes/11_torre_tambalea.png",
+      "type": "illustration",
+      "sceneDescription": "La torre de bloques de Dinocho se tambalea y está a punto de caer.",
+      "characters": [
+        "Dinocho"
+      ],
+      "action": "Mostrar el instante previo a la caída.",
+      "visibleEmotion": [
+        "sorpresa",
+        "tensión",
+        "preocupación"
+      ],
+      "location": "cuarto de juegos infantil",
+      "props": [
+        "torre inclinada",
+        "bloques"
+      ],
+      "onScreenText": "",
+      "audioKeywords": [
+        "torre",
+        "tambalea",
+        "cae",
+        "piso",
+        "bloques"
+      ],
+      "narrativeMoment": "anticipación de la pérdida",
+      "safetyNotes": "La caída debe sentirse suave y no peligrosa."
+    },
+    {
+      "id": "bloques_caen_suave",
+      "path": "03_assets/imagenes/12_bloques_caen_suave.png",
+      "type": "illustration",
+      "sceneDescription": "Los bloques caen al piso de forma suave mientras Dinocho mira la torre desarmarse.",
+      "characters": [
+        "Dinocho"
+      ],
+      "action": "Mostrar la torre caída y el detonante del enojo.",
+      "visibleEmotion": [
+        "sorpresa",
+        "frustración inicial"
+      ],
+      "location": "cuarto de juegos infantil",
+      "props": [
+        "bloques caídos",
+        "torre desarmada"
+      ],
+      "onScreenText": "",
+      "audioKeywords": [
+        "torre en el piso",
+        "bloques caídos",
+        "cae",
+        "perdí",
+        "fuego chiquito"
+      ],
+      "narrativeMoment": "detonante visual del conflicto",
+      "safetyNotes": "Caída no violenta; mantener tono infantil."
+    },
+    {
+      "id": "pancita_roja_con_numa",
+      "path": "03_assets/imagenes/13_pancita_roja_con_numa.png",
+      "type": "illustration",
+      "sceneDescription": "Dinocho siente calor en la pancita, marcada en rojo, mientras Numa está cerca sin burlarse.",
+      "characters": [
+        "Dinocho",
+        "Numa"
+      ],
+      "action": "Visualizar la señal corporal del enojo.",
+      "visibleEmotion": [
+        "enojo",
+        "confusión",
+        "acompañamiento"
+      ],
+      "location": "cuarto de juegos infantil",
+      "props": [
+        "bloques",
+        "brillo rojo en pancita"
+      ],
+      "onScreenText": "",
+      "audioKeywords": [
+        "pancita roja",
+        "me arde la panza",
+        "calor",
+        "enojo",
+        "fuego chiquito"
+      ],
+      "narrativeMoment": "cuerpo muestra la emoción",
+      "safetyNotes": "El rojo representa emoción, no daño físico."
+    },
+    {
+      "id": "pancita_roja_close",
+      "path": "03_assets/imagenes/14_pancita_roja_close.png",
+      "type": "illustration",
+      "sceneDescription": "Primer plano de Dinocho mostrando la pancita roja como señal clara de enojo.",
+      "characters": [
+        "Dinocho"
+      ],
+      "action": "Enfatizar visualmente la sensación corporal.",
+      "visibleEmotion": [
+        "enojo",
+        "incomodidad",
+        "necesidad de calma"
+      ],
+      "location": "cuarto de juegos infantil",
+      "props": [
+        "pancita roja",
+        "brillo suave"
+      ],
+      "onScreenText": "",
+      "audioKeywords": [
+        "pancita",
+        "roja",
+        "arde",
+        "calor",
+        "corazón",
+        "aire"
+      ],
+      "narrativeMoment": "detalle emocional para niños",
+      "safetyNotes": "Usar brillo suave, no aspecto de herida."
+    },
+    {
+      "id": "papa_nombra_pancita",
+      "path": "03_assets/imagenes/15_papa_nombra_pancita.png",
+      "type": "illustration",
+      "sceneDescription": "Papá Dino señala o nombra la pancita roja de Dinocho con una actitud tranquila y cuidadosa.",
+      "characters": [
+        "Dinocho",
+        "Papá Dino"
+      ],
+      "action": "Explicar que el cuerpo avisa cuando hay enojo.",
+      "visibleEmotion": [
+        "calma",
+        "comprensión",
+        "acompañamiento"
+      ],
+      "location": "cuarto de juegos infantil",
+      "props": [
+        "pancita roja",
+        "bloques"
+      ],
+      "onScreenText": "",
+      "audioKeywords": [
+        "pancita roja",
+        "corazón pide aire",
+        "papá",
+        "respirar",
+        "enojo"
+      ],
+      "narrativeMoment": "explicación emocional",
+      "safetyNotes": "Validación emocional sin diagnóstico ni miedo."
+    },
+    {
+      "id": "respiro_baja_calor",
+      "path": "03_assets/imagenes/16_respiro_baja_calor.png",
+      "type": "illustration",
+      "sceneDescription": "Dinocho respira despacito y el calor rojo de la pancita empieza a bajar.",
+      "characters": [
+        "Dinocho"
+      ],
+      "action": "Mostrar la herramienta de regulación: respirar hasta tres.",
+      "visibleEmotion": [
+        "calma",
+        "alivio",
+        "control suave"
+      ],
+      "location": "cuarto de juegos infantil",
+      "props": [
+        "brillo rojo bajando",
+        "bloques"
+      ],
+      "onScreenText": "",
+      "audioKeywords": [
+        "uno dos tres",
+        "respira",
+        "sopla",
+        "calma",
+        "baja el calor"
+      ],
+      "narrativeMoment": "herramienta repetible",
+      "safetyNotes": "Respiración lúdica y no terapéutica."
+    },
+    {
+      "id": "pancita_roja_sentado",
+      "path": "03_assets/imagenes/17_pancita_roja_sentado.png",
+      "type": "illustration",
+      "sceneDescription": "Dinocho está sentado con la pancita roja visible, sintiendo enojo pero sin actuar de forma agresiva.",
+      "characters": [
+        "Dinocho"
+      ],
+      "action": "Mostrar una pausa corporal antes de respirar.",
+      "visibleEmotion": [
+        "enojo",
+        "pausa",
+        "necesidad de ayuda"
+      ],
+      "location": "cuarto de juegos infantil",
+      "props": [
+        "pancita roja",
+        "bloques"
+      ],
+      "onScreenText": "",
+      "audioKeywords": [
+        "pancita roja",
+        "me arde",
+        "enojo",
+        "pausa",
+        "respirar"
+      ],
+      "narrativeMoment": "pausa antes de regular",
+      "safetyNotes": "Útil como alternativa si se necesita más variedad visual."
+    },
+    {
+      "id": "papa_invita_respirar",
+      "path": "03_assets/imagenes/18_papa_invita_respirar.png",
+      "type": "illustration",
+      "sceneDescription": "Papá Dino invita a Dinocho a respirar con calma y acompaña el conteo.",
+      "characters": [
+        "Dinocho",
+        "Papá Dino"
+      ],
+      "action": "Guiar la respiración y sostener emocionalmente.",
+      "visibleEmotion": [
+        "calma",
+        "confianza",
+        "cuidado"
+      ],
+      "location": "cuarto de juegos infantil",
+      "props": [
+        "bloques",
+        "luz suave"
+      ],
+      "onScreenText": "",
+      "audioKeywords": [
+        "respira",
+        "uno dos tres",
+        "papá",
+        "aire",
+        "calma"
+      ],
+      "narrativeMoment": "guía adulta de regulación",
+      "safetyNotes": "Cercanía sin invasión; tono tierno."
+    },
+    {
+      "id": "canvas_perdi",
+      "path": "03_assets/canvas/20_canvas_perdi.png",
+      "type": "text_card",
+      "sceneDescription": "Placa visual de refuerzo para nombrar la pérdida y el enojo con palabras simples.",
+      "characters": [],
+      "action": "Resumir verbalmente que perdió y se enojó.",
+      "visibleEmotion": [
+        "enojo nombrado",
+        "claridad"
+      ],
+      "location": "fondo gráfico infantil",
+      "props": [
+        "texto grande",
+        "formas suaves"
+      ],
+      "onScreenText": "Perdí... y me enojé",
+      "audioKeywords": [
+        "perdí",
+        "perder",
+        "enojo",
+        "me enojé"
+      ],
+      "narrativeMoment": "etiqueta emocional del conflicto",
+      "safetyNotes": "Texto breve, legible y sin culpa."
+    },
+    {
+      "id": "canvas_siento_calor",
+      "path": "03_assets/canvas/21_canvas_siento_calor.png",
+      "type": "text_card",
+      "sceneDescription": "Placa visual para explicar que el enojo puede sentirse como calor en el cuerpo.",
+      "characters": [],
+      "action": "Nombrar la sensación corporal de calor.",
+      "visibleEmotion": [
+        "calor",
+        "enojo corporal"
+      ],
+      "location": "fondo gráfico infantil",
+      "props": [
+        "texto grande",
+        "formas cálidas"
+      ],
+      "onScreenText": "Siento calor en la pancita",
+      "audioKeywords": [
+        "calor",
+        "pancita",
+        "arde",
+        "panza",
+        "enojo"
+      ],
+      "narrativeMoment": "señal corporal",
+      "safetyNotes": "Evitar que parezca dolor médico o herida."
+    },
+    {
+      "id": "canvas_respiro_123",
+      "path": "03_assets/canvas/22_canvas_respiro_123.png",
+      "type": "text_card",
+      "sceneDescription": "Placa visual con el conteo de respiración uno, dos, tres.",
+      "characters": [],
+      "action": "Reforzar la herramienta de respirar contando.",
+      "visibleEmotion": [
+        "calma",
+        "orden",
+        "ritmo"
+      ],
+      "location": "fondo gráfico infantil",
+      "props": [
+        "números",
+        "texto grande",
+        "estrellitas"
+      ],
+      "onScreenText": "Uno, dos, tres... respiro",
+      "audioKeywords": [
+        "uno",
+        "dos",
+        "tres",
+        "respira",
+        "respiro",
+        "sopla"
+      ],
+      "narrativeMoment": "coro de regulación",
+      "safetyNotes": "Texto simple para repetir cantando."
+    },
+    {
+      "id": "canvas_felicito",
+      "path": "03_assets/canvas/23_canvas_felicito.png",
+      "type": "text_card",
+      "sceneDescription": "Placa visual para reforzar la frase de felicitar al amigo después de perder.",
+      "characters": [],
+      "action": "Subrayar la conducta social positiva.",
+      "visibleEmotion": [
+        "amabilidad",
+        "alegría compartida"
+      ],
+      "location": "fondo gráfico infantil",
+      "props": [
+        "texto grande",
+        "corazones o estrellas"
+      ],
+      "onScreenText": "Bien jugado",
+      "audioKeywords": [
+        "bien jugado",
+        "felicito",
+        "amigo",
+        "brilla"
+      ],
+      "narrativeMoment": "felicitar al otro",
+      "safetyNotes": "No sonar competitivo; celebrar el vínculo."
+    },
+    {
+      "id": "canvas_vuelvo_a_intentar",
+      "path": "03_assets/canvas/24_canvas_vuelvo_a_intentar.png",
+      "type": "text_card",
+      "sceneDescription": "Placa visual que muestra la frase puedo volver a intentar.",
+      "characters": [],
+      "action": "Reforzar mentalidad de volver a probar.",
+      "visibleEmotion": [
+        "esperanza",
+        "confianza",
+        "alegría"
+      ],
+      "location": "fondo gráfico infantil",
+      "props": [
+        "texto grande",
+        "flechas suaves",
+        "estrellas"
+      ],
+      "onScreenText": "Vuelvo a intentar",
+      "audioKeywords": [
+        "vuelvo a intentar",
+        "intentar después",
+        "empezar de nuevo",
+        "otra vez"
+      ],
+      "narrativeMoment": "resolución y aprendizaje",
+      "safetyNotes": "Mensaje positivo sin presión por ganar."
+    },
+    {
+      "id": "canvas_jugar_es_aprender",
+      "path": "03_assets/canvas/25_canvas_jugar_es_aprender.png",
+      "type": "text_card",
+      "sceneDescription": "Placa final que resume que jugar también es probar, caer y aprender.",
+      "characters": [],
+      "action": "Cerrar la canción con aprendizaje alegre.",
+      "visibleEmotion": [
+        "alegría",
+        "cierre reparador"
+      ],
+      "location": "fondo gráfico infantil",
+      "props": [
+        "texto grande",
+        "estrellas",
+        "colores suaves"
+      ],
+      "onScreenText": "Jugar es aprender",
+      "audioKeywords": [
+        "jugar",
+        "aprender",
+        "probar",
+        "caer",
+        "volver a armar",
+        "continuar"
+      ],
+      "narrativeMoment": "cierre de canción antes del outro",
+      "safetyNotes": "Cierre amplio y esperanzador."
+    },
+    {
+      "id": "dinocho_pide_ayuda",
+      "path": "03_assets/imagenes/19_dinocho_pide_ayuda.png",
+      "type": "illustration",
+      "sceneDescription": "Dinocho pide ayuda a Papá Dino con una mano extendida, mientras Numa acompaña con una actitud amable junto a los bloques caídos.",
+      "characters": [
+        "Dinocho",
+        "Papá Dino",
+        "Numa"
+      ],
+      "action": "Pedir ayuda después de perder y recibir acompañamiento adulto.",
+      "visibleEmotion": [
+        "vulnerabilidad",
+        "confianza",
+        "contención"
+      ],
+      "location": "cuarto de juegos infantil",
+      "props": [
+        "bloques caídos",
+        "alfombra",
+        "juguetes"
+      ],
+      "onScreenText": "",
+      "audioKeywords": [
+        "puedo pedir ayuda",
+        "pedir ayuda",
+        "papá",
+        "ayuda",
+        "bloques",
+        "calma"
+      ],
+      "narrativeMoment": "pedir apoyo antes de empezar de nuevo",
+      "safetyNotes": "Adulto contenedor, sin reto ni vergüenza."
+    },
+    {
+      "id": "dinocho_empieza_de_nuevo",
+      "path": "03_assets/imagenes/20_dinocho_empieza_de_nuevo.png",
+      "type": "illustration",
+      "sceneDescription": "Dinocho coloca los primeros bloques de una nueva construcción, sonriendo con esperanza mientras Numa mira con ternura.",
+      "characters": [
+        "Dinocho",
+        "Numa"
+      ],
+      "action": "Empezar una nueva torre después de calmarse.",
+      "visibleEmotion": [
+        "esperanza",
+        "confianza",
+        "alegría suave"
+      ],
+      "location": "cuarto de juegos infantil",
+      "props": [
+        "bloques",
+        "base nueva",
+        "alfombra"
+      ],
+      "onScreenText": "",
+      "audioKeywords": [
+        "empezar de nuevo",
+        "vuelvo a intentar",
+        "intentar después",
+        "otra vez",
+        "puedo aprender"
+      ],
+      "narrativeMoment": "nuevo intento",
+      "safetyNotes": "Mostrar aprendizaje sin exigir ganar."
+    },
+    {
+      "id": "amigo_brilla",
+      "path": "03_assets/imagenes/21_amigo_brilla.png",
+      "type": "illustration",
+      "sceneDescription": "Numa celebra su torre con un brillo de estrella suave y Dinocho la mira feliz, mostrando que puede alegrarse por su amiga.",
+      "characters": [
+        "Dinocho",
+        "Numa"
+      ],
+      "action": "Celebrar el logro de la amiga sin celos.",
+      "visibleEmotion": [
+        "alegría compartida",
+        "amistad",
+        "orgullo sano"
+      ],
+      "location": "cuarto de juegos infantil",
+      "props": [
+        "torre de bloques",
+        "estrella brillante",
+        "juguetes"
+      ],
+      "onScreenText": "",
+      "audioKeywords": [
+        "mi amigo brilla",
+        "también brillo yo",
+        "amigo",
+        "brilla",
+        "felicito"
+      ],
+      "narrativeMoment": "amistad y alegría por el otro",
+      "safetyNotes": "Brillo mágico suave, sin competencia agresiva."
+    },
+    {
+      "id": "torre_vuelve_a_armar",
+      "path": "03_assets/imagenes/22_torre_vuelve_a_armar.png",
+      "type": "illustration",
+      "sceneDescription": "Dinocho vuelve a armar una torre de bloques con calma mientras Numa lo acompaña sonriendo.",
+      "characters": [
+        "Dinocho",
+        "Numa"
+      ],
+      "action": "Reconstruir la torre después de que cayó.",
+      "visibleEmotion": [
+        "calma",
+        "concentración",
+        "resiliencia"
+      ],
+      "location": "cuarto de juegos infantil",
+      "props": [
+        "torre reconstruida",
+        "bloques",
+        "alfombra"
+      ],
+      "onScreenText": "",
+      "audioKeywords": [
+        "si la torre cae",
+        "la vuelvo a armar",
+        "vuelvo a armar",
+        "torre",
+        "armar"
+      ],
+      "narrativeMoment": "resiliencia concreta",
+      "safetyNotes": "La reparación se ve lúdica y posible."
+    },
+    {
+      "id": "calma_en_el_pecho",
+      "path": "03_assets/imagenes/23_calma_en_el_pecho.png",
+      "type": "illustration",
+      "sceneDescription": "Dinocho respira con los ojos cerrados y una luz dorada suave en el pecho, acompañado por Papá Dino y Numa al fondo.",
+      "characters": [
+        "Dinocho",
+        "Papá Dino",
+        "Numa"
+      ],
+      "action": "Sentir calma en el pecho después de respirar.",
+      "visibleEmotion": [
+        "calma",
+        "alivio",
+        "seguridad"
+      ],
+      "location": "cuarto de juegos infantil",
+      "props": [
+        "luz dorada",
+        "bloques",
+        "alfombra"
+      ],
+      "onScreenText": "",
+      "audioKeywords": [
+        "calma en mi pecho",
+        "puedo continuar",
+        "respira",
+        "corazón",
+        "aire"
+      ],
+      "narrativeMoment": "regulación emocional lograda",
+      "safetyNotes": "Luz simbólica de calma, no representar dolor."
+    },
+    {
+      "id": "canvas_pido_ayuda",
+      "path": "03_assets/canvas/26_canvas_pido_ayuda.png",
+      "type": "text_card",
+      "sceneDescription": "Placa visual que refuerza que pedir ayuda también forma parte de jugar y aprender.",
+      "characters": [],
+      "action": "Nombrar la acción de pedir ayuda con calma.",
+      "visibleEmotion": [
+        "confianza",
+        "calma"
+      ],
+      "location": "fondo gráfico infantil",
+      "props": [
+        "texto grande",
+        "icono de mano",
+        "estrellas"
+      ],
+      "onScreenText": "Pido ayuda con calma",
+      "audioKeywords": [
+        "puedo pedir ayuda",
+        "pido ayuda",
+        "ayuda",
+        "calma"
+      ],
+      "narrativeMoment": "habilidad social de apoyo",
+      "safetyNotes": "Mensaje claro sin dependencia ni regaño."
+    },
+    {
+      "id": "canvas_amigo_brilla",
+      "path": "03_assets/canvas/27_canvas_amigo_brilla.png",
+      "type": "text_card",
+      "sceneDescription": "Placa visual sobre alegrarse por el logro del amigo sin dejar de valorarse a uno mismo.",
+      "characters": [],
+      "action": "Reforzar la frase mi amigo brilla y yo también.",
+      "visibleEmotion": [
+        "amistad",
+        "alegría compartida"
+      ],
+      "location": "fondo gráfico infantil",
+      "props": [
+        "texto grande",
+        "estrellas"
+      ],
+      "onScreenText": "Mi amigo brilla y yo también",
+      "audioKeywords": [
+        "mi amigo brilla",
+        "también brillo yo",
+        "amigo brilla",
+        "brillo"
+      ],
+      "narrativeMoment": "amistad sin comparación dolorosa",
+      "safetyNotes": "Celebrar al otro sin presión competitiva."
+    },
+    {
+      "id": "canvas_vuelvo_a_armar",
+      "path": "03_assets/canvas/28_canvas_vuelvo_a_armar.png",
+      "type": "text_card",
+      "sceneDescription": "Placa visual para la frase la vuelvo a armar.",
+      "characters": [],
+      "action": "Reforzar reconstrucción después de la caída.",
+      "visibleEmotion": [
+        "resiliencia",
+        "confianza"
+      ],
+      "location": "fondo gráfico infantil",
+      "props": [
+        "texto grande",
+        "flechas suaves"
+      ],
+      "onScreenText": "La vuelvo a armar",
+      "audioKeywords": [
+        "la vuelvo a armar",
+        "vuelvo a armar",
+        "torre cae"
+      ],
+      "narrativeMoment": "resiliencia concreta",
+      "safetyNotes": "Mensaje de reparación sin exigencia."
+    },
+    {
+      "id": "canvas_calma_pecho",
+      "path": "03_assets/canvas/29_canvas_calma_pecho.png",
+      "type": "text_card",
+      "sceneDescription": "Placa visual para calma en el pecho después de respirar.",
+      "characters": [],
+      "action": "Nombrar la sensación corporal de calma.",
+      "visibleEmotion": [
+        "calma",
+        "alivio"
+      ],
+      "location": "fondo gráfico infantil",
+      "props": [
+        "texto grande",
+        "círculos de respiración"
+      ],
+      "onScreenText": "Calma en mi pecho",
+      "audioKeywords": [
+        "calma en mi pecho",
+        "pecho",
+        "calma",
+        "puedo continuar"
+      ],
+      "narrativeMoment": "calma corporal",
+      "safetyNotes": "No convertirlo en promesa terapéutica."
+    },
+    {
+      "id": "canvas_paciencia",
+      "path": "03_assets/canvas/30_canvas_paciencia.png",
+      "type": "text_card",
+      "sceneDescription": "Placa visual para cerrar con paciencia y resultado posible.",
+      "characters": [],
+      "action": "Reforzar paciencia y cierre positivo.",
+      "visibleEmotion": [
+        "alegría",
+        "paciencia",
+        "confianza"
+      ],
+      "location": "fondo gráfico infantil",
+      "props": [
+        "texto grande",
+        "estrellas"
+      ],
+      "onScreenText": "Con paciencia sale bien",
+      "audioKeywords": [
+        "con amigos y paciencia",
+        "paciencia",
+        "mi juego sale bien",
+        "sale bien"
+      ],
+      "narrativeMoment": "cierre positivo antes del outro",
+      "safetyNotes": "Mensaje amable, no perfeccionista."
+    }
+  ]
+}

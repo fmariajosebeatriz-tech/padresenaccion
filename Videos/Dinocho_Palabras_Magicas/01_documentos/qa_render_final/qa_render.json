@@ -1,0 +1,42 @@
+{
+  "generatedAt": "2026-06-04T04:11:19.360Z",
+  "status": "ok",
+  "project": null,
+  "video": "Videos/Dinocho_Palabras_Magicas/04_render/dinocho_palabras_magicas_final_con_outro.mp4",
+  "expected": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "aspect": "16:9"
+  },
+  "media": {
+    "durationSeconds": 145.046,
+    "duration": "2:25",
+    "size": "56.4 MB",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "hasAudio": true
+  },
+  "captures": [
+    "Videos/Dinocho_Palabras_Magicas/01_documentos/qa_render_final/captures/inicio_0002s.jpg",
+    "Videos/Dinocho_Palabras_Magicas/01_documentos/qa_render_final/captures/medio_0073s.jpg",
+    "Videos/Dinocho_Palabras_Magicas/01_documentos/qa_render_final/captures/cierre_0143s.jpg"
+  ],
+  "contactSheet": "Videos/Dinocho_Palabras_Magicas/01_documentos/qa_render_final/contact_sheet.jpg",
+  "silence": {
+    "count": 0,
+    "longestSeconds": 0,
+    "summary": null
+  },
+  "black": {
+    "count": 0,
+    "longestSeconds": 0,
+    "summary": null
+  },
+  "errors": [],
+  "warnings": [],
+  "suggestions": []
+}

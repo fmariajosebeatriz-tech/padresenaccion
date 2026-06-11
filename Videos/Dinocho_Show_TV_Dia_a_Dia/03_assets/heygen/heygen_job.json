@@ -1,0 +1,17 @@
+{
+  "videoId": "de6827b4579549928fe6e05b11a96a37",
+  "title": "El Show de Dinocho - Cosas que me pasaron",
+  "statusAtCreation": "waiting",
+  "previousAttempts": [
+    {
+      "videoId": "54634100f0a445b59fcf3b384ad17179",
+      "status": "failed",
+      "failureCode": "RESOLUTION_NOT_ALLOWED",
+      "failureMessage": "HeyGen account does not allow 1080p generation on the current plan."
+    }
+  ],
+  "avatarLookId": "559d4f8634f5432aa07aefae19065198",
+  "voiceId": "2c5a205f23e54a46a124f94d53f250d8",
+  "createdFrom": "HeyGen create_video_from_avatar",
+  "notes": "Clip base 9:16 de Dinocho hablando a cámara como show de TV. Generación vigente en 720p por límite de plan. Pendiente descargar/render final cuando HeyGen complete el procesamiento."
+}

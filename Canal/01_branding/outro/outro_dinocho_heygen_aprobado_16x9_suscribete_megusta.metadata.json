@@ -1,0 +1,23 @@
+{
+  "status": "aprobado_para_revision",
+  "created_at": "2026-05-31",
+  "brand": "Padres en Acción",
+  "source_video": "outro_dinocho_heygen_aprobado_16x9.mp4",
+  "file": "outro_dinocho_heygen_aprobado_16x9_suscribete_megusta.mp4",
+  "preview": "outro_dinocho_heygen_aprobado_16x9_suscribete_megusta_preview.jpg",
+  "format": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30,
+    "duration_seconds": 5.496
+  },
+  "subscribe_animation": {
+    "text": "Suscríbete + Me gusta",
+    "style": "botón rojo suave con burbuja de Me gusta y destellos infantiles",
+    "placement": "esquina inferior derecha",
+    "notes": [
+      "No usa campanita ni pide comentarios, para respetar contenido creado para niños.",
+      "La llamada a suscripción queda integrada al video final y no depende de funciones interactivas de YouTube."
+    ]
+  }
+}

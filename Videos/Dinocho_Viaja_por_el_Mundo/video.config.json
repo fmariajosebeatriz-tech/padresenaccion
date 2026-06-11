@@ -1,0 +1,156 @@
+{
+  "slug": "dinocho-viaja-por-el-mundo",
+  "title": "Dinocho viaja por el mundo | Cancion infantil de aventuras y maravillas",
+  "descriptionFile": "01_documentos/youtube_pack.md",
+  "madeForKids": true,
+  "language": "es",
+  "categoryId": "27",
+  "thumbnail": "03_assets/miniaturas/miniatura_dinocho_viaja_por_el_mundo.png",
+  "youtubeThumbnailUpdate": {
+    "videoId": "VaYUSx6UAjI",
+    "url": "https://www.youtube.com/watch?v=VaYUSx6UAjI",
+    "updatedAt": "2026-06-07",
+    "uploadedFile": "03_assets/miniaturas/miniatura_dinocho_viaja_por_el_mundo_impulso_v2.jpg",
+    "backupFile": "03_assets/miniaturas/miniatura_dinocho_viaja_por_el_mundo_original_2026-06-07.png",
+    "metadataChanged": false
+  },
+  "audioDir": "04_audio",
+  "audioFile": "04_audio/dinocho_viaja_por_el_mundo_suno_original.mp3",
+  "fitScenesToAudio": false,
+  "output": "04_render/dinocho_viaja_por_el_mundo.mp4",
+  "sourceAssetBank": "../Dinocho_Maravillas_del_Mundo/03_assets/finales",
+  "format": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "videoCrf": 18,
+    "audioBitrate": "192k"
+  },
+  "motion": {
+    "enabled": true,
+    "zoom": 0.08,
+    "transitionDuration": 0.45,
+    "transitions": ["fade", "smoothleft", "smoothright"],
+    "variants": ["zoomIn", "panRight", "zoomOut", "panLeft", "panDown", "panUp"]
+  },
+  "effects": {
+    "enabled": true,
+    "colorPop": true,
+    "sparkles": true,
+    "lightSweep": true,
+    "vignette": false,
+    "finale": true
+  },
+  "scenes": [
+    {
+      "image": "03_assets/imagenes/01_mapa_magico_apertura.png",
+      "duration": 7,
+      "note": "00:00-00:07 Mapa, mapa, vueltas da."
+    },
+    {
+      "image": "03_assets/imagenes/02_dinocho_armando_maleta.png",
+      "duration": 7,
+      "note": "00:07-00:14 Con mochila y corazon."
+    },
+    {
+      "image": "03_assets/imagenes/03_dinocho_sale_a_viajar.png",
+      "duration": 6,
+      "note": "00:14-00:20 Dinocho sale de casa para viajar."
+    },
+    {
+      "image": "03_assets/imagenes/04_dinocho_avioneta_ventana.png",
+      "duration": 7.4,
+      "note": "00:20-00:27 Dinocho viaja en avioneta por el cielo antes de cataratas."
+    },
+    {
+      "image": "../Dinocho_Maravillas_del_Mundo/03_assets/finales/iguazu_falls_dinocho.png",
+      "duration": 5.8,
+      "note": "00:27.4-00:33.2 En las cataratas dice shhh."
+    },
+    {
+      "image": "../Dinocho_Maravillas_del_Mundo/03_assets/finales/grand_canyon_dinocho.png",
+      "duration": 6.8,
+      "note": "00:33.2-00:40 En el canon mira abajo, wow."
+    },
+    {
+      "image": "../Dinocho_Maravillas_del_Mundo/03_assets/finales/aurora_boreal_dinocho.png",
+      "duration": 9.84,
+      "note": "00:40-00:49.84 La aurora pinta el cielo."
+    },
+    {
+      "image": "03_assets/imagenes/35_dinocho_mapa_en_avioneta.png",
+      "duration": 9.2,
+      "note": "00:49.84-00:59.04 Dinocho mira el mapa en la avioneta: miro, pregunto y saludo."
+    },
+    {
+      "image": "03_assets/imagenes/04_dinocho_avioneta_ventana.png",
+      "duration": 9.04,
+      "note": "00:59.04-01:08 Viaja, viaja, Dinocho en avioneta."
+    },
+    {
+      "image": "03_assets/imagenes/20_transicion_huellitas_mapa.png",
+      "duration": 8.6,
+      "note": "01:08-01:16.68 Grande es el planeta, bonito explorar."
+    },
+    {
+      "image": "03_assets/imagenes/35_dinocho_mapa_en_avioneta.png",
+      "duration": 2,
+      "note": "01:16.68-01:18.68 Preparacion en avioneta para la gran muralla."
+    },
+    {
+      "image": "../Dinocho_Maravillas_del_Mundo/03_assets/finales/great_wall_dinocho.png",
+      "duration": 5.28,
+      "note": "01:18.68-01:23.96 En la gran muralla sube."
+    },
+    {
+      "image": "../Dinocho_Maravillas_del_Mundo/03_assets/finales/chichen_itza_dinocho.png",
+      "duration": 5.04,
+      "note": "01:23.96-01:29 Chichen Itza mira el cielo."
+    },
+    {
+      "image": "../Dinocho_Maravillas_del_Mundo/03_assets/finales/machu_picchu_dinocho.png",
+      "duration": 15,
+      "note": "01:29-01:44 Machu Picchu entre las nubes."
+    },
+    {
+      "image": "03_assets/imagenes/20_transicion_huellitas_mapa.png",
+      "duration": 8,
+      "note": "01:44-01:52 No es carrera; cada lugar cuenta."
+    },
+    {
+      "image": "../Dinocho_Maravillas_del_Mundo/03_assets/imagenes/50_dinocho_cuida_flor_y_papel.png",
+      "duration": 6,
+      "note": "01:52-01:58 Miro, pregunto, saludo, cuido el agua y la flor."
+    },
+    {
+      "image": "03_assets/imagenes/04_dinocho_avioneta_ventana.png",
+      "duration": 10.2,
+      "note": "01:58-02:08.2 Ultimo estribillo de viaje en avioneta."
+    },
+    {
+      "image": "../Dinocho_Maravillas_del_Mundo/03_assets/finales/taj_mahal_dinocho.png",
+      "duration": 1.8,
+      "note": "02:08.2-02:10 Taj Mahal brilla suave."
+    },
+    {
+      "image": "../Dinocho_Maravillas_del_Mundo/03_assets/finales/petra_dinocho.png",
+      "duration": 2.6,
+      "note": "02:10-02:12.6 Petra canta al caminar."
+    },
+    {
+      "image": "../Dinocho_Maravillas_del_Mundo/03_assets/finales/great_barrier_reef_dinocho.png",
+      "duration": 4.8,
+      "note": "02:12.6-02:17.4 El mar de corales baila."
+    },
+    {
+      "image": "03_assets/imagenes/20_transicion_huellitas_mapa.png",
+      "duration": 9.6,
+      "note": "02:17.4-02:27 Final del estribillo, grande es el planeta."
+    },
+    {
+      "image": "03_assets/imagenes/99_vuelta_a_casa.png",
+      "duration": 18.96,
+      "note": "02:27-02:45.96 Mapa, gracias ya; Dinocho vuelve al hogar."
+    }
+  ]
+}

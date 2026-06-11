@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+  width="1600"
+  height="1600"
+  viewBox="0 0 1600 1600"
+  version="1.1"
+  id="dinocho-vector-canonico-v2"
+  xmlns="http://www.w3.org/2000/svg"
+  xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape">
+  <defs>
+    <linearGradient id="bgWarm" x1="0" y1="0" x2="1600" y2="1600" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFE7A8"/>
+      <stop offset="0.58" stop-color="#FFD3B5"/>
+      <stop offset="1" stop-color="#73C7F2"/>
+    </linearGradient>
+    <radialGradient id="bodyGreen" cx="650" cy="280" r="860" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#A8F575"/>
+      <stop offset="0.42" stop-color="#6CCB4F"/>
+      <stop offset="1" stop-color="#3D9431"/>
+    </radialGradient>
+    <radialGradient id="snoutGreen" cx="615" cy="560" r="530" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#BDF586"/>
+      <stop offset="0.75" stop-color="#78DB58"/>
+      <stop offset="1" stop-color="#58B845"/>
+    </radialGradient>
+    <linearGradient id="bellyCream" x1="650" y1="690" x2="890" y2="1310" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFF6C9"/>
+      <stop offset="0.55" stop-color="#FFE7A8"/>
+      <stop offset="1" stop-color="#FFD565"/>
+    </linearGradient>
+    <linearGradient id="spineOrange" x1="0" y1="0" x2="0" y2="150" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFB84A"/>
+      <stop offset="1" stop-color="#FF7A2F"/>
+    </linearGradient>
+    <linearGradient id="backpackBlue" x1="430" y1="720" x2="595" y2="1080" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4C7DFF"/>
+      <stop offset="1" stop-color="#225BAE"/>
+    </linearGradient>
+    <radialGradient id="eyeWhite" cx="0.42" cy="0.30" r="0.75">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.72" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E9F6FF"/>
+    </radialGradient>
+    <radialGradient id="irisBrown" cx="0.42" cy="0.32" r="0.70">
+      <stop offset="0" stop-color="#C48743"/>
+      <stop offset="1" stop-color="#6B3D1E"/>
+    </radialGradient>
+    <path id="spark" d="M 0,-44 L 12,-12 L 46,-12 L 18,7 L 29,40 L 0,21 L -29,40 L -18,7 L -46,-12 L -12,-12 Z"/>
+  </defs>
+
+  <g id="fondo" inkscape:label="Fondo simple">
+    <rect width="1600" height="1600" fill="url(#bgWarm)"/>
+    <circle cx="1245" cy="245" r="225" fill="#FFD84D" opacity="0.20"/>
+    <circle cx="1195" cy="216" r="92" fill="#FFF8CC" opacity="0.45"/>
+    <ellipse cx="790" cy="1382" rx="500" ry="92" fill="#1F2A3D" opacity="0.14"/>
+    <use href="#spark" transform="translate(232,232) scale(0.54)" fill="#FFD84D" opacity="0.82"/>
+    <use href="#spark" transform="translate(1352,1250) scale(0.40)" fill="#FFD84D" opacity="0.75"/>
+  </g>
+
+  <g id="dinocho" inkscape:label="Dinocho canonico v2">
+    <g id="cola" inkscape:label="Cola redondeada">
+      <path d="M 525,1000 C 395,1070 260,1088 145,1030 C 255,973 362,894 464,794 C 530,728 612,745 650,822 C 689,902 625,952 525,1000 Z"
+        fill="url(#bodyGreen)" stroke="#3E8D33" stroke-width="13" stroke-linejoin="round"/>
+      <path d="M 172,1024 C 270,1013 392,945 495,842" fill="none" stroke="#B8F285" stroke-width="20" stroke-linecap="round" opacity="0.34"/>
+      <circle cx="382" cy="988" r="34" fill="#459A36" opacity="0.30"/>
+    </g>
+
+    <g id="espinas" inkscape:label="Espinas pequeñas naranjas">
+      <path d="M 508,602 C 456,565 445,497 481,448 C 536,486 562,544 543,603 Z" fill="url(#spineOrange)" stroke="#D6631E" stroke-width="8"/>
+      <path d="M 542,380 C 497,320 508,244 569,207 C 612,266 616,337 570,390 Z" fill="url(#spineOrange)" stroke="#D6631E" stroke-width="8"/>
+      <path d="M 685,205 C 672,130 722,76 795,76 C 815,149 785,213 719,246 Z" fill="url(#spineOrange)" stroke="#D6631E" stroke-width="8"/>
+      <path d="M 878,208 C 910,137 980,110 1044,143 C 1035,219 981,267 910,260 Z" fill="url(#spineOrange)" stroke="#D6631E" stroke-width="8"/>
+      <path d="M 1052,386 C 1111,338 1185,347 1227,407 C 1183,464 1115,478 1059,436 Z" fill="url(#spineOrange)" stroke="#D6631E" stroke-width="8"/>
+      <path d="M 1112,662 C 1183,648 1242,696 1255,768 C 1188,792 1119,765 1092,696 Z" fill="url(#spineOrange)" stroke="#D6631E" stroke-width="8"/>
+    </g>
+
+    <g id="mochila" inkscape:label="Mochila azul">
+      <path d="M 462,706 C 374,773 348,938 401,1057 C 442,1149 531,1129 573,1023 C 615,918 584,756 512,706 Z"
+        fill="url(#backpackBlue)" stroke="#214E8E" stroke-width="11"/>
+      <path d="M 492,721 C 448,811 450,978 500,1084" fill="none" stroke="#79A7FF" stroke-width="15" stroke-linecap="round" opacity="0.70"/>
+      <path d="M 525,747 C 555,850 552,963 517,1058" fill="none" stroke="#183B76" stroke-width="8" stroke-linecap="round" opacity="0.55"/>
+    </g>
+
+    <g id="cuerpo" inkscape:label="Cuerpo compacto">
+      <path d="M 548,704 C 603,631 701,602 800,611 C 915,621 1011,678 1065,778 C 1138,913 1113,1123 1000,1261 C 891,1393 698,1395 585,1264 C 471,1130 450,835 548,704 Z"
+        fill="url(#bodyGreen)" stroke="#3E8D33" stroke-width="13" stroke-linejoin="round"/>
+      <path d="M 638,710 C 704,657 850,654 925,713 C 993,835 997,1105 910,1258 C 842,1378 716,1365 652,1251 C 572,1107 574,842 638,710 Z"
+        fill="url(#bellyCream)" stroke="#DFB94D" stroke-width="8" stroke-linejoin="round"/>
+      <path d="M 626,815 C 710,866 852,868 941,817" fill="none" stroke="#E9BE4F" stroke-width="7" stroke-linecap="round" opacity="0.68"/>
+      <path d="M 605,943 C 712,1009 865,1010 963,947" fill="none" stroke="#E9BE4F" stroke-width="7" stroke-linecap="round" opacity="0.68"/>
+      <path d="M 625,1088 C 724,1143 846,1144 933,1090" fill="none" stroke="#E9BE4F" stroke-width="7" stroke-linecap="round" opacity="0.68"/>
+      <circle cx="557" cy="777" r="27" fill="#459A36" opacity="0.30"/>
+      <circle cx="1015" cy="835" r="25" fill="#459A36" opacity="0.26"/>
+      <circle cx="989" cy="1076" r="36" fill="#459A36" opacity="0.24"/>
+    </g>
+
+    <g id="patas" inkscape:label="Patas cortas">
+      <path d="M 535,1198 C 468,1227 437,1298 463,1361 C 493,1435 610,1456 681,1405 C 731,1369 730,1287 688,1236 C 650,1190 590,1174 535,1198 Z"
+        fill="url(#bodyGreen)" stroke="#3E8D33" stroke-width="11"/>
+      <path d="M 928,1198 C 995,1227 1026,1298 1000,1361 C 970,1435 853,1456 782,1405 C 732,1369 733,1287 775,1236 C 813,1190 873,1174 928,1198 Z"
+        fill="url(#bodyGreen)" stroke="#3E8D33" stroke-width="11"/>
+      <ellipse cx="531" cy="1372" rx="39" ry="31" fill="#FFF4C8" stroke="#CDBA7D" stroke-width="5"/>
+      <ellipse cx="609" cy="1378" rx="39" ry="31" fill="#FFF4C8" stroke="#CDBA7D" stroke-width="5"/>
+      <ellipse cx="846" cy="1378" rx="39" ry="31" fill="#FFF4C8" stroke="#CDBA7D" stroke-width="5"/>
+      <ellipse cx="925" cy="1372" rx="39" ry="31" fill="#FFF4C8" stroke="#CDBA7D" stroke-width="5"/>
+    </g>
+
+    <g id="brazos" inkscape:label="Brazos y manitos">
+      <path d="M 548,779 C 461,827 426,930 458,1012 C 489,1091 586,1088 628,1012 C 662,949 631,845 548,779 Z"
+        fill="url(#bodyGreen)" stroke="#3E8D33" stroke-width="10"/>
+      <path d="M 1011,775 C 1100,817 1149,919 1122,1004 C 1096,1085 998,1091 950,1019 C 910,959 930,848 1011,775 Z"
+        fill="url(#bodyGreen)" stroke="#3E8D33" stroke-width="10"/>
+      <ellipse cx="537" cy="1015" rx="28" ry="22" fill="#FFF4C8" stroke="#CDBA7D" stroke-width="4"/>
+      <ellipse cx="591" cy="1001" rx="28" ry="22" fill="#FFF4C8" stroke="#CDBA7D" stroke-width="4"/>
+      <ellipse cx="1004" cy="1000" rx="28" ry="22" fill="#FFF4C8" stroke="#CDBA7D" stroke-width="4"/>
+      <ellipse cx="1058" cy="1014" rx="28" ry="22" fill="#FFF4C8" stroke="#CDBA7D" stroke-width="4"/>
+    </g>
+
+    <g id="cabeza" inkscape:label="Cabeza canonica">
+      <path d="M 405,482 C 405,296 569,142 789,142 C 1006,142 1168,300 1168,500 C 1168,684 1004,826 784,826 C 562,826 405,681 405,482 Z"
+        fill="url(#bodyGreen)" stroke="#3E8D33" stroke-width="13" stroke-linejoin="round"/>
+      <path d="M 470,584 C 479,454 604,377 784,379 C 967,380 1091,462 1096,594 C 1101,722 962,793 785,793 C 606,793 461,713 470,584 Z"
+        fill="url(#snoutGreen)" stroke="#58B845" stroke-width="8" stroke-linejoin="round"/>
+      <path d="M 493,577 C 523,493 607,437 735,421" fill="none" stroke="#C9FFA2" stroke-width="26" stroke-linecap="round" opacity="0.22"/>
+      <circle cx="593" cy="296" r="29" fill="#459A36" opacity="0.32"/>
+      <circle cx="710" cy="245" r="24" fill="#459A36" opacity="0.28"/>
+      <circle cx="845" cy="246" r="25" fill="#459A36" opacity="0.28"/>
+      <circle cx="978" cy="315" r="31" fill="#459A36" opacity="0.29"/>
+      <circle cx="555" cy="396" r="21" fill="#459A36" opacity="0.28"/>
+      <circle cx="1012" cy="456" r="23" fill="#459A36" opacity="0.24"/>
+
+      <ellipse cx="638" cy="485" rx="82" ry="113" fill="url(#eyeWhite)" stroke="#1F2A3D" stroke-width="8"/>
+      <ellipse cx="918" cy="485" rx="82" ry="113" fill="url(#eyeWhite)" stroke="#1F2A3D" stroke-width="8"/>
+      <ellipse cx="656" cy="516" rx="38" ry="55" fill="url(#irisBrown)"/>
+      <ellipse cx="900" cy="516" rx="38" ry="55" fill="url(#irisBrown)"/>
+      <ellipse cx="661" cy="524" rx="22" ry="35" fill="#111827"/>
+      <ellipse cx="895" cy="524" rx="22" ry="35" fill="#111827"/>
+      <circle cx="675" cy="496" r="13" fill="#FFFFFF"/>
+      <circle cx="909" cy="496" r="13" fill="#FFFFFF"/>
+      <circle cx="647" cy="542" r="6" fill="#FFFFFF" opacity="0.50"/>
+      <circle cx="883" cy="542" r="6" fill="#FFFFFF" opacity="0.50"/>
+
+      <path d="M 552,368 C 590,333 651,325 694,363" fill="none" stroke="#1F2A3D" stroke-width="17" stroke-linecap="round" opacity="0.78"/>
+      <path d="M 860,363 C 904,326 966,333 1004,369" fill="none" stroke="#1F2A3D" stroke-width="17" stroke-linecap="round" opacity="0.78"/>
+
+      <ellipse cx="704" cy="604" rx="19" ry="13" fill="#245B23" opacity="0.78"/>
+      <ellipse cx="854" cy="604" rx="19" ry="13" fill="#245B23" opacity="0.78"/>
+      <circle cx="573" cy="620" r="28" fill="#FF8B88" opacity="0.28"/>
+      <circle cx="986" cy="620" r="28" fill="#FF8B88" opacity="0.24"/>
+      <path d="M 646,680 C 723,748 845,748 918,680" fill="none" stroke="#1F2A3D" stroke-width="13" stroke-linecap="round"/>
+      <path d="M 707,713 C 753,744 813,744 858,713 C 824,733 744,733 707,713 Z" fill="#B32639" opacity="0.78"/>
+      <ellipse cx="781" cy="728" rx="41" ry="20" fill="#FF8B88" opacity="0.75"/>
+    </g>
+
+    <g id="estrella" inkscape:label="Colgante estrella">
+      <path d="M 980,767 C 991,820 1014,866 1052,904" fill="none" stroke="#2E5F8A" stroke-width="10" stroke-linecap="round"/>
+      <use href="#spark" transform="translate(1064,936) scale(0.55)" fill="#FFD84D" stroke="#E2A51F" stroke-width="8"/>
+      <circle cx="1048" cy="925" r="6" fill="#1F2A3D"/>
+      <circle cx="1080" cy="925" r="6" fill="#1F2A3D"/>
+      <path d="M 1049,949 C 1058,958 1070,958 1079,949" fill="none" stroke="#1F2A3D" stroke-width="5" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <g id="nota" inkscape:label="Nota discreta">
+    <text x="80" y="1510" font-family="Nunito, Arial, sans-serif" font-size="34" font-weight="800" fill="#1F2A3D" opacity="0.66">
+      Dinocho vectorial canonico v2 - sin imagen incrustada
+    </text>
+  </g>
+</svg>

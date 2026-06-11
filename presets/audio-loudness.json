@@ -1,0 +1,12 @@
+{
+  "youtubeTarget": {
+    "integratedLufs": -16,
+    "truePeakDb": -1.5,
+    "loudnessRange": 11
+  },
+  "ffmpegFilter": "loudnorm=I=-16:TP=-1.5:LRA=11",
+  "notes": [
+    "Usar antes del render final si la cancion queda muy baja o muy alta.",
+    "No sobreescribir masters originales; guardar salida en tmp/loudness."
+  ]
+}

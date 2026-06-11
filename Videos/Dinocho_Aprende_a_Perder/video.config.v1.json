@@ -1,0 +1,243 @@
+{
+  "slug": "dinocho-aprende-a-perder",
+  "title": "Dinocho Aprende a Perder | Canción Infantil sobre Frustración y Volver a Intentar",
+  "description": "Dinocho juega con bloques junto a Numa. Cuando pierde, siente enojo y frustración, pero aprende a respirar, felicitar a su amiga y volver a intentar.\n\nUna canción infantil para acompañar situaciones reales: perder en un juego, manejar el enojo, aprender a esperar y descubrir que equivocarse también es parte de crecer.\n\nEn este video:\n- Aprender a perder\n- Manejar la frustración\n- Respirar contando hasta tres\n- Felicitar a un amigo\n- Educación emocional para niños\n\nSuscríbete a Padres en Acción para más canciones infantiles, cuentos y aventuras para crecer jugando.\n\n#CancionesInfantiles #Dinocho #EducacionEmocional #AprenderAPerder #FrustracionInfantil #VideosParaNinos",
+  "tags": [
+    "canciones infantiles",
+    "Dinocho",
+    "aprender a perder",
+    "frustración infantil",
+    "educación emocional",
+    "manejo del enojo",
+    "canciones educativas",
+    "videos para niños",
+    "cuentos infantiles",
+    "jardín de infantes",
+    "Padres en Acción",
+    "volver a intentar",
+    "respirar para calmarse"
+  ],
+  "categoryId": "1",
+  "privacyStatus": "private",
+  "madeForKids": true,
+  "language": "es",
+  "thumbnail": "03_assets/miniaturas/miniatura_perder.png",
+  "imageMetadata": "03_assets/image_scene_metadata.json",
+  "audioDir": "03_assets/audio",
+  "output": "04_render/dinocho_aprende_a_perder.mp4",
+  "format": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "videoCrf": 18,
+    "audioBitrate": "192k"
+  },
+  "motion": {
+    "enabled": true,
+    "zoom": 0.08,
+    "transitionDuration": 0.9,
+    "transitions": [
+      "fade"
+    ],
+    "variants": [
+      "zoomIn",
+      "panRight",
+      "zoomOut",
+      "panLeft",
+      "panDown",
+      "panUp"
+    ]
+  },
+  "effects": {
+    "enabled": true,
+    "colorPop": true,
+    "sparkles": true,
+    "lightSweep": true,
+    "vignette": true,
+    "finale": true
+  },
+  "fitScenesToAudio": false,
+  "scenes": [
+    {
+      "image": "03_assets/imagenes/01_portada_bloques.png",
+      "duration": 5,
+      "note": "Intro musical: Dinocho feliz con bloques."
+    },
+    {
+      "image": "03_assets/imagenes/07_dinocho_elige_bloques.png",
+      "duration": 5,
+      "note": "Dinocho elige bloques para empezar."
+    },
+    {
+      "image": "03_assets/imagenes/08_numa_llega_a_jugar.png",
+      "duration": 5,
+      "note": "Numa llega a jugar con Dinocho."
+    },
+    {
+      "image": "03_assets/imagenes/09_torre_crece_dinocho.png",
+      "duration": 5,
+      "note": "La torre de Dinocho crece."
+    },
+    {
+      "image": "03_assets/imagenes/10_numa_termina_torre.png",
+      "duration": 4,
+      "note": "Numa termina primero; preparar la pérdida."
+    },
+    {
+      "image": "03_assets/imagenes/02_numa_gana.png",
+      "duration": 2,
+      "note": "24s: Numa gana, sincronizado con \"su torre firme\"."
+    },
+    {
+      "image": "03_assets/imagenes/11_torre_tambalea.png",
+      "duration": 2,
+      "note": "26s: la torre empieza a caer."
+    },
+    {
+      "image": "03_assets/imagenes/12_bloques_caen_suave.png",
+      "duration": 4,
+      "note": "28s: bloques caídos, sincronizado con \"torre en el piso\"."
+    },
+    {
+      "image": "03_assets/imagenes/03_torre_caida_enojo.png",
+      "duration": 4,
+      "note": "32s: aparece el enojo después de perder."
+    },
+    {
+      "image": "03_assets/canvas/20_canvas_perdi.png",
+      "duration": 3,
+      "note": "36s: placa \"Perdí... y me enojé\"."
+    },
+    {
+      "image": "03_assets/imagenes/13_pancita_roja_con_numa.png",
+      "duration": 4,
+      "note": "39s: pancita roja, señal corporal de enojo."
+    },
+    {
+      "image": "03_assets/imagenes/14_pancita_roja_close.png",
+      "duration": 2,
+      "note": "43s: close-up de pancita roja antes de respirar."
+    },
+    {
+      "image": "03_assets/canvas/22_canvas_respiro_123.png",
+      "duration": 4,
+      "note": "45s: \"Uno, dos, tres\"."
+    },
+    {
+      "image": "03_assets/imagenes/16_respiro_baja_calor.png",
+      "duration": 5,
+      "note": "49s: respira y empieza a bajar el calor."
+    },
+    {
+      "image": "03_assets/imagenes/04_papa_nombra_enojo.png",
+      "duration": 3,
+      "note": "54s: no soy malo por perder; adulto valida."
+    },
+    {
+      "image": "03_assets/canvas/24_canvas_vuelvo_a_intentar.png",
+      "duration": 3,
+      "note": "57s: vuelvo a intentar después."
+    },
+    {
+      "image": "03_assets/imagenes/06_vuelven_a_intentar.png",
+      "duration": 5,
+      "note": "60s: instrumental, vuelve el juego compartido."
+    },
+    {
+      "image": "03_assets/imagenes/18_papa_invita_respirar.png",
+      "duration": 7,
+      "note": "65s: Papá Dino acompaña la pausa."
+    },
+    {
+      "image": "03_assets/imagenes/15_papa_nombra_pancita.png",
+      "duration": 9,
+      "note": "72s: explicar pancita roja y corazón que pide aire."
+    },
+    {
+      "image": "03_assets/imagenes/18_papa_invita_respirar.png",
+      "duration": 4,
+      "note": "81s: invitación directa a respirar."
+    },
+    {
+      "image": "03_assets/imagenes/16_respiro_baja_calor.png",
+      "duration": 7,
+      "note": "85s: Dinocho sopla; las manos bajan despacito."
+    },
+    {
+      "image": "03_assets/imagenes/05_respiro_y_felicito.png",
+      "duration": 8,
+      "note": "92s: mira a Numa y dice \"bien jugado\"."
+    },
+    {
+      "image": "03_assets/canvas/23_canvas_felicito.png",
+      "duration": 4,
+      "note": "100s: reforzar felicitar al amigo."
+    },
+    {
+      "image": "03_assets/imagenes/06_vuelven_a_intentar.png",
+      "duration": 7.56,
+      "note": "104s: no termina el juego, puedo pedir ayuda."
+    },
+    {
+      "image": "03_assets/canvas/24_canvas_vuelvo_a_intentar.png",
+      "duration": 5,
+      "note": "111.56s: puedo empezar de nuevo."
+    },
+    {
+      "image": "03_assets/imagenes/16_respiro_baja_calor.png",
+      "duration": 8.44,
+      "note": "116.56s: segundo coro de respiración."
+    },
+    {
+      "image": "03_assets/canvas/24_canvas_vuelvo_a_intentar.png",
+      "duration": 5,
+      "note": "125s: voy a intentar después."
+    },
+    {
+      "image": "03_assets/imagenes/06_vuelven_a_intentar.png",
+      "duration": 8,
+      "note": "130s: vuelvo a intentar jugando."
+    },
+    {
+      "image": "03_assets/imagenes/05_respiro_y_felicito.png",
+      "duration": 7,
+      "note": "138s: a veces gano, a veces no."
+    },
+    {
+      "image": "03_assets/imagenes/06_vuelven_a_intentar.png",
+      "duration": 10,
+      "note": "145s: mi amigo brilla y también brillo yo."
+    },
+    {
+      "image": "03_assets/imagenes/11_torre_tambalea.png",
+      "duration": 10,
+      "note": "155s: si la torre cae, la vuelvo a armar."
+    },
+    {
+      "image": "03_assets/imagenes/16_respiro_baja_calor.png",
+      "duration": 8,
+      "note": "165s: con calma puedo continuar."
+    },
+    {
+      "image": "03_assets/canvas/25_canvas_jugar_es_aprender.png",
+      "duration": 12,
+      "note": "173s: jugar es probar, caer y aprender."
+    },
+    {
+      "image": "03_assets/imagenes/06_vuelven_a_intentar.png",
+      "duration": 10,
+      "note": "185s: final alegre de juego compartido."
+    },
+    {
+      "image": "03_assets/canvas/25_canvas_jugar_es_aprender.png",
+      "duration": 7.36,
+      "note": "195s: cierre de canción antes del outro del canal."
+    }
+  ],
+  "finalOutput": "04_render/dinocho_aprende_a_perder_final_con_outro.mp4",
+  "channelOutro": {
+    "enabled": true,
+    "video": "Canal/01_branding/outro/outro_dinocho_heygen_aprobado_16x9_suscribete_estrellas_megusta.mp4",
+    "note": "Agregar siempre al final como CTA infantil integrado: Suscríbete + Me gusta con estrellas."
+  }
+}

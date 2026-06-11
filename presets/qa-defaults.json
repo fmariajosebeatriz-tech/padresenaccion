@@ -1,0 +1,21 @@
+{
+  "long": {
+    "expectedWidth": 1920,
+    "expectedHeight": 1080,
+    "expectedAspect": "16:9"
+  },
+  "short": {
+    "expectedWidth": 1080,
+    "expectedHeight": 1920,
+    "expectedAspect": "9:16"
+  },
+  "captures": ["inicio", "medio", "cierre"],
+  "checks": [
+    "resolucion",
+    "duracion",
+    "audio",
+    "frames_negros",
+    "silencios",
+    "capturas"
+  ]
+}

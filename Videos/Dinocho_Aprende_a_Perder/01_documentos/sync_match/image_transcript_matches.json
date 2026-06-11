@@ -1,0 +1,2170 @@
+{
+  "project": "Videos/Dinocho_Aprende_a_Perder",
+  "metadataPath": "Videos\\Dinocho_Aprende_a_Perder\\03_assets\\image_scene_metadata.json",
+  "intervalsPath": "Videos\\Dinocho_Aprende_a_Perder\\01_documentos\\audio_analysis_local\\letra_por_intervalos.json",
+  "generatedAt": "2026-06-01T01:18:32.542Z",
+  "matches": [
+    {
+      "start": 0,
+      "end": 5,
+      "time": "00:00-00:05",
+      "transcript": "",
+      "context": "[Música]",
+      "matches": [
+        {
+          "id": "portada_bloques",
+          "path": "03_assets/imagenes/01_portada_bloques.png",
+          "score": 7,
+          "reasons": [
+            "musica"
+          ],
+          "sceneDescription": "Dinocho aparece feliz en un cuarto de juegos luminoso, rodeado de bloques de colores listos para construir.",
+          "narrativeMoment": "intro alegre antes del conflicto"
+        }
+      ]
+    },
+    {
+      "start": 5,
+      "end": 10,
+      "time": "00:05-00:10",
+      "transcript": "",
+      "context": "[Música] / [Música]",
+      "matches": [
+        {
+          "id": "portada_bloques",
+          "path": "03_assets/imagenes/01_portada_bloques.png",
+          "score": 7,
+          "reasons": [
+            "musica"
+          ],
+          "sceneDescription": "Dinocho aparece feliz en un cuarto de juegos luminoso, rodeado de bloques de colores listos para construir.",
+          "narrativeMoment": "intro alegre antes del conflicto"
+        }
+      ]
+    },
+    {
+      "start": 10,
+      "end": 15,
+      "time": "00:10-00:15",
+      "transcript": "",
+      "context": "[Música] [Música] / [Música] / [Música]",
+      "matches": [
+        {
+          "id": "portada_bloques",
+          "path": "03_assets/imagenes/01_portada_bloques.png",
+          "score": 7,
+          "reasons": [
+            "musica"
+          ],
+          "sceneDescription": "Dinocho aparece feliz en un cuarto de juegos luminoso, rodeado de bloques de colores listos para construir.",
+          "narrativeMoment": "intro alegre antes del conflicto"
+        }
+      ]
+    },
+    {
+      "start": 15,
+      "end": 20,
+      "time": "00:15-00:20",
+      "transcript": "",
+      "context": "[Música] / [Música] / [Música]",
+      "matches": [
+        {
+          "id": "portada_bloques",
+          "path": "03_assets/imagenes/01_portada_bloques.png",
+          "score": 7,
+          "reasons": [
+            "musica"
+          ],
+          "sceneDescription": "Dinocho aparece feliz en un cuarto de juegos luminoso, rodeado de bloques de colores listos para construir.",
+          "narrativeMoment": "intro alegre antes del conflicto"
+        }
+      ]
+    },
+    {
+      "start": 20,
+      "end": 25,
+      "time": "00:20-00:25",
+      "transcript": "",
+      "context": "[Música] / [Música] / [Música] / [Música] / [Música] [Música] [Música] [Música] [Música] [Música] Y ella te termine su torre firme el seco",
+      "matches": [
+        {
+          "id": "numa_gana",
+          "path": "03_assets/imagenes/02_numa_gana.png",
+          "score": 16,
+          "reasons": [
+            "torre",
+            "firme"
+          ],
+          "sceneDescription": "Numa muestra su torre terminada y se ve contenta mientras Dinocho observa el resultado del juego.",
+          "narrativeMoment": "inicio de la pérdida"
+        },
+        {
+          "id": "numa_termina_torre",
+          "path": "03_assets/imagenes/10_numa_termina_torre.png",
+          "score": 15,
+          "reasons": [
+            "torre",
+            "firme",
+            "torre firme"
+          ],
+          "sceneDescription": "Numa termina su torre antes que Dinocho y la torre se ve firme.",
+          "narrativeMoment": "comparación del resultado"
+        },
+        {
+          "id": "torre_vuelve_a_armar",
+          "path": "03_assets/imagenes/22_torre_vuelve_a_armar.png",
+          "score": 13,
+          "reasons": [
+            "torre"
+          ],
+          "sceneDescription": "Dinocho vuelve a armar una torre de bloques con calma mientras Numa lo acompaña sonriendo.",
+          "narrativeMoment": "resiliencia concreta"
+        },
+        {
+          "id": "torre_caida_enojo",
+          "path": "03_assets/imagenes/03_torre_caida_enojo.png",
+          "score": 9,
+          "reasons": [
+            "torre"
+          ],
+          "sceneDescription": "La torre de Dinocho está caída y Dinocho expresa enojo infantil con el cuerpo tenso.",
+          "narrativeMoment": "conflicto emocional"
+        },
+        {
+          "id": "torre_crece_dinocho",
+          "path": "03_assets/imagenes/09_torre_crece_dinocho.png",
+          "score": 9,
+          "reasons": [
+            "torre"
+          ],
+          "sceneDescription": "Dinocho construye una torre de bloques que empieza a crecer.",
+          "narrativeMoment": "progreso antes del problema"
+        }
+      ]
+    },
+    {
+      "start": 25,
+      "end": 30,
+      "time": "00:25-00:30",
+      "transcript": "Y no te comira su torre en el piso y",
+      "context": "Y no te comira su torre en el piso y un fuego chiquito apareció",
+      "matches": [
+        {
+          "id": "bloques_caen_suave",
+          "path": "03_assets/imagenes/12_bloques_caen_suave.png",
+          "score": 24,
+          "reasons": [
+            "torre",
+            "piso",
+            "fuego",
+            "chiquito",
+            "torre en el piso",
+            "fuego chiquito"
+          ],
+          "sceneDescription": "Los bloques caen al piso de forma suave mientras Dinocho mira la torre desarmarse.",
+          "narrativeMoment": "detonante visual del conflicto"
+        },
+        {
+          "id": "torre_caida_enojo",
+          "path": "03_assets/imagenes/03_torre_caida_enojo.png",
+          "score": 16,
+          "reasons": [
+            "torre",
+            "piso"
+          ],
+          "sceneDescription": "La torre de Dinocho está caída y Dinocho expresa enojo infantil con el cuerpo tenso.",
+          "narrativeMoment": "conflicto emocional"
+        },
+        {
+          "id": "torre_tambalea",
+          "path": "03_assets/imagenes/11_torre_tambalea.png",
+          "score": 16,
+          "reasons": [
+            "torre",
+            "piso"
+          ],
+          "sceneDescription": "La torre de bloques de Dinocho se tambalea y está a punto de caer.",
+          "narrativeMoment": "anticipación de la pérdida"
+        },
+        {
+          "id": "torre_vuelve_a_armar",
+          "path": "03_assets/imagenes/22_torre_vuelve_a_armar.png",
+          "score": 13,
+          "reasons": [
+            "torre"
+          ],
+          "sceneDescription": "Dinocho vuelve a armar una torre de bloques con calma mientras Numa lo acompaña sonriendo.",
+          "narrativeMoment": "resiliencia concreta"
+        },
+        {
+          "id": "pancita_roja_con_numa",
+          "path": "03_assets/imagenes/13_pancita_roja_con_numa.png",
+          "score": 10,
+          "reasons": [
+            "fuego",
+            "chiquito",
+            "fuego chiquito"
+          ],
+          "sceneDescription": "Dinocho siente calor en la pancita, marcada en rojo, mientras Numa está cerca sin burlarse.",
+          "narrativeMoment": "cuerpo muestra la emoción"
+        }
+      ]
+    },
+    {
+      "start": 30,
+      "end": 35,
+      "time": "00:30-00:35",
+      "transcript": "un fuego chiquito apareció Me haarde la",
+      "context": "Y no te comira su torre en el piso y un fuego chiquito apareció / Me haarde la panza, quiero gritar, perderme cuesta no quiero jugar",
+      "matches": [
+        {
+          "id": "torre_caida_enojo",
+          "path": "03_assets/imagenes/03_torre_caida_enojo.png",
+          "score": 37,
+          "reasons": [
+            "torre",
+            "piso",
+            "quiero",
+            "gritar",
+            "jugar",
+            "perder",
+            "no quiero jugar"
+          ],
+          "sceneDescription": "La torre de Dinocho está caída y Dinocho expresa enojo infantil con el cuerpo tenso.",
+          "narrativeMoment": "conflicto emocional"
+        },
+        {
+          "id": "bloques_caen_suave",
+          "path": "03_assets/imagenes/12_bloques_caen_suave.png",
+          "score": 24,
+          "reasons": [
+            "fuego",
+            "chiquito",
+            "torre",
+            "piso",
+            "torre en el piso",
+            "fuego chiquito"
+          ],
+          "sceneDescription": "Los bloques caen al piso de forma suave mientras Dinocho mira la torre desarmarse.",
+          "narrativeMoment": "detonante visual del conflicto"
+        },
+        {
+          "id": "torre_crece_dinocho",
+          "path": "03_assets/imagenes/09_torre_crece_dinocho.png",
+          "score": 16,
+          "reasons": [
+            "torre",
+            "jugar"
+          ],
+          "sceneDescription": "Dinocho construye una torre de bloques que empieza a crecer.",
+          "narrativeMoment": "progreso antes del problema"
+        },
+        {
+          "id": "torre_tambalea",
+          "path": "03_assets/imagenes/11_torre_tambalea.png",
+          "score": 16,
+          "reasons": [
+            "torre",
+            "piso"
+          ],
+          "sceneDescription": "La torre de bloques de Dinocho se tambalea y está a punto de caer.",
+          "narrativeMoment": "anticipación de la pérdida"
+        },
+        {
+          "id": "pancita_roja_con_numa",
+          "path": "03_assets/imagenes/13_pancita_roja_con_numa.png",
+          "score": 13,
+          "reasons": [
+            "fuego",
+            "chiquito",
+            "panza",
+            "fuego chiquito"
+          ],
+          "sceneDescription": "Dinocho siente calor en la pancita, marcada en rojo, mientras Numa está cerca sin burlarse.",
+          "narrativeMoment": "cuerpo muestra la emoción"
+        }
+      ]
+    },
+    {
+      "start": 35,
+      "end": 40,
+      "time": "00:35-00:40",
+      "transcript": "panza, quiero gritar, perderme",
+      "context": "Me haarde la panza, quiero gritar, perderme cuesta no quiero jugar",
+      "matches": [
+        {
+          "id": "torre_caida_enojo",
+          "path": "03_assets/imagenes/03_torre_caida_enojo.png",
+          "score": 21,
+          "reasons": [
+            "quiero",
+            "gritar",
+            "jugar",
+            "perder",
+            "no quiero jugar"
+          ],
+          "sceneDescription": "La torre de Dinocho está caída y Dinocho expresa enojo infantil con el cuerpo tenso.",
+          "narrativeMoment": "conflicto emocional"
+        },
+        {
+          "id": "canvas_siento_calor",
+          "path": "03_assets/canvas/21_canvas_siento_calor.png",
+          "score": 11,
+          "reasons": [
+            "panza",
+            "arde"
+          ],
+          "sceneDescription": "Placa visual para explicar que el enojo puede sentirse como calor en el cuerpo.",
+          "narrativeMoment": "señal corporal"
+        },
+        {
+          "id": "canvas_jugar_es_aprender",
+          "path": "03_assets/canvas/25_canvas_jugar_es_aprender.png",
+          "score": 9,
+          "reasons": [
+            "jugar"
+          ],
+          "sceneDescription": "Placa final que resume que jugar también es probar, caer y aprender.",
+          "narrativeMoment": "cierre de canción antes del outro"
+        },
+        {
+          "id": "vuelven_a_intentar",
+          "path": "03_assets/imagenes/06_vuelven_a_intentar.png",
+          "score": 8,
+          "reasons": [
+            "jugar"
+          ],
+          "sceneDescription": "Dinocho y Numa vuelven a jugar juntos y reconstruyen con bloques en un ambiente alegre.",
+          "narrativeMoment": "resolución alegre"
+        },
+        {
+          "id": "numa_llega_a_jugar",
+          "path": "03_assets/imagenes/08_numa_llega_a_jugar.png",
+          "score": 8,
+          "reasons": [
+            "jugar"
+          ],
+          "sceneDescription": "Numa llega al espacio de juego y se suma a Dinocho para jugar con bloques.",
+          "narrativeMoment": "presentación de compañera de juego"
+        }
+      ]
+    },
+    {
+      "start": 40,
+      "end": 45,
+      "time": "00:40-00:45",
+      "transcript": "cuesta no quiero jugar",
+      "context": "Me haarde la panza, quiero gritar, perderme cuesta no quiero jugar",
+      "matches": [
+        {
+          "id": "torre_caida_enojo",
+          "path": "03_assets/imagenes/03_torre_caida_enojo.png",
+          "score": 21,
+          "reasons": [
+            "quiero",
+            "jugar",
+            "gritar",
+            "perder",
+            "no quiero jugar"
+          ],
+          "sceneDescription": "La torre de Dinocho está caída y Dinocho expresa enojo infantil con el cuerpo tenso.",
+          "narrativeMoment": "conflicto emocional"
+        },
+        {
+          "id": "canvas_siento_calor",
+          "path": "03_assets/canvas/21_canvas_siento_calor.png",
+          "score": 11,
+          "reasons": [
+            "panza",
+            "arde"
+          ],
+          "sceneDescription": "Placa visual para explicar que el enojo puede sentirse como calor en el cuerpo.",
+          "narrativeMoment": "señal corporal"
+        },
+        {
+          "id": "canvas_jugar_es_aprender",
+          "path": "03_assets/canvas/25_canvas_jugar_es_aprender.png",
+          "score": 9,
+          "reasons": [
+            "jugar"
+          ],
+          "sceneDescription": "Placa final que resume que jugar también es probar, caer y aprender.",
+          "narrativeMoment": "cierre de canción antes del outro"
+        },
+        {
+          "id": "vuelven_a_intentar",
+          "path": "03_assets/imagenes/06_vuelven_a_intentar.png",
+          "score": 8,
+          "reasons": [
+            "jugar"
+          ],
+          "sceneDescription": "Dinocho y Numa vuelven a jugar juntos y reconstruyen con bloques en un ambiente alegre.",
+          "narrativeMoment": "resolución alegre"
+        },
+        {
+          "id": "numa_llega_a_jugar",
+          "path": "03_assets/imagenes/08_numa_llega_a_jugar.png",
+          "score": 8,
+          "reasons": [
+            "jugar"
+          ],
+          "sceneDescription": "Numa llega al espacio de juego y se suma a Dinocho para jugar con bloques.",
+          "narrativeMoment": "presentación de compañera de juego"
+        }
+      ]
+    },
+    {
+      "start": 45,
+      "end": 50,
+      "time": "00:45-00:50",
+      "transcript": "Uno dos tres Respiro que ves Pero esta",
+      "context": "Uno dos tres / Respiro que ves / Pero esta vuelta pero puedo aprender",
+      "matches": [
+        {
+          "id": "canvas_respiro_123",
+          "path": "03_assets/canvas/22_canvas_respiro_123.png",
+          "score": 22,
+          "reasons": [
+            "dos",
+            "tres",
+            "respiro"
+          ],
+          "sceneDescription": "Placa visual con el conteo de respiración uno, dos, tres.",
+          "narrativeMoment": "coro de regulación"
+        },
+        {
+          "id": "respiro_baja_calor",
+          "path": "03_assets/imagenes/16_respiro_baja_calor.png",
+          "score": 11,
+          "reasons": [
+            "dos",
+            "tres",
+            "uno dos tres"
+          ],
+          "sceneDescription": "Dinocho respira despacito y el calor rojo de la pancita empieza a bajar.",
+          "narrativeMoment": "herramienta repetible"
+        },
+        {
+          "id": "papa_invita_respirar",
+          "path": "03_assets/imagenes/18_papa_invita_respirar.png",
+          "score": 10,
+          "reasons": [
+            "dos",
+            "tres",
+            "uno dos tres"
+          ],
+          "sceneDescription": "Papá Dino invita a Dinocho a respirar con calma y acompaña el conteo.",
+          "narrativeMoment": "guía adulta de regulación"
+        },
+        {
+          "id": "dinocho_empieza_de_nuevo",
+          "path": "03_assets/imagenes/20_dinocho_empieza_de_nuevo.png",
+          "score": 10,
+          "reasons": [
+            "puedo",
+            "aprender",
+            "puedo aprender"
+          ],
+          "sceneDescription": "Dinocho coloca los primeros bloques de una nueva construcción, sonriendo con esperanza mientras Numa mira con ternura.",
+          "narrativeMoment": "nuevo intento"
+        },
+        {
+          "id": "canvas_jugar_es_aprender",
+          "path": "03_assets/canvas/25_canvas_jugar_es_aprender.png",
+          "score": 9,
+          "reasons": [
+            "aprender"
+          ],
+          "sceneDescription": "Placa final que resume que jugar también es probar, caer y aprender.",
+          "narrativeMoment": "cierre de canción antes del outro"
+        }
+      ]
+    },
+    {
+      "start": 50,
+      "end": 55,
+      "time": "00:50-00:55",
+      "transcript": "vuelta pero puedo aprender Uno dos tres Y nojo a ver",
+      "context": "Pero esta vuelta pero puedo aprender / Uno dos tres / Y nojo a ver",
+      "matches": [
+        {
+          "id": "canvas_respiro_123",
+          "path": "03_assets/canvas/22_canvas_respiro_123.png",
+          "score": 14,
+          "reasons": [
+            "dos",
+            "tres"
+          ],
+          "sceneDescription": "Placa visual con el conteo de respiración uno, dos, tres.",
+          "narrativeMoment": "coro de regulación"
+        },
+        {
+          "id": "respiro_baja_calor",
+          "path": "03_assets/imagenes/16_respiro_baja_calor.png",
+          "score": 11,
+          "reasons": [
+            "dos",
+            "tres",
+            "uno dos tres"
+          ],
+          "sceneDescription": "Dinocho respira despacito y el calor rojo de la pancita empieza a bajar.",
+          "narrativeMoment": "herramienta repetible"
+        },
+        {
+          "id": "papa_invita_respirar",
+          "path": "03_assets/imagenes/18_papa_invita_respirar.png",
+          "score": 10,
+          "reasons": [
+            "dos",
+            "tres",
+            "uno dos tres"
+          ],
+          "sceneDescription": "Papá Dino invita a Dinocho a respirar con calma y acompaña el conteo.",
+          "narrativeMoment": "guía adulta de regulación"
+        },
+        {
+          "id": "dinocho_empieza_de_nuevo",
+          "path": "03_assets/imagenes/20_dinocho_empieza_de_nuevo.png",
+          "score": 10,
+          "reasons": [
+            "puedo",
+            "aprender",
+            "puedo aprender"
+          ],
+          "sceneDescription": "Dinocho coloca los primeros bloques de una nueva construcción, sonriendo con esperanza mientras Numa mira con ternura.",
+          "narrativeMoment": "nuevo intento"
+        },
+        {
+          "id": "canvas_jugar_es_aprender",
+          "path": "03_assets/canvas/25_canvas_jugar_es_aprender.png",
+          "score": 9,
+          "reasons": [
+            "aprender"
+          ],
+          "sceneDescription": "Placa final que resume que jugar también es probar, caer y aprender.",
+          "narrativeMoment": "cierre de canción antes del outro"
+        }
+      ]
+    },
+    {
+      "start": 55,
+      "end": 60,
+      "time": "00:55-01:00",
+      "transcript": "No soy malo Por perderlo Albo intentar",
+      "context": "No soy malo / Por perderlo / Albo intentar",
+      "matches": [
+        {
+          "id": "papa_nombra_enojo",
+          "path": "03_assets/imagenes/04_papa_nombra_enojo.png",
+          "score": 14,
+          "reasons": [
+            "soy",
+            "malo",
+            "no soy malo",
+            "perder"
+          ],
+          "sceneDescription": "Papá Dino se acerca a Dinocho con calma para validar lo que siente y ayudarlo a ponerle nombre al enojo.",
+          "narrativeMoment": "adulto contenedor"
+        },
+        {
+          "id": "canvas_vuelvo_a_intentar",
+          "path": "03_assets/canvas/24_canvas_vuelvo_a_intentar.png",
+          "score": 8,
+          "reasons": [
+            "intentar"
+          ],
+          "sceneDescription": "Placa visual que muestra la frase puedo volver a intentar.",
+          "narrativeMoment": "resolución y aprendizaje"
+        },
+        {
+          "id": "dinocho_empieza_de_nuevo",
+          "path": "03_assets/imagenes/20_dinocho_empieza_de_nuevo.png",
+          "score": 6,
+          "reasons": [
+            "intentar"
+          ],
+          "sceneDescription": "Dinocho coloca los primeros bloques de una nueva construcción, sonriendo con esperanza mientras Numa mira con ternura.",
+          "narrativeMoment": "nuevo intento"
+        },
+        {
+          "id": "torre_caida_enojo",
+          "path": "03_assets/imagenes/03_torre_caida_enojo.png",
+          "score": 4,
+          "reasons": [
+            "perder"
+          ],
+          "sceneDescription": "La torre de Dinocho está caída y Dinocho expresa enojo infantil con el cuerpo tenso.",
+          "narrativeMoment": "conflicto emocional"
+        },
+        {
+          "id": "vuelven_a_intentar",
+          "path": "03_assets/imagenes/06_vuelven_a_intentar.png",
+          "score": 4,
+          "reasons": [
+            "intentar"
+          ],
+          "sceneDescription": "Dinocho y Numa vuelven a jugar juntos y reconstruyen con bloques en un ambiente alegre.",
+          "narrativeMoment": "resolución alegre"
+        }
+      ]
+    },
+    {
+      "start": 60,
+      "end": 65,
+      "time": "01:00-01:05",
+      "transcript": "",
+      "context": "",
+      "matches": [
+        {
+          "id": "portada_bloques",
+          "path": "03_assets/imagenes/01_portada_bloques.png",
+          "score": 3,
+          "reasons": [
+            "intro musical"
+          ],
+          "sceneDescription": "Dinocho aparece feliz en un cuarto de juegos luminoso, rodeado de bloques de colores listos para construir.",
+          "narrativeMoment": "intro alegre antes del conflicto"
+        }
+      ]
+    },
+    {
+      "start": 65,
+      "end": 70,
+      "time": "01:05-01:10",
+      "transcript": "",
+      "context": "Albo intentar [Música] [Música]",
+      "matches": [
+        {
+          "id": "canvas_vuelvo_a_intentar",
+          "path": "03_assets/canvas/24_canvas_vuelvo_a_intentar.png",
+          "score": 8,
+          "reasons": [
+            "intentar"
+          ],
+          "sceneDescription": "Placa visual que muestra la frase puedo volver a intentar.",
+          "narrativeMoment": "resolución y aprendizaje"
+        },
+        {
+          "id": "portada_bloques",
+          "path": "03_assets/imagenes/01_portada_bloques.png",
+          "score": 7,
+          "reasons": [
+            "musica"
+          ],
+          "sceneDescription": "Dinocho aparece feliz en un cuarto de juegos luminoso, rodeado de bloques de colores listos para construir.",
+          "narrativeMoment": "intro alegre antes del conflicto"
+        },
+        {
+          "id": "dinocho_empieza_de_nuevo",
+          "path": "03_assets/imagenes/20_dinocho_empieza_de_nuevo.png",
+          "score": 6,
+          "reasons": [
+            "intentar"
+          ],
+          "sceneDescription": "Dinocho coloca los primeros bloques de una nueva construcción, sonriendo con esperanza mientras Numa mira con ternura.",
+          "narrativeMoment": "nuevo intento"
+        },
+        {
+          "id": "vuelven_a_intentar",
+          "path": "03_assets/imagenes/06_vuelven_a_intentar.png",
+          "score": 4,
+          "reasons": [
+            "intentar"
+          ],
+          "sceneDescription": "Dinocho y Numa vuelven a jugar juntos y reconstruyen con bloques en un ambiente alegre.",
+          "narrativeMoment": "resolución alegre"
+        }
+      ]
+    },
+    {
+      "start": 70,
+      "end": 75,
+      "time": "01:10-01:15",
+      "transcript": "",
+      "context": "Albo intentar [Música] [Música] / [Música]",
+      "matches": [
+        {
+          "id": "canvas_vuelvo_a_intentar",
+          "path": "03_assets/canvas/24_canvas_vuelvo_a_intentar.png",
+          "score": 8,
+          "reasons": [
+            "intentar"
+          ],
+          "sceneDescription": "Placa visual que muestra la frase puedo volver a intentar.",
+          "narrativeMoment": "resolución y aprendizaje"
+        },
+        {
+          "id": "portada_bloques",
+          "path": "03_assets/imagenes/01_portada_bloques.png",
+          "score": 7,
+          "reasons": [
+            "musica"
+          ],
+          "sceneDescription": "Dinocho aparece feliz en un cuarto de juegos luminoso, rodeado de bloques de colores listos para construir.",
+          "narrativeMoment": "intro alegre antes del conflicto"
+        },
+        {
+          "id": "dinocho_empieza_de_nuevo",
+          "path": "03_assets/imagenes/20_dinocho_empieza_de_nuevo.png",
+          "score": 6,
+          "reasons": [
+            "intentar"
+          ],
+          "sceneDescription": "Dinocho coloca los primeros bloques de una nueva construcción, sonriendo con esperanza mientras Numa mira con ternura.",
+          "narrativeMoment": "nuevo intento"
+        },
+        {
+          "id": "vuelven_a_intentar",
+          "path": "03_assets/imagenes/06_vuelven_a_intentar.png",
+          "score": 4,
+          "reasons": [
+            "intentar"
+          ],
+          "sceneDescription": "Dinocho y Numa vuelven a jugar juntos y reconstruyen con bloques en un ambiente alegre.",
+          "narrativeMoment": "resolución alegre"
+        }
+      ]
+    },
+    {
+      "start": 75,
+      "end": 80,
+      "time": "01:15-01:20",
+      "transcript": "",
+      "context": "[Música] / [Música]",
+      "matches": [
+        {
+          "id": "portada_bloques",
+          "path": "03_assets/imagenes/01_portada_bloques.png",
+          "score": 7,
+          "reasons": [
+            "musica"
+          ],
+          "sceneDescription": "Dinocho aparece feliz en un cuarto de juegos luminoso, rodeado de bloques de colores listos para construir.",
+          "narrativeMoment": "intro alegre antes del conflicto"
+        }
+      ]
+    },
+    {
+      "start": 80,
+      "end": 85,
+      "time": "01:20-01:25",
+      "transcript": "",
+      "context": "[Música] / [Música] [Música] Yo creo que es tu corazón, piden un poco de aire",
+      "matches": [
+        {
+          "id": "pancita_roja_close",
+          "path": "03_assets/imagenes/14_pancita_roja_close.png",
+          "score": 14,
+          "reasons": [
+            "corazon",
+            "aire"
+          ],
+          "sceneDescription": "Primer plano de Dinocho mostrando la pancita roja como señal clara de enojo.",
+          "narrativeMoment": "detalle emocional para niños"
+        },
+        {
+          "id": "calma_en_el_pecho",
+          "path": "03_assets/imagenes/23_calma_en_el_pecho.png",
+          "score": 14,
+          "reasons": [
+            "corazon",
+            "aire"
+          ],
+          "sceneDescription": "Dinocho respira con los ojos cerrados y una luz dorada suave en el pecho, acompañado por Papá Dino y Numa al fondo.",
+          "narrativeMoment": "regulación emocional lograda"
+        },
+        {
+          "id": "portada_bloques",
+          "path": "03_assets/imagenes/01_portada_bloques.png",
+          "score": 7,
+          "reasons": [
+            "musica"
+          ],
+          "sceneDescription": "Dinocho aparece feliz en un cuarto de juegos luminoso, rodeado de bloques de colores listos para construir.",
+          "narrativeMoment": "intro alegre antes del conflicto"
+        },
+        {
+          "id": "papa_invita_respirar",
+          "path": "03_assets/imagenes/18_papa_invita_respirar.png",
+          "score": 7,
+          "reasons": [
+            "aire"
+          ],
+          "sceneDescription": "Papá Dino invita a Dinocho a respirar con calma y acompaña el conteo.",
+          "narrativeMoment": "guía adulta de regulación"
+        },
+        {
+          "id": "papa_nombra_pancita",
+          "path": "03_assets/imagenes/15_papa_nombra_pancita.png",
+          "score": 6,
+          "reasons": [
+            "corazon",
+            "aire"
+          ],
+          "sceneDescription": "Papá Dino señala o nombra la pancita roja de Dinocho con una actitud tranquila y cuidadosa.",
+          "narrativeMoment": "explicación emocional"
+        }
+      ]
+    },
+    {
+      "start": 85,
+      "end": 90,
+      "time": "01:25-01:30",
+      "transcript": "Dinocho su plazo Sus manos",
+      "context": "Dinocho su plazo / Sus manos bajan despacito",
+      "matches": [
+        {
+          "id": "portada_bloques",
+          "path": "03_assets/imagenes/01_portada_bloques.png",
+          "score": 8,
+          "reasons": [
+            "dinocho"
+          ],
+          "sceneDescription": "Dinocho aparece feliz en un cuarto de juegos luminoso, rodeado de bloques de colores listos para construir.",
+          "narrativeMoment": "intro alegre antes del conflicto"
+        },
+        {
+          "id": "numa_termina_torre",
+          "path": "03_assets/imagenes/10_numa_termina_torre.png",
+          "score": 3,
+          "reasons": [
+            "dinocho"
+          ],
+          "sceneDescription": "Numa termina su torre antes que Dinocho y la torre se ve firme.",
+          "narrativeMoment": "comparación del resultado"
+        },
+        {
+          "id": "numa_gana",
+          "path": "03_assets/imagenes/02_numa_gana.png",
+          "score": 2,
+          "reasons": [
+            "dinocho"
+          ],
+          "sceneDescription": "Numa muestra su torre terminada y se ve contenta mientras Dinocho observa el resultado del juego.",
+          "narrativeMoment": "inicio de la pérdida"
+        },
+        {
+          "id": "torre_caida_enojo",
+          "path": "03_assets/imagenes/03_torre_caida_enojo.png",
+          "score": 2,
+          "reasons": [
+            "dinocho"
+          ],
+          "sceneDescription": "La torre de Dinocho está caída y Dinocho expresa enojo infantil con el cuerpo tenso.",
+          "narrativeMoment": "conflicto emocional"
+        },
+        {
+          "id": "respiro_baja_calor",
+          "path": "03_assets/imagenes/16_respiro_baja_calor.png",
+          "score": 2,
+          "reasons": [
+            "dinocho",
+            "despacito"
+          ],
+          "sceneDescription": "Dinocho respira despacito y el calor rojo de la pancita empieza a bajar.",
+          "narrativeMoment": "herramienta repetible"
+        }
+      ]
+    },
+    {
+      "start": 90,
+      "end": 95,
+      "time": "01:30-01:35",
+      "transcript": "bajan despacito Miran un aire y se bajito",
+      "context": "Sus manos bajan despacito / Miran un aire y se bajito",
+      "matches": [
+        {
+          "id": "pancita_roja_close",
+          "path": "03_assets/imagenes/14_pancita_roja_close.png",
+          "score": 7,
+          "reasons": [
+            "aire"
+          ],
+          "sceneDescription": "Primer plano de Dinocho mostrando la pancita roja como señal clara de enojo.",
+          "narrativeMoment": "detalle emocional para niños"
+        },
+        {
+          "id": "papa_invita_respirar",
+          "path": "03_assets/imagenes/18_papa_invita_respirar.png",
+          "score": 7,
+          "reasons": [
+            "aire"
+          ],
+          "sceneDescription": "Papá Dino invita a Dinocho a respirar con calma y acompaña el conteo.",
+          "narrativeMoment": "guía adulta de regulación"
+        },
+        {
+          "id": "calma_en_el_pecho",
+          "path": "03_assets/imagenes/23_calma_en_el_pecho.png",
+          "score": 7,
+          "reasons": [
+            "aire"
+          ],
+          "sceneDescription": "Dinocho respira con los ojos cerrados y una luz dorada suave en el pecho, acompañado por Papá Dino y Numa al fondo.",
+          "narrativeMoment": "regulación emocional lograda"
+        },
+        {
+          "id": "papa_nombra_pancita",
+          "path": "03_assets/imagenes/15_papa_nombra_pancita.png",
+          "score": 3,
+          "reasons": [
+            "aire"
+          ],
+          "sceneDescription": "Papá Dino señala o nombra la pancita roja de Dinocho con una actitud tranquila y cuidadosa.",
+          "narrativeMoment": "explicación emocional"
+        },
+        {
+          "id": "respiro_baja_calor",
+          "path": "03_assets/imagenes/16_respiro_baja_calor.png",
+          "score": 1,
+          "reasons": [
+            "despacito"
+          ],
+          "sceneDescription": "Dinocho respira despacito y el calor rojo de la pancita empieza a bajar.",
+          "narrativeMoment": "herramienta repetible"
+        }
+      ]
+    },
+    {
+      "start": 95,
+      "end": 100,
+      "time": "01:35-01:40",
+      "transcript": "Bien jugado a miita si pierdo una vez",
+      "context": "Bien jugado a miita si pierdo una vez",
+      "matches": [
+        {
+          "id": "respiro_y_felicito",
+          "path": "03_assets/imagenes/05_respiro_y_felicito.png",
+          "score": 12,
+          "reasons": [
+            "bien",
+            "jugado",
+            "bien jugado"
+          ],
+          "sceneDescription": "Dinocho respira más tranquilo y felicita a Numa por su juego.",
+          "narrativeMoment": "reparación después del enojo"
+        },
+        {
+          "id": "canvas_felicito",
+          "path": "03_assets/canvas/23_canvas_felicito.png",
+          "score": 12,
+          "reasons": [
+            "bien",
+            "jugado",
+            "bien jugado"
+          ],
+          "sceneDescription": "Placa visual para reforzar la frase de felicitar al amigo después de perder.",
+          "narrativeMoment": "felicitar al otro"
+        },
+        {
+          "id": "canvas_paciencia",
+          "path": "03_assets/canvas/30_canvas_paciencia.png",
+          "score": 7,
+          "reasons": [
+            "bien"
+          ],
+          "sceneDescription": "Placa visual para cerrar con paciencia y resultado posible.",
+          "narrativeMoment": "cierre positivo antes del outro"
+        },
+        {
+          "id": "vuelven_a_intentar",
+          "path": "03_assets/imagenes/06_vuelven_a_intentar.png",
+          "score": 3,
+          "reasons": [
+            "vez"
+          ],
+          "sceneDescription": "Dinocho y Numa vuelven a jugar juntos y reconstruyen con bloques en un ambiente alegre.",
+          "narrativeMoment": "resolución alegre"
+        },
+        {
+          "id": "canvas_vuelvo_a_intentar",
+          "path": "03_assets/canvas/24_canvas_vuelvo_a_intentar.png",
+          "score": 3,
+          "reasons": [
+            "vez"
+          ],
+          "sceneDescription": "Placa visual que muestra la frase puedo volver a intentar.",
+          "narrativeMoment": "resolución y aprendizaje"
+        }
+      ]
+    },
+    {
+      "start": 100,
+      "end": 105,
+      "time": "01:40-01:45",
+      "transcript": "No te reminé el juego, puedo",
+      "context": "No te reminé el juego, puedo pedir ayuda,",
+      "matches": [
+        {
+          "id": "dinocho_pide_ayuda",
+          "path": "03_assets/imagenes/19_dinocho_pide_ayuda.png",
+          "score": 34,
+          "reasons": [
+            "puedo",
+            "pedir",
+            "ayuda",
+            "puedo pedir ayuda",
+            "pedir ayuda"
+          ],
+          "sceneDescription": "Dinocho pide ayuda a Papá Dino con una mano extendida, mientras Numa acompaña con una actitud amable junto a los bloques caídos.",
+          "narrativeMoment": "pedir apoyo antes de empezar de nuevo"
+        },
+        {
+          "id": "canvas_pido_ayuda",
+          "path": "03_assets/canvas/26_canvas_pido_ayuda.png",
+          "score": 28,
+          "reasons": [
+            "puedo",
+            "pedir",
+            "ayuda",
+            "puedo pedir ayuda"
+          ],
+          "sceneDescription": "Placa visual que refuerza que pedir ayuda también forma parte de jugar y aprender.",
+          "narrativeMoment": "habilidad social de apoyo"
+        },
+        {
+          "id": "numa_llega_a_jugar",
+          "path": "03_assets/imagenes/08_numa_llega_a_jugar.png",
+          "score": 3,
+          "reasons": [
+            "juego"
+          ],
+          "sceneDescription": "Numa llega al espacio de juego y se suma a Dinocho para jugar con bloques.",
+          "narrativeMoment": "presentación de compañera de juego"
+        },
+        {
+          "id": "dinocho_empieza_de_nuevo",
+          "path": "03_assets/imagenes/20_dinocho_empieza_de_nuevo.png",
+          "score": 3,
+          "reasons": [
+            "puedo"
+          ],
+          "sceneDescription": "Dinocho coloca los primeros bloques de una nueva construcción, sonriendo con esperanza mientras Numa mira con ternura.",
+          "narrativeMoment": "nuevo intento"
+        },
+        {
+          "id": "calma_en_el_pecho",
+          "path": "03_assets/imagenes/23_calma_en_el_pecho.png",
+          "score": 3,
+          "reasons": [
+            "puedo"
+          ],
+          "sceneDescription": "Dinocho respira con los ojos cerrados y una luz dorada suave en el pecho, acompañado por Papá Dino y Numa al fondo.",
+          "narrativeMoment": "regulación emocional lograda"
+        }
+      ]
+    },
+    {
+      "start": 105,
+      "end": 110,
+      "time": "01:45-01:50",
+      "transcript": "pedir ayuda, puedo empezar de",
+      "context": "No te reminé el juego, puedo pedir ayuda, / puedo empezar de nuevo.",
+      "matches": [
+        {
+          "id": "dinocho_pide_ayuda",
+          "path": "03_assets/imagenes/19_dinocho_pide_ayuda.png",
+          "score": 36,
+          "reasons": [
+            "pedir",
+            "ayuda",
+            "puedo",
+            "empezar",
+            "nuevo",
+            "puedo pedir ayuda",
+            "pedir ayuda"
+          ],
+          "sceneDescription": "Dinocho pide ayuda a Papá Dino con una mano extendida, mientras Numa acompaña con una actitud amable junto a los bloques caídos.",
+          "narrativeMoment": "pedir apoyo antes de empezar de nuevo"
+        },
+        {
+          "id": "canvas_pido_ayuda",
+          "path": "03_assets/canvas/26_canvas_pido_ayuda.png",
+          "score": 28,
+          "reasons": [
+            "pedir",
+            "ayuda",
+            "puedo",
+            "puedo pedir ayuda"
+          ],
+          "sceneDescription": "Placa visual que refuerza que pedir ayuda también forma parte de jugar y aprender.",
+          "narrativeMoment": "habilidad social de apoyo"
+        },
+        {
+          "id": "dinocho_empieza_de_nuevo",
+          "path": "03_assets/imagenes/20_dinocho_empieza_de_nuevo.png",
+          "score": 15,
+          "reasons": [
+            "puedo",
+            "empezar",
+            "nuevo",
+            "empezar de nuevo"
+          ],
+          "sceneDescription": "Dinocho coloca los primeros bloques de una nueva construcción, sonriendo con esperanza mientras Numa mira con ternura.",
+          "narrativeMoment": "nuevo intento"
+        },
+        {
+          "id": "vuelven_a_intentar",
+          "path": "03_assets/imagenes/06_vuelven_a_intentar.png",
+          "score": 11,
+          "reasons": [
+            "empezar",
+            "juego",
+            "nuevo",
+            "empezar de nuevo"
+          ],
+          "sceneDescription": "Dinocho y Numa vuelven a jugar juntos y reconstruyen con bloques en un ambiente alegre.",
+          "narrativeMoment": "resolución alegre"
+        },
+        {
+          "id": "canvas_vuelvo_a_intentar",
+          "path": "03_assets/canvas/24_canvas_vuelvo_a_intentar.png",
+          "score": 11,
+          "reasons": [
+            "puedo",
+            "empezar",
+            "nuevo",
+            "empezar de nuevo"
+          ],
+          "sceneDescription": "Placa visual que muestra la frase puedo volver a intentar.",
+          "narrativeMoment": "resolución y aprendizaje"
+        }
+      ]
+    },
+    {
+      "start": 110,
+      "end": 115,
+      "time": "01:50-01:55",
+      "transcript": "nuevo. Uno, dos, tres, respira tres. ¿Tienes?",
+      "context": "puedo empezar de nuevo. / Uno, dos, tres, respira tres. / ¿Tienes?",
+      "matches": [
+        {
+          "id": "canvas_respiro_123",
+          "path": "03_assets/canvas/22_canvas_respiro_123.png",
+          "score": 21,
+          "reasons": [
+            "dos",
+            "tres",
+            "respira"
+          ],
+          "sceneDescription": "Placa visual con el conteo de respiración uno, dos, tres.",
+          "narrativeMoment": "coro de regulación"
+        },
+        {
+          "id": "respiro_baja_calor",
+          "path": "03_assets/imagenes/16_respiro_baja_calor.png",
+          "score": 19,
+          "reasons": [
+            "dos",
+            "tres",
+            "respira",
+            "uno dos tres"
+          ],
+          "sceneDescription": "Dinocho respira despacito y el calor rojo de la pancita empieza a bajar.",
+          "narrativeMoment": "herramienta repetible"
+        },
+        {
+          "id": "papa_invita_respirar",
+          "path": "03_assets/imagenes/18_papa_invita_respirar.png",
+          "score": 17,
+          "reasons": [
+            "dos",
+            "tres",
+            "respira",
+            "uno dos tres"
+          ],
+          "sceneDescription": "Papá Dino invita a Dinocho a respirar con calma y acompaña el conteo.",
+          "narrativeMoment": "guía adulta de regulación"
+        },
+        {
+          "id": "dinocho_empieza_de_nuevo",
+          "path": "03_assets/imagenes/20_dinocho_empieza_de_nuevo.png",
+          "score": 15,
+          "reasons": [
+            "nuevo",
+            "puedo",
+            "empezar",
+            "empezar de nuevo"
+          ],
+          "sceneDescription": "Dinocho coloca los primeros bloques de una nueva construcción, sonriendo con esperanza mientras Numa mira con ternura.",
+          "narrativeMoment": "nuevo intento"
+        },
+        {
+          "id": "canvas_vuelvo_a_intentar",
+          "path": "03_assets/canvas/24_canvas_vuelvo_a_intentar.png",
+          "score": 11,
+          "reasons": [
+            "nuevo",
+            "puedo",
+            "empezar",
+            "empezar de nuevo"
+          ],
+          "sceneDescription": "Placa visual que muestra la frase puedo volver a intentar.",
+          "narrativeMoment": "resolución y aprendizaje"
+        }
+      ]
+    },
+    {
+      "start": 115,
+      "end": 120,
+      "time": "01:55-02:00",
+      "transcript": "No puedo tener uno, dos, tres. No",
+      "context": "¿Tienes? / No puedo tener uno, dos, tres. / No puedo dejar de estar.",
+      "matches": [
+        {
+          "id": "canvas_respiro_123",
+          "path": "03_assets/canvas/22_canvas_respiro_123.png",
+          "score": 14,
+          "reasons": [
+            "dos",
+            "tres"
+          ],
+          "sceneDescription": "Placa visual con el conteo de respiración uno, dos, tres.",
+          "narrativeMoment": "coro de regulación"
+        },
+        {
+          "id": "respiro_baja_calor",
+          "path": "03_assets/imagenes/16_respiro_baja_calor.png",
+          "score": 11,
+          "reasons": [
+            "dos",
+            "tres",
+            "uno dos tres"
+          ],
+          "sceneDescription": "Dinocho respira despacito y el calor rojo de la pancita empieza a bajar.",
+          "narrativeMoment": "herramienta repetible"
+        },
+        {
+          "id": "papa_invita_respirar",
+          "path": "03_assets/imagenes/18_papa_invita_respirar.png",
+          "score": 10,
+          "reasons": [
+            "dos",
+            "tres",
+            "uno dos tres"
+          ],
+          "sceneDescription": "Papá Dino invita a Dinocho a respirar con calma y acompaña el conteo.",
+          "narrativeMoment": "guía adulta de regulación"
+        },
+        {
+          "id": "dinocho_pide_ayuda",
+          "path": "03_assets/imagenes/19_dinocho_pide_ayuda.png",
+          "score": 3,
+          "reasons": [
+            "puedo"
+          ],
+          "sceneDescription": "Dinocho pide ayuda a Papá Dino con una mano extendida, mientras Numa acompaña con una actitud amable junto a los bloques caídos.",
+          "narrativeMoment": "pedir apoyo antes de empezar de nuevo"
+        },
+        {
+          "id": "dinocho_empieza_de_nuevo",
+          "path": "03_assets/imagenes/20_dinocho_empieza_de_nuevo.png",
+          "score": 3,
+          "reasons": [
+            "puedo"
+          ],
+          "sceneDescription": "Dinocho coloca los primeros bloques de una nueva construcción, sonriendo con esperanza mientras Numa mira con ternura.",
+          "narrativeMoment": "nuevo intento"
+        }
+      ]
+    },
+    {
+      "start": 120,
+      "end": 125,
+      "time": "02:00-02:05",
+      "transcript": "puedo dejar de estar. No soy malo, por favor, No soy malo por perderlo.",
+      "context": "No puedo dejar de estar. / No soy malo, / por favor, No soy malo por perderlo.",
+      "matches": [
+        {
+          "id": "papa_nombra_enojo",
+          "path": "03_assets/imagenes/04_papa_nombra_enojo.png",
+          "score": 14,
+          "reasons": [
+            "soy",
+            "malo",
+            "no soy malo",
+            "perder"
+          ],
+          "sceneDescription": "Papá Dino se acerca a Dinocho con calma para validar lo que siente y ayudarlo a ponerle nombre al enojo.",
+          "narrativeMoment": "adulto contenedor"
+        },
+        {
+          "id": "torre_caida_enojo",
+          "path": "03_assets/imagenes/03_torre_caida_enojo.png",
+          "score": 4,
+          "reasons": [
+            "perder"
+          ],
+          "sceneDescription": "La torre de Dinocho está caída y Dinocho expresa enojo infantil con el cuerpo tenso.",
+          "narrativeMoment": "conflicto emocional"
+        },
+        {
+          "id": "canvas_perdi",
+          "path": "03_assets/canvas/20_canvas_perdi.png",
+          "score": 4,
+          "reasons": [
+            "perder"
+          ],
+          "sceneDescription": "Placa visual de refuerzo para nombrar la pérdida y el enojo con palabras simples.",
+          "narrativeMoment": "etiqueta emocional del conflicto"
+        },
+        {
+          "id": "dinocho_pide_ayuda",
+          "path": "03_assets/imagenes/19_dinocho_pide_ayuda.png",
+          "score": 3,
+          "reasons": [
+            "puedo"
+          ],
+          "sceneDescription": "Dinocho pide ayuda a Papá Dino con una mano extendida, mientras Numa acompaña con una actitud amable junto a los bloques caídos.",
+          "narrativeMoment": "pedir apoyo antes de empezar de nuevo"
+        },
+        {
+          "id": "dinocho_empieza_de_nuevo",
+          "path": "03_assets/imagenes/20_dinocho_empieza_de_nuevo.png",
+          "score": 3,
+          "reasons": [
+            "puedo"
+          ],
+          "sceneDescription": "Dinocho coloca los primeros bloques de una nueva construcción, sonriendo con esperanza mientras Numa mira con ternura.",
+          "narrativeMoment": "nuevo intento"
+        }
+      ]
+    },
+    {
+      "start": 125,
+      "end": 130,
+      "time": "02:05-02:10",
+      "transcript": "Voy a intentar después.",
+      "context": "Voy a intentar después.",
+      "matches": [
+        {
+          "id": "canvas_vuelvo_a_intentar",
+          "path": "03_assets/canvas/24_canvas_vuelvo_a_intentar.png",
+          "score": 15,
+          "reasons": [
+            "intentar",
+            "despues",
+            "intentar despues"
+          ],
+          "sceneDescription": "Placa visual que muestra la frase puedo volver a intentar.",
+          "narrativeMoment": "resolución y aprendizaje"
+        },
+        {
+          "id": "dinocho_empieza_de_nuevo",
+          "path": "03_assets/imagenes/20_dinocho_empieza_de_nuevo.png",
+          "score": 14,
+          "reasons": [
+            "intentar",
+            "despues",
+            "intentar despues"
+          ],
+          "sceneDescription": "Dinocho coloca los primeros bloques de una nueva construcción, sonriendo con esperanza mientras Numa mira con ternura.",
+          "narrativeMoment": "nuevo intento"
+        },
+        {
+          "id": "vuelven_a_intentar",
+          "path": "03_assets/imagenes/06_vuelven_a_intentar.png",
+          "score": 4,
+          "reasons": [
+            "intentar"
+          ],
+          "sceneDescription": "Dinocho y Numa vuelven a jugar juntos y reconstruyen con bloques en un ambiente alegre.",
+          "narrativeMoment": "resolución alegre"
+        },
+        {
+          "id": "torre_caida_enojo",
+          "path": "03_assets/imagenes/03_torre_caida_enojo.png",
+          "score": 1,
+          "reasons": [
+            "despues"
+          ],
+          "sceneDescription": "La torre de Dinocho está caída y Dinocho expresa enojo infantil con el cuerpo tenso.",
+          "narrativeMoment": "conflicto emocional"
+        },
+        {
+          "id": "respiro_y_felicito",
+          "path": "03_assets/imagenes/05_respiro_y_felicito.png",
+          "score": 1,
+          "reasons": [
+            "despues"
+          ],
+          "sceneDescription": "Dinocho respira más tranquilo y felicita a Numa por su juego.",
+          "narrativeMoment": "reparación después del enojo"
+        }
+      ]
+    },
+    {
+      "start": 130,
+      "end": 135,
+      "time": "02:10-02:15",
+      "transcript": "Voy a intentar",
+      "context": "Voy a intentar después.",
+      "matches": [
+        {
+          "id": "canvas_vuelvo_a_intentar",
+          "path": "03_assets/canvas/24_canvas_vuelvo_a_intentar.png",
+          "score": 15,
+          "reasons": [
+            "intentar",
+            "despues",
+            "intentar despues"
+          ],
+          "sceneDescription": "Placa visual que muestra la frase puedo volver a intentar.",
+          "narrativeMoment": "resolución y aprendizaje"
+        },
+        {
+          "id": "dinocho_empieza_de_nuevo",
+          "path": "03_assets/imagenes/20_dinocho_empieza_de_nuevo.png",
+          "score": 14,
+          "reasons": [
+            "intentar",
+            "despues",
+            "intentar despues"
+          ],
+          "sceneDescription": "Dinocho coloca los primeros bloques de una nueva construcción, sonriendo con esperanza mientras Numa mira con ternura.",
+          "narrativeMoment": "nuevo intento"
+        },
+        {
+          "id": "vuelven_a_intentar",
+          "path": "03_assets/imagenes/06_vuelven_a_intentar.png",
+          "score": 4,
+          "reasons": [
+            "intentar"
+          ],
+          "sceneDescription": "Dinocho y Numa vuelven a jugar juntos y reconstruyen con bloques en un ambiente alegre.",
+          "narrativeMoment": "resolución alegre"
+        },
+        {
+          "id": "torre_caida_enojo",
+          "path": "03_assets/imagenes/03_torre_caida_enojo.png",
+          "score": 1,
+          "reasons": [
+            "despues"
+          ],
+          "sceneDescription": "La torre de Dinocho está caída y Dinocho expresa enojo infantil con el cuerpo tenso.",
+          "narrativeMoment": "conflicto emocional"
+        },
+        {
+          "id": "respiro_y_felicito",
+          "path": "03_assets/imagenes/05_respiro_y_felicito.png",
+          "score": 1,
+          "reasons": [
+            "despues"
+          ],
+          "sceneDescription": "Dinocho respira más tranquilo y felicita a Numa por su juego.",
+          "narrativeMoment": "reparación después del enojo"
+        }
+      ]
+    },
+    {
+      "start": 135,
+      "end": 140,
+      "time": "02:15-02:20",
+      "transcript": "después. A veces",
+      "context": "Voy a intentar después. / A veces cano.",
+      "matches": [
+        {
+          "id": "canvas_vuelvo_a_intentar",
+          "path": "03_assets/canvas/24_canvas_vuelvo_a_intentar.png",
+          "score": 15,
+          "reasons": [
+            "despues",
+            "intentar",
+            "intentar despues"
+          ],
+          "sceneDescription": "Placa visual que muestra la frase puedo volver a intentar.",
+          "narrativeMoment": "resolución y aprendizaje"
+        },
+        {
+          "id": "dinocho_empieza_de_nuevo",
+          "path": "03_assets/imagenes/20_dinocho_empieza_de_nuevo.png",
+          "score": 14,
+          "reasons": [
+            "despues",
+            "intentar",
+            "intentar despues"
+          ],
+          "sceneDescription": "Dinocho coloca los primeros bloques de una nueva construcción, sonriendo con esperanza mientras Numa mira con ternura.",
+          "narrativeMoment": "nuevo intento"
+        },
+        {
+          "id": "vuelven_a_intentar",
+          "path": "03_assets/imagenes/06_vuelven_a_intentar.png",
+          "score": 4,
+          "reasons": [
+            "intentar"
+          ],
+          "sceneDescription": "Dinocho y Numa vuelven a jugar juntos y reconstruyen con bloques en un ambiente alegre.",
+          "narrativeMoment": "resolución alegre"
+        },
+        {
+          "id": "torre_caida_enojo",
+          "path": "03_assets/imagenes/03_torre_caida_enojo.png",
+          "score": 1,
+          "reasons": [
+            "despues"
+          ],
+          "sceneDescription": "La torre de Dinocho está caída y Dinocho expresa enojo infantil con el cuerpo tenso.",
+          "narrativeMoment": "conflicto emocional"
+        },
+        {
+          "id": "respiro_y_felicito",
+          "path": "03_assets/imagenes/05_respiro_y_felicito.png",
+          "score": 1,
+          "reasons": [
+            "despues"
+          ],
+          "sceneDescription": "Dinocho respira más tranquilo y felicita a Numa por su juego.",
+          "narrativeMoment": "reparación después del enojo"
+        }
+      ]
+    },
+    {
+      "start": 140,
+      "end": 145,
+      "time": "02:20-02:25",
+      "transcript": "cano. A veces no, mi amigo",
+      "context": "A veces cano. / A veces no, mi amigo brilla y también brillo yo",
+      "matches": [
+        {
+          "id": "canvas_amigo_brilla",
+          "path": "03_assets/canvas/27_canvas_amigo_brilla.png",
+          "score": 44,
+          "reasons": [
+            "amigo",
+            "brilla",
+            "tambien",
+            "brillo",
+            "mi amigo brilla",
+            "tambien brillo yo",
+            "amigo brilla"
+          ],
+          "sceneDescription": "Placa visual sobre alegrarse por el logro del amigo sin dejar de valorarse a uno mismo.",
+          "narrativeMoment": "amistad sin comparación dolorosa"
+        },
+        {
+          "id": "amigo_brilla",
+          "path": "03_assets/imagenes/21_amigo_brilla.png",
+          "score": 35,
+          "reasons": [
+            "amigo",
+            "brilla",
+            "tambien",
+            "brillo",
+            "mi amigo brilla",
+            "tambien brillo yo"
+          ],
+          "sceneDescription": "Numa celebra su torre con un brillo de estrella suave y Dinocho la mira feliz, mostrando que puede alegrarse por su amiga.",
+          "narrativeMoment": "amistad y alegría por el otro"
+        },
+        {
+          "id": "canvas_felicito",
+          "path": "03_assets/canvas/23_canvas_felicito.png",
+          "score": 15,
+          "reasons": [
+            "amigo",
+            "brilla"
+          ],
+          "sceneDescription": "Placa visual para reforzar la frase de felicitar al amigo después de perder.",
+          "narrativeMoment": "felicitar al otro"
+        },
+        {
+          "id": "respiro_y_felicito",
+          "path": "03_assets/imagenes/05_respiro_y_felicito.png",
+          "score": 8,
+          "reasons": [
+            "amigo"
+          ],
+          "sceneDescription": "Dinocho respira más tranquilo y felicita a Numa por su juego.",
+          "narrativeMoment": "reparación después del enojo"
+        },
+        {
+          "id": "vuelven_a_intentar",
+          "path": "03_assets/imagenes/06_vuelven_a_intentar.png",
+          "score": 7,
+          "reasons": [
+            "amigo"
+          ],
+          "sceneDescription": "Dinocho y Numa vuelven a jugar juntos y reconstruyen con bloques en un ambiente alegre.",
+          "narrativeMoment": "resolución alegre"
+        }
+      ]
+    },
+    {
+      "start": 145,
+      "end": 150,
+      "time": "02:25-02:30",
+      "transcript": "brilla y también brillo yo",
+      "context": "A veces no, mi amigo brilla y también brillo yo",
+      "matches": [
+        {
+          "id": "canvas_amigo_brilla",
+          "path": "03_assets/canvas/27_canvas_amigo_brilla.png",
+          "score": 44,
+          "reasons": [
+            "brilla",
+            "tambien",
+            "brillo",
+            "amigo",
+            "mi amigo brilla",
+            "tambien brillo yo",
+            "amigo brilla"
+          ],
+          "sceneDescription": "Placa visual sobre alegrarse por el logro del amigo sin dejar de valorarse a uno mismo.",
+          "narrativeMoment": "amistad sin comparación dolorosa"
+        },
+        {
+          "id": "amigo_brilla",
+          "path": "03_assets/imagenes/21_amigo_brilla.png",
+          "score": 35,
+          "reasons": [
+            "brilla",
+            "tambien",
+            "brillo",
+            "amigo",
+            "mi amigo brilla",
+            "tambien brillo yo"
+          ],
+          "sceneDescription": "Numa celebra su torre con un brillo de estrella suave y Dinocho la mira feliz, mostrando que puede alegrarse por su amiga.",
+          "narrativeMoment": "amistad y alegría por el otro"
+        },
+        {
+          "id": "canvas_felicito",
+          "path": "03_assets/canvas/23_canvas_felicito.png",
+          "score": 15,
+          "reasons": [
+            "brilla",
+            "amigo"
+          ],
+          "sceneDescription": "Placa visual para reforzar la frase de felicitar al amigo después de perder.",
+          "narrativeMoment": "felicitar al otro"
+        },
+        {
+          "id": "respiro_y_felicito",
+          "path": "03_assets/imagenes/05_respiro_y_felicito.png",
+          "score": 8,
+          "reasons": [
+            "amigo"
+          ],
+          "sceneDescription": "Dinocho respira más tranquilo y felicita a Numa por su juego.",
+          "narrativeMoment": "reparación después del enojo"
+        },
+        {
+          "id": "vuelven_a_intentar",
+          "path": "03_assets/imagenes/06_vuelven_a_intentar.png",
+          "score": 7,
+          "reasons": [
+            "amigo"
+          ],
+          "sceneDescription": "Dinocho y Numa vuelven a jugar juntos y reconstruyen con bloques en un ambiente alegre.",
+          "narrativeMoment": "resolución alegre"
+        }
+      ]
+    },
+    {
+      "start": 150,
+      "end": 155,
+      "time": "02:30-02:35",
+      "transcript": "Si la torreca, la vuelvo",
+      "context": "Si la torreca, la vuelvo a dar más con calmano y pecho (Susos) (Susos)",
+      "matches": [
+        {
+          "id": "canvas_calma_pecho",
+          "path": "03_assets/canvas/29_canvas_calma_pecho.png",
+          "score": 16,
+          "reasons": [
+            "pecho",
+            "calma"
+          ],
+          "sceneDescription": "Placa visual para calma en el pecho después de respirar.",
+          "narrativeMoment": "calma corporal"
+        },
+        {
+          "id": "torre_vuelve_a_armar",
+          "path": "03_assets/imagenes/22_torre_vuelve_a_armar.png",
+          "score": 10,
+          "reasons": [
+            "vuelvo",
+            "torre"
+          ],
+          "sceneDescription": "Dinocho vuelve a armar una torre de bloques con calma mientras Numa lo acompaña sonriendo.",
+          "narrativeMoment": "resiliencia concreta"
+        },
+        {
+          "id": "canvas_vuelvo_a_armar",
+          "path": "03_assets/canvas/28_canvas_vuelvo_a_armar.png",
+          "score": 8,
+          "reasons": [
+            "vuelvo"
+          ],
+          "sceneDescription": "Placa visual para la frase la vuelvo a armar.",
+          "narrativeMoment": "resiliencia concreta"
+        },
+        {
+          "id": "respiro_y_felicito",
+          "path": "03_assets/imagenes/05_respiro_y_felicito.png",
+          "score": 5,
+          "reasons": [
+            "mas",
+            "calma"
+          ],
+          "sceneDescription": "Dinocho respira más tranquilo y felicita a Numa por su juego.",
+          "narrativeMoment": "reparación después del enojo"
+        },
+        {
+          "id": "calma_en_el_pecho",
+          "path": "03_assets/imagenes/23_calma_en_el_pecho.png",
+          "score": 5,
+          "reasons": [
+            "pecho"
+          ],
+          "sceneDescription": "Dinocho respira con los ojos cerrados y una luz dorada suave en el pecho, acompañado por Papá Dino y Numa al fondo.",
+          "narrativeMoment": "regulación emocional lograda"
+        }
+      ]
+    },
+    {
+      "start": 155,
+      "end": 160,
+      "time": "02:35-02:40",
+      "transcript": "a dar más con calmano",
+      "context": "Si la torreca, la vuelvo a dar más con calmano y pecho (Susos) (Susos)",
+      "matches": [
+        {
+          "id": "canvas_calma_pecho",
+          "path": "03_assets/canvas/29_canvas_calma_pecho.png",
+          "score": 16,
+          "reasons": [
+            "pecho",
+            "calma"
+          ],
+          "sceneDescription": "Placa visual para calma en el pecho después de respirar.",
+          "narrativeMoment": "calma corporal"
+        },
+        {
+          "id": "torre_vuelve_a_armar",
+          "path": "03_assets/imagenes/22_torre_vuelve_a_armar.png",
+          "score": 10,
+          "reasons": [
+            "vuelvo",
+            "torre"
+          ],
+          "sceneDescription": "Dinocho vuelve a armar una torre de bloques con calma mientras Numa lo acompaña sonriendo.",
+          "narrativeMoment": "resiliencia concreta"
+        },
+        {
+          "id": "canvas_vuelvo_a_armar",
+          "path": "03_assets/canvas/28_canvas_vuelvo_a_armar.png",
+          "score": 8,
+          "reasons": [
+            "vuelvo"
+          ],
+          "sceneDescription": "Placa visual para la frase la vuelvo a armar.",
+          "narrativeMoment": "resiliencia concreta"
+        },
+        {
+          "id": "respiro_y_felicito",
+          "path": "03_assets/imagenes/05_respiro_y_felicito.png",
+          "score": 5,
+          "reasons": [
+            "mas",
+            "calma"
+          ],
+          "sceneDescription": "Dinocho respira más tranquilo y felicita a Numa por su juego.",
+          "narrativeMoment": "reparación después del enojo"
+        },
+        {
+          "id": "calma_en_el_pecho",
+          "path": "03_assets/imagenes/23_calma_en_el_pecho.png",
+          "score": 5,
+          "reasons": [
+            "pecho"
+          ],
+          "sceneDescription": "Dinocho respira con los ojos cerrados y una luz dorada suave en el pecho, acompañado por Papá Dino y Numa al fondo.",
+          "narrativeMoment": "regulación emocional lograda"
+        }
+      ]
+    },
+    {
+      "start": 160,
+      "end": 165,
+      "time": "02:40-02:45",
+      "transcript": "y pecho (Susos) (Susos)",
+      "context": "Si la torreca, la vuelvo a dar más con calmano y pecho (Susos) (Susos)",
+      "matches": [
+        {
+          "id": "canvas_calma_pecho",
+          "path": "03_assets/canvas/29_canvas_calma_pecho.png",
+          "score": 16,
+          "reasons": [
+            "pecho",
+            "calma"
+          ],
+          "sceneDescription": "Placa visual para calma en el pecho después de respirar.",
+          "narrativeMoment": "calma corporal"
+        },
+        {
+          "id": "torre_vuelve_a_armar",
+          "path": "03_assets/imagenes/22_torre_vuelve_a_armar.png",
+          "score": 10,
+          "reasons": [
+            "vuelvo",
+            "torre"
+          ],
+          "sceneDescription": "Dinocho vuelve a armar una torre de bloques con calma mientras Numa lo acompaña sonriendo.",
+          "narrativeMoment": "resiliencia concreta"
+        },
+        {
+          "id": "canvas_vuelvo_a_armar",
+          "path": "03_assets/canvas/28_canvas_vuelvo_a_armar.png",
+          "score": 8,
+          "reasons": [
+            "vuelvo"
+          ],
+          "sceneDescription": "Placa visual para la frase la vuelvo a armar.",
+          "narrativeMoment": "resiliencia concreta"
+        },
+        {
+          "id": "respiro_y_felicito",
+          "path": "03_assets/imagenes/05_respiro_y_felicito.png",
+          "score": 5,
+          "reasons": [
+            "mas",
+            "calma"
+          ],
+          "sceneDescription": "Dinocho respira más tranquilo y felicita a Numa por su juego.",
+          "narrativeMoment": "reparación después del enojo"
+        },
+        {
+          "id": "calma_en_el_pecho",
+          "path": "03_assets/imagenes/23_calma_en_el_pecho.png",
+          "score": 5,
+          "reasons": [
+            "pecho"
+          ],
+          "sceneDescription": "Dinocho respira con los ojos cerrados y una luz dorada suave en el pecho, acompañado por Papá Dino y Numa al fondo.",
+          "narrativeMoment": "regulación emocional lograda"
+        }
+      ]
+    },
+    {
+      "start": 165,
+      "end": 170,
+      "time": "02:45-02:50",
+      "transcript": "(Susos) (Susos) (Susos) (Susos)",
+      "context": "(Susos) / (Susos) / (Susos) / (Susos)",
+      "matches": []
+    },
+    {
+      "start": 170,
+      "end": 175,
+      "time": "02:50-02:55",
+      "transcript": "(Susos) (Susos) (Susos) (Susos) (Susos)",
+      "context": "(Susos) / (Susos) / (Susos) / (Susos) / (Susos)",
+      "matches": []
+    },
+    {
+      "start": 175,
+      "end": 180,
+      "time": "02:55-03:00",
+      "transcript": "(Susos) (Susos) (Susos) (Susos) (Susos) (Susos)",
+      "context": "(Susos) / (Susos) / (Susos) / (Susos) (Susos) / (Susos)",
+      "matches": []
+    },
+    {
+      "start": 180,
+      "end": 185,
+      "time": "03:00-03:05",
+      "transcript": "(Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos)",
+      "context": "(Susos) / (Susos) (Susos) (Susos) / (Susos) (Susos) / (Susos) (Susos) / (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) Si no puedo salir bien [Música]",
+      "matches": [
+        {
+          "id": "portada_bloques",
+          "path": "03_assets/imagenes/01_portada_bloques.png",
+          "score": 7,
+          "reasons": [
+            "musica"
+          ],
+          "sceneDescription": "Dinocho aparece feliz en un cuarto de juegos luminoso, rodeado de bloques de colores listos para construir.",
+          "narrativeMoment": "intro alegre antes del conflicto"
+        },
+        {
+          "id": "canvas_paciencia",
+          "path": "03_assets/canvas/30_canvas_paciencia.png",
+          "score": 7,
+          "reasons": [
+            "bien"
+          ],
+          "sceneDescription": "Placa visual para cerrar con paciencia y resultado posible.",
+          "narrativeMoment": "cierre positivo antes del outro"
+        },
+        {
+          "id": "respiro_y_felicito",
+          "path": "03_assets/imagenes/05_respiro_y_felicito.png",
+          "score": 4,
+          "reasons": [
+            "bien"
+          ],
+          "sceneDescription": "Dinocho respira más tranquilo y felicita a Numa por su juego.",
+          "narrativeMoment": "reparación después del enojo"
+        },
+        {
+          "id": "canvas_felicito",
+          "path": "03_assets/canvas/23_canvas_felicito.png",
+          "score": 4,
+          "reasons": [
+            "bien"
+          ],
+          "sceneDescription": "Placa visual para reforzar la frase de felicitar al amigo después de perder.",
+          "narrativeMoment": "felicitar al otro"
+        },
+        {
+          "id": "dinocho_pide_ayuda",
+          "path": "03_assets/imagenes/19_dinocho_pide_ayuda.png",
+          "score": 3,
+          "reasons": [
+            "puedo"
+          ],
+          "sceneDescription": "Dinocho pide ayuda a Papá Dino con una mano extendida, mientras Numa acompaña con una actitud amable junto a los bloques caídos.",
+          "narrativeMoment": "pedir apoyo antes de empezar de nuevo"
+        }
+      ]
+    },
+    {
+      "start": 185,
+      "end": 190,
+      "time": "03:05-03:10",
+      "transcript": "",
+      "context": "(Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) Si no puedo salir bien [Música]",
+      "matches": [
+        {
+          "id": "portada_bloques",
+          "path": "03_assets/imagenes/01_portada_bloques.png",
+          "score": 7,
+          "reasons": [
+            "musica"
+          ],
+          "sceneDescription": "Dinocho aparece feliz en un cuarto de juegos luminoso, rodeado de bloques de colores listos para construir.",
+          "narrativeMoment": "intro alegre antes del conflicto"
+        },
+        {
+          "id": "canvas_paciencia",
+          "path": "03_assets/canvas/30_canvas_paciencia.png",
+          "score": 7,
+          "reasons": [
+            "bien"
+          ],
+          "sceneDescription": "Placa visual para cerrar con paciencia y resultado posible.",
+          "narrativeMoment": "cierre positivo antes del outro"
+        },
+        {
+          "id": "respiro_y_felicito",
+          "path": "03_assets/imagenes/05_respiro_y_felicito.png",
+          "score": 4,
+          "reasons": [
+            "bien"
+          ],
+          "sceneDescription": "Dinocho respira más tranquilo y felicita a Numa por su juego.",
+          "narrativeMoment": "reparación después del enojo"
+        },
+        {
+          "id": "canvas_felicito",
+          "path": "03_assets/canvas/23_canvas_felicito.png",
+          "score": 4,
+          "reasons": [
+            "bien"
+          ],
+          "sceneDescription": "Placa visual para reforzar la frase de felicitar al amigo después de perder.",
+          "narrativeMoment": "felicitar al otro"
+        },
+        {
+          "id": "dinocho_pide_ayuda",
+          "path": "03_assets/imagenes/19_dinocho_pide_ayuda.png",
+          "score": 3,
+          "reasons": [
+            "puedo"
+          ],
+          "sceneDescription": "Dinocho pide ayuda a Papá Dino con una mano extendida, mientras Numa acompaña con una actitud amable junto a los bloques caídos.",
+          "narrativeMoment": "pedir apoyo antes de empezar de nuevo"
+        }
+      ]
+    },
+    {
+      "start": 190,
+      "end": 195,
+      "time": "03:10-03:15",
+      "transcript": "",
+      "context": "(Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) Si no puedo salir bien [Música]",
+      "matches": [
+        {
+          "id": "portada_bloques",
+          "path": "03_assets/imagenes/01_portada_bloques.png",
+          "score": 7,
+          "reasons": [
+            "musica"
+          ],
+          "sceneDescription": "Dinocho aparece feliz en un cuarto de juegos luminoso, rodeado de bloques de colores listos para construir.",
+          "narrativeMoment": "intro alegre antes del conflicto"
+        },
+        {
+          "id": "canvas_paciencia",
+          "path": "03_assets/canvas/30_canvas_paciencia.png",
+          "score": 7,
+          "reasons": [
+            "bien"
+          ],
+          "sceneDescription": "Placa visual para cerrar con paciencia y resultado posible.",
+          "narrativeMoment": "cierre positivo antes del outro"
+        },
+        {
+          "id": "respiro_y_felicito",
+          "path": "03_assets/imagenes/05_respiro_y_felicito.png",
+          "score": 4,
+          "reasons": [
+            "bien"
+          ],
+          "sceneDescription": "Dinocho respira más tranquilo y felicita a Numa por su juego.",
+          "narrativeMoment": "reparación después del enojo"
+        },
+        {
+          "id": "canvas_felicito",
+          "path": "03_assets/canvas/23_canvas_felicito.png",
+          "score": 4,
+          "reasons": [
+            "bien"
+          ],
+          "sceneDescription": "Placa visual para reforzar la frase de felicitar al amigo después de perder.",
+          "narrativeMoment": "felicitar al otro"
+        },
+        {
+          "id": "dinocho_pide_ayuda",
+          "path": "03_assets/imagenes/19_dinocho_pide_ayuda.png",
+          "score": 3,
+          "reasons": [
+            "puedo"
+          ],
+          "sceneDescription": "Dinocho pide ayuda a Papá Dino con una mano extendida, mientras Numa acompaña con una actitud amable junto a los bloques caídos.",
+          "narrativeMoment": "pedir apoyo antes de empezar de nuevo"
+        }
+      ]
+    },
+    {
+      "start": 195,
+      "end": 200,
+      "time": "03:15-03:20",
+      "transcript": "",
+      "context": "(Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) Si no puedo salir bien [Música]",
+      "matches": [
+        {
+          "id": "portada_bloques",
+          "path": "03_assets/imagenes/01_portada_bloques.png",
+          "score": 7,
+          "reasons": [
+            "musica"
+          ],
+          "sceneDescription": "Dinocho aparece feliz en un cuarto de juegos luminoso, rodeado de bloques de colores listos para construir.",
+          "narrativeMoment": "intro alegre antes del conflicto"
+        },
+        {
+          "id": "canvas_paciencia",
+          "path": "03_assets/canvas/30_canvas_paciencia.png",
+          "score": 7,
+          "reasons": [
+            "bien"
+          ],
+          "sceneDescription": "Placa visual para cerrar con paciencia y resultado posible.",
+          "narrativeMoment": "cierre positivo antes del outro"
+        },
+        {
+          "id": "respiro_y_felicito",
+          "path": "03_assets/imagenes/05_respiro_y_felicito.png",
+          "score": 4,
+          "reasons": [
+            "bien"
+          ],
+          "sceneDescription": "Dinocho respira más tranquilo y felicita a Numa por su juego.",
+          "narrativeMoment": "reparación después del enojo"
+        },
+        {
+          "id": "canvas_felicito",
+          "path": "03_assets/canvas/23_canvas_felicito.png",
+          "score": 4,
+          "reasons": [
+            "bien"
+          ],
+          "sceneDescription": "Placa visual para reforzar la frase de felicitar al amigo después de perder.",
+          "narrativeMoment": "felicitar al otro"
+        },
+        {
+          "id": "dinocho_pide_ayuda",
+          "path": "03_assets/imagenes/19_dinocho_pide_ayuda.png",
+          "score": 3,
+          "reasons": [
+            "puedo"
+          ],
+          "sceneDescription": "Dinocho pide ayuda a Papá Dino con una mano extendida, mientras Numa acompaña con una actitud amable junto a los bloques caídos.",
+          "narrativeMoment": "pedir apoyo antes de empezar de nuevo"
+        }
+      ]
+    },
+    {
+      "start": 200,
+      "end": 202.36,
+      "time": "03:20-03:22",
+      "transcript": "",
+      "context": "(Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) Si no puedo salir bien [Música]",
+      "matches": [
+        {
+          "id": "portada_bloques",
+          "path": "03_assets/imagenes/01_portada_bloques.png",
+          "score": 7,
+          "reasons": [
+            "musica"
+          ],
+          "sceneDescription": "Dinocho aparece feliz en un cuarto de juegos luminoso, rodeado de bloques de colores listos para construir.",
+          "narrativeMoment": "intro alegre antes del conflicto"
+        },
+        {
+          "id": "canvas_paciencia",
+          "path": "03_assets/canvas/30_canvas_paciencia.png",
+          "score": 7,
+          "reasons": [
+            "bien"
+          ],
+          "sceneDescription": "Placa visual para cerrar con paciencia y resultado posible.",
+          "narrativeMoment": "cierre positivo antes del outro"
+        },
+        {
+          "id": "respiro_y_felicito",
+          "path": "03_assets/imagenes/05_respiro_y_felicito.png",
+          "score": 4,
+          "reasons": [
+            "bien"
+          ],
+          "sceneDescription": "Dinocho respira más tranquilo y felicita a Numa por su juego.",
+          "narrativeMoment": "reparación después del enojo"
+        },
+        {
+          "id": "canvas_felicito",
+          "path": "03_assets/canvas/23_canvas_felicito.png",
+          "score": 4,
+          "reasons": [
+            "bien"
+          ],
+          "sceneDescription": "Placa visual para reforzar la frase de felicitar al amigo después de perder.",
+          "narrativeMoment": "felicitar al otro"
+        },
+        {
+          "id": "dinocho_pide_ayuda",
+          "path": "03_assets/imagenes/19_dinocho_pide_ayuda.png",
+          "score": 3,
+          "reasons": [
+            "puedo"
+          ],
+          "sceneDescription": "Dinocho pide ayuda a Papá Dino con una mano extendida, mientras Numa acompaña con una actitud amable junto a los bloques caídos.",
+          "narrativeMoment": "pedir apoyo antes de empezar de nuevo"
+        }
+      ]
+    }
+  ]
+}

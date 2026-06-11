@@ -1,0 +1,281 @@
+{
+  "project": "Dinocho visita a sus abuelos",
+  "styleGuide": {
+    "format": "16:9",
+    "visualStyle": "3D cartoon infantil cálido, luz dorada de hogar, colores vivos y amables.",
+    "dinocho": "Dinosaurio pequeño verde, panza crema, espinas naranjas, ojos grandes.",
+    "safety": "Sin tristeza pesada, enfermedad, hospitales, soledad, logotipos, texto accidental ni símbolos religiosos."
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "image": "03_assets/imagenes/01_prepara_dibujo.png",
+      "scene": "prepara dibujo",
+      "mainAction": "Dinocho prepara un dibujo para los abuelos.",
+      "emotion": "alegria",
+      "prop": "dibujo",
+      "visualPrompt": "Ilustración infantil 16:9 de Dinocho visita a sus abuelos. Dinocho prepara un dibujo para los abuelos. Estilo 3D cartoon cálido, luz de hogar, colores vivos, sin texto accidental, sin tristeza, sin enfermedad."
+    },
+    {
+      "id": 2,
+      "image": "03_assets/imagenes/02_elige_flor.png",
+      "scene": "elige flor",
+      "mainAction": "Dinocho elige una flor de papel.",
+      "emotion": "cuidado",
+      "prop": "flor",
+      "visualPrompt": "Ilustración infantil 16:9 de Dinocho visita a sus abuelos. Dinocho elige una flor de papel. Estilo 3D cartoon cálido, luz de hogar, colores vivos, sin texto accidental, sin tristeza, sin enfermedad."
+    },
+    {
+      "id": 3,
+      "image": "03_assets/imagenes/03_sale_con_papa.png",
+      "scene": "sale con papa",
+      "mainAction": "Dinocho sale con Papá Dino hacia la visita.",
+      "emotion": "expectativa",
+      "prop": "dibujo",
+      "visualPrompt": "Ilustración infantil 16:9 de Dinocho visita a sus abuelos. Dinocho sale con Papá Dino hacia la visita. Estilo 3D cartoon cálido, luz de hogar, colores vivos, sin texto accidental, sin tristeza, sin enfermedad."
+    },
+    {
+      "id": 4,
+      "image": "03_assets/imagenes/04_camina_jardin.png",
+      "scene": "camina jardin",
+      "mainAction": "Camina por un jardín tranquilo.",
+      "emotion": "alegria",
+      "prop": "jardin",
+      "visualPrompt": "Ilustración infantil 16:9 de Dinocho visita a sus abuelos. Camina por un jardín tranquilo. Estilo 3D cartoon cálido, luz de hogar, colores vivos, sin texto accidental, sin tristeza, sin enfermedad."
+    },
+    {
+      "id": 5,
+      "image": "03_assets/imagenes/05_ve_casa_abuelos.png",
+      "scene": "ve casa abuelos",
+      "mainAction": "Ve la casa cálida de sus abuelos.",
+      "emotion": "bienvenida",
+      "prop": "casa",
+      "visualPrompt": "Ilustración infantil 16:9 de Dinocho visita a sus abuelos. Ve la casa cálida de sus abuelos. Estilo 3D cartoon cálido, luz de hogar, colores vivos, sin texto accidental, sin tristeza, sin enfermedad."
+    },
+    {
+      "id": 6,
+      "image": "03_assets/imagenes/06_abuelos_en_puerta.png",
+      "scene": "abuelos en puerta",
+      "mainAction": "Abuela Dina y Abuelo Tato esperan en la puerta.",
+      "emotion": "ternura",
+      "prop": "puerta",
+      "visualPrompt": "Ilustración infantil 16:9 de Dinocho visita a sus abuelos. Abuela Dina y Abuelo Tato esperan en la puerta. Estilo 3D cartoon cálido, luz de hogar, colores vivos, sin texto accidental, sin tristeza, sin enfermedad."
+    },
+    {
+      "id": 7,
+      "image": "03_assets/imagenes/07_quiere_correr.png",
+      "scene": "quiere correr",
+      "mainAction": "Dinocho quiere correr de emoción.",
+      "emotion": "impaciencia",
+      "prop": "movimiento",
+      "visualPrompt": "Ilustración infantil 16:9 de Dinocho visita a sus abuelos. Dinocho quiere correr de emoción. Estilo 3D cartoon cálido, luz de hogar, colores vivos, sin texto accidental, sin tristeza, sin enfermedad."
+    },
+    {
+      "id": 8,
+      "image": "03_assets/imagenes/08_respira_123.png",
+      "scene": "respira 123",
+      "mainAction": "Dinocho respira uno, dos, tres.",
+      "emotion": "calma",
+      "prop": "respirar",
+      "visualPrompt": "Ilustración infantil 16:9 de Dinocho visita a sus abuelos. Dinocho respira uno, dos, tres. Estilo 3D cartoon cálido, luz de hogar, colores vivos, sin texto accidental, sin tristeza, sin enfermedad."
+    },
+    {
+      "id": 9,
+      "image": "03_assets/imagenes/09_toca_puerta.png",
+      "scene": "toca puerta",
+      "mainAction": "Toca la puerta con suavidad.",
+      "emotion": "respeto",
+      "prop": "mano",
+      "visualPrompt": "Ilustración infantil 16:9 de Dinocho visita a sus abuelos. Toca la puerta con suavidad. Estilo 3D cartoon cálido, luz de hogar, colores vivos, sin texto accidental, sin tristeza, sin enfermedad."
+    },
+    {
+      "id": 10,
+      "image": "03_assets/imagenes/10_saludo_carinio.png",
+      "scene": "saludo carinio",
+      "mainAction": "Saluda con cariño antes de entrar.",
+      "emotion": "carinio",
+      "prop": "saludo",
+      "visualPrompt": "Ilustración infantil 16:9 de Dinocho visita a sus abuelos. Saluda con cariño antes de entrar. Estilo 3D cartoon cálido, luz de hogar, colores vivos, sin texto accidental, sin tristeza, sin enfermedad."
+    },
+    {
+      "id": 11,
+      "image": "03_assets/imagenes/11_abrazo_suavecito.png",
+      "scene": "abrazo suavecito",
+      "mainAction": "Abrazo suavecito con los abuelos.",
+      "emotion": "ternura",
+      "prop": "abrazo",
+      "visualPrompt": "Ilustración infantil 16:9 de Dinocho visita a sus abuelos. Abrazo suavecito con los abuelos. Estilo 3D cartoon cálido, luz de hogar, colores vivos, sin texto accidental, sin tristeza, sin enfermedad."
+    },
+    {
+      "id": 12,
+      "image": "03_assets/imagenes/12_muestra_dibujo.png",
+      "scene": "muestra dibujo",
+      "mainAction": "Dinocho muestra su dibujo.",
+      "emotion": "orgullo",
+      "prop": "dibujo",
+      "visualPrompt": "Ilustración infantil 16:9 de Dinocho visita a sus abuelos. Dinocho muestra su dibujo. Estilo 3D cartoon cálido, luz de hogar, colores vivos, sin texto accidental, sin tristeza, sin enfermedad."
+    },
+    {
+      "id": 13,
+      "image": "03_assets/imagenes/13_merienda_mantel.png",
+      "scene": "merienda mantel",
+      "mainAction": "Abuela Dina prepara la merienda.",
+      "emotion": "hogar",
+      "prop": "merienda",
+      "visualPrompt": "Ilustración infantil 16:9 de Dinocho visita a sus abuelos. Abuela Dina prepara la merienda. Estilo 3D cartoon cálido, luz de hogar, colores vivos, sin texto accidental, sin tristeza, sin enfermedad."
+    },
+    {
+      "id": 14,
+      "image": "03_assets/imagenes/14_pan_con_miel.png",
+      "scene": "pan con miel",
+      "mainAction": "Pan, fruta y vasitos en la mesa.",
+      "emotion": "calidez",
+      "prop": "pan",
+      "visualPrompt": "Ilustración infantil 16:9 de Dinocho visita a sus abuelos. Pan, fruta y vasitos en la mesa. Estilo 3D cartoon cálido, luz de hogar, colores vivos, sin texto accidental, sin tristeza, sin enfermedad."
+    },
+    {
+      "id": 15,
+      "image": "03_assets/imagenes/15_album_familiar.png",
+      "scene": "album familiar",
+      "mainAction": "Abuela Dina abre el álbum familiar.",
+      "emotion": "curiosidad",
+      "prop": "album",
+      "visualPrompt": "Ilustración infantil 16:9 de Dinocho visita a sus abuelos. Abuela Dina abre el álbum familiar. Estilo 3D cartoon cálido, luz de hogar, colores vivos, sin texto accidental, sin tristeza, sin enfermedad."
+    },
+    {
+      "id": 16,
+      "image": "03_assets/imagenes/16_mira_fotos.png",
+      "scene": "mira fotos",
+      "mainAction": "Dinocho mira las fotos con atención.",
+      "emotion": "asombro",
+      "prop": "fotos",
+      "visualPrompt": "Ilustración infantil 16:9 de Dinocho visita a sus abuelos. Dinocho mira las fotos con atención. Estilo 3D cartoon cálido, luz de hogar, colores vivos, sin texto accidental, sin tristeza, sin enfermedad."
+    },
+    {
+      "id": 17,
+      "image": "03_assets/imagenes/17_abuelo_cuenta.png",
+      "scene": "abuelo cuenta",
+      "mainAction": "Abuelo Tato cuenta una historia.",
+      "emotion": "atencion",
+      "prop": "historia",
+      "visualPrompt": "Ilustración infantil 16:9 de Dinocho visita a sus abuelos. Abuelo Tato cuenta una historia. Estilo 3D cartoon cálido, luz de hogar, colores vivos, sin texto accidental, sin tristeza, sin enfermedad."
+    },
+    {
+      "id": 18,
+      "image": "03_assets/imagenes/18_dinocho_pregunta.png",
+      "scene": "dinocho pregunta",
+      "mainAction": "Dinocho pregunta con la manito levantada.",
+      "emotion": "curiosidad",
+      "prop": "pregunta",
+      "visualPrompt": "Ilustración infantil 16:9 de Dinocho visita a sus abuelos. Dinocho pregunta con la manito levantada. Estilo 3D cartoon cálido, luz de hogar, colores vivos, sin texto accidental, sin tristeza, sin enfermedad."
+    },
+    {
+      "id": 19,
+      "image": "03_assets/imagenes/19_tren_bloques.png",
+      "scene": "tren bloques",
+      "mainAction": "Arman un tren de bloques.",
+      "emotion": "juego",
+      "prop": "tren",
+      "visualPrompt": "Ilustración infantil 16:9 de Dinocho visita a sus abuelos. Arman un tren de bloques. Estilo 3D cartoon cálido, luz de hogar, colores vivos, sin texto accidental, sin tristeza, sin enfermedad."
+    },
+    {
+      "id": 20,
+      "image": "03_assets/imagenes/20_turno_abuelo.png",
+      "scene": "turno abuelo",
+      "mainAction": "El abuelo mueve el tren por turnos.",
+      "emotion": "paciencia",
+      "prop": "turnos",
+      "visualPrompt": "Ilustración infantil 16:9 de Dinocho visita a sus abuelos. El abuelo mueve el tren por turnos. Estilo 3D cartoon cálido, luz de hogar, colores vivos, sin texto accidental, sin tristeza, sin enfermedad."
+    },
+    {
+      "id": 21,
+      "image": "03_assets/imagenes/21_turno_dinocho.png",
+      "scene": "turno dinocho",
+      "mainAction": "Dinocho espera y juega su turno.",
+      "emotion": "alegria",
+      "prop": "turnos",
+      "visualPrompt": "Ilustración infantil 16:9 de Dinocho visita a sus abuelos. Dinocho espera y juega su turno. Estilo 3D cartoon cálido, luz de hogar, colores vivos, sin texto accidental, sin tristeza, sin enfermedad."
+    },
+    {
+      "id": 22,
+      "image": "03_assets/imagenes/22_abuela_canta.png",
+      "scene": "abuela canta",
+      "mainAction": "Abuela Dina canta con dulzura.",
+      "emotion": "musica",
+      "prop": "cancion",
+      "visualPrompt": "Ilustración infantil 16:9 de Dinocho visita a sus abuelos. Abuela Dina canta con dulzura. Estilo 3D cartoon cálido, luz de hogar, colores vivos, sin texto accidental, sin tristeza, sin enfermedad."
+    },
+    {
+      "id": 23,
+      "image": "03_assets/imagenes/23_palmas_familia.png",
+      "scene": "palmas familia",
+      "mainAction": "Todos hacen palmas suaves.",
+      "emotion": "celebracion",
+      "prop": "palmas",
+      "visualPrompt": "Ilustración infantil 16:9 de Dinocho visita a sus abuelos. Todos hacen palmas suaves. Estilo 3D cartoon cálido, luz de hogar, colores vivos, sin texto accidental, sin tristeza, sin enfermedad."
+    },
+    {
+      "id": 24,
+      "image": "03_assets/imagenes/24_pone_servilletas.png",
+      "scene": "pone servilletas",
+      "mainAction": "Dinocho pone servilletas en la mesa.",
+      "emotion": "ayuda",
+      "prop": "servilletas",
+      "visualPrompt": "Ilustración infantil 16:9 de Dinocho visita a sus abuelos. Dinocho pone servilletas en la mesa. Estilo 3D cartoon cálido, luz de hogar, colores vivos, sin texto accidental, sin tristeza, sin enfermedad."
+    },
+    {
+      "id": 25,
+      "image": "03_assets/imagenes/25_lleva_flor.png",
+      "scene": "lleva flor",
+      "mainAction": "Dinocho lleva una flor para decorar.",
+      "emotion": "cuidado",
+      "prop": "flor",
+      "visualPrompt": "Ilustración infantil 16:9 de Dinocho visita a sus abuelos. Dinocho lleva una flor para decorar. Estilo 3D cartoon cálido, luz de hogar, colores vivos, sin texto accidental, sin tristeza, sin enfermedad."
+    },
+    {
+      "id": 26,
+      "image": "03_assets/imagenes/26_riega_planta.png",
+      "scene": "riega planta",
+      "mainAction": "Riega una planta con Abuelo Tato.",
+      "emotion": "cuidado",
+      "prop": "planta",
+      "visualPrompt": "Ilustración infantil 16:9 de Dinocho visita a sus abuelos. Riega una planta con Abuelo Tato. Estilo 3D cartoon cálido, luz de hogar, colores vivos, sin texto accidental, sin tristeza, sin enfermedad."
+    },
+    {
+      "id": 27,
+      "image": "03_assets/imagenes/27_merienda_todos.png",
+      "scene": "merienda todos",
+      "mainAction": "Todos comparten la merienda.",
+      "emotion": "union",
+      "prop": "familia",
+      "visualPrompt": "Ilustración infantil 16:9 de Dinocho visita a sus abuelos. Todos comparten la merienda. Estilo 3D cartoon cálido, luz de hogar, colores vivos, sin texto accidental, sin tristeza, sin enfermedad."
+    },
+    {
+      "id": 28,
+      "image": "03_assets/imagenes/28_foto_familiar.png",
+      "scene": "foto familiar",
+      "mainAction": "Foto familiar imaginaria.",
+      "emotion": "recuerdo",
+      "prop": "foto",
+      "visualPrompt": "Ilustración infantil 16:9 de Dinocho visita a sus abuelos. Foto familiar imaginaria. Estilo 3D cartoon cálido, luz de hogar, colores vivos, sin texto accidental, sin tristeza, sin enfermedad."
+    },
+    {
+      "id": 29,
+      "image": "03_assets/imagenes/29_guarda_corazon.png",
+      "scene": "guarda corazon",
+      "mainAction": "Dinocho guarda el recuerdo en el corazón.",
+      "emotion": "amor",
+      "prop": "corazon",
+      "visualPrompt": "Ilustración infantil 16:9 de Dinocho visita a sus abuelos. Dinocho guarda el recuerdo en el corazón. Estilo 3D cartoon cálido, luz de hogar, colores vivos, sin texto accidental, sin tristeza, sin enfermedad."
+    },
+    {
+      "id": 30,
+      "image": "03_assets/imagenes/30_hasta_pronto.png",
+      "scene": "hasta pronto",
+      "mainAction": "Hasta pronto en la puerta, con alegría.",
+      "emotion": "cierre",
+      "prop": "despedida",
+      "visualPrompt": "Ilustración infantil 16:9 de Dinocho visita a sus abuelos. Hasta pronto en la puerta, con alegría. Estilo 3D cartoon cálido, luz de hogar, colores vivos, sin texto accidental, sin tristeza, sin enfermedad."
+    }
+  ]
+}

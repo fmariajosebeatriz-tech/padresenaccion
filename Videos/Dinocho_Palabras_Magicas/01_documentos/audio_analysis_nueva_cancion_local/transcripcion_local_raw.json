@@ -1,0 +1,236 @@
+{
+  "text": " [Música] [Música] Hola, hola, hoy día por favor y gracias Perdón, permiso hasta luego, buenas noches, magia Hola, hola, hoy día por favor y gracias Dinocho, cantá contento Para la obra mágica [Música]",
+  "chunks": [
+    {
+      "text": " [Música]",
+      "timestamp": [
+        29.98,
+        29.98
+      ]
+    },
+    {
+      "text": " [Música]",
+      "timestamp": [
+        29.98,
+        29.98
+      ]
+    },
+    {
+      "text": " Hola,",
+      "timestamp": [
+        20,
+        20.74
+      ]
+    },
+    {
+      "text": " hola,",
+      "timestamp": [
+        20.74,
+        21.36
+      ]
+    },
+    {
+      "text": " hoy",
+      "timestamp": [
+        21.36,
+        21.66
+      ]
+    },
+    {
+      "text": " día",
+      "timestamp": [
+        21.66,
+        22.18
+      ]
+    },
+    {
+      "text": " por",
+      "timestamp": [
+        22.18,
+        22.6
+      ]
+    },
+    {
+      "text": " favor",
+      "timestamp": [
+        22.6,
+        23.12
+      ]
+    },
+    {
+      "text": " y",
+      "timestamp": [
+        23.12,
+        23.44
+      ]
+    },
+    {
+      "text": " gracias",
+      "timestamp": [
+        23.44,
+        23.98
+      ]
+    },
+    {
+      "text": " Perdón,",
+      "timestamp": [
+        24.28,
+        24.9
+      ]
+    },
+    {
+      "text": " permiso",
+      "timestamp": [
+        24.9,
+        25.62
+      ]
+    },
+    {
+      "text": " hasta",
+      "timestamp": [
+        25.62,
+        26.26
+      ]
+    },
+    {
+      "text": " luego,",
+      "timestamp": [
+        26.26,
+        26.86
+      ]
+    },
+    {
+      "text": " buenas",
+      "timestamp": [
+        26.86,
+        27.36
+      ]
+    },
+    {
+      "text": " noches,",
+      "timestamp": [
+        27.36,
+        27.98
+      ]
+    },
+    {
+      "text": " magia",
+      "timestamp": [
+        27.98,
+        28.8
+      ]
+    },
+    {
+      "text": " Hola,",
+      "timestamp": [
+        29.14,
+        29.88
+      ]
+    },
+    {
+      "text": " hola,",
+      "timestamp": [
+        29.88,
+        30.64
+      ]
+    },
+    {
+      "text": " hoy",
+      "timestamp": [
+        30.64,
+        30.86
+      ]
+    },
+    {
+      "text": " día",
+      "timestamp": [
+        30.86,
+        31.4
+      ]
+    },
+    {
+      "text": " por",
+      "timestamp": [
+        31.4,
+        31.78
+      ]
+    },
+    {
+      "text": " favor",
+      "timestamp": [
+        31.78,
+        32.24
+      ]
+    },
+    {
+      "text": " y",
+      "timestamp": [
+        32.24,
+        32.66
+      ]
+    },
+    {
+      "text": " gracias",
+      "timestamp": [
+        32.66,
+        33.18
+      ]
+    },
+    {
+      "text": " Dinocho,",
+      "timestamp": [
+        33.18,
+        34.72
+      ]
+    },
+    {
+      "text": " cantá",
+      "timestamp": [
+        34.72,
+        35.14
+      ]
+    },
+    {
+      "text": " contento",
+      "timestamp": [
+        35.14,
+        36.16
+      ]
+    },
+    {
+      "text": " Para",
+      "timestamp": [
+        36.36,
+        36.64
+      ]
+    },
+    {
+      "text": " la",
+      "timestamp": [
+        36.64,
+        36.86
+      ]
+    },
+    {
+      "text": " obra",
+      "timestamp": [
+        36.86,
+        37.1
+      ]
+    },
+    {
+      "text": " mágica",
+      "timestamp": [
+        37.1,
+        38
+      ]
+    },
+    {
+      "text": " [Música]",
+      "timestamp": [
+        32.92,
+        35.14
+      ]
+    }
+  ]
+}

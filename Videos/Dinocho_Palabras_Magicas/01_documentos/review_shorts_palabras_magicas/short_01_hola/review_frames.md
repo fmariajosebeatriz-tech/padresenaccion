@@ -1,0 +1,14 @@
+# Revision de frames
+
+Video: Videos/Dinocho_Palabras_Magicas/05_shorts/render/short_01_hola_palabra_magica.mp4
+Duracion: 0:19
+Contact sheet: Videos/Dinocho_Palabras_Magicas/01_documentos/review_shorts_palabras_magicas/short_01_hola/contact_sheet.jpg
+
+## Frames
+
+- Videos/Dinocho_Palabras_Magicas/01_documentos/review_shorts_palabras_magicas/short_01_hola/frame_0001s.jpg
+- Videos/Dinocho_Palabras_Magicas/01_documentos/review_shorts_palabras_magicas/short_01_hola/frame_0003s.jpg
+- Videos/Dinocho_Palabras_Magicas/01_documentos/review_shorts_palabras_magicas/short_01_hola/frame_0005s.jpg
+- Videos/Dinocho_Palabras_Magicas/01_documentos/review_shorts_palabras_magicas/short_01_hola/frame_0011s.jpg
+- Videos/Dinocho_Palabras_Magicas/01_documentos/review_shorts_palabras_magicas/short_01_hola/frame_0015s.jpg
+- Videos/Dinocho_Palabras_Magicas/01_documentos/review_shorts_palabras_magicas/short_01_hola/frame_0018s.jpg

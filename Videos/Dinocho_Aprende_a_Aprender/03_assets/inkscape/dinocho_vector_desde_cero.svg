@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="1600"
+   height="1600"
+   viewBox="0 0 1600 1600"
+   version="1.1"
+   id="dinocho-vector-desde-cero"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="1600" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFE7A8"/>
+      <stop offset="0.55" stop-color="#FFD3B5"/>
+      <stop offset="1" stop-color="#73C7F2"/>
+    </linearGradient>
+    <linearGradient id="greenBody" x1="500" y1="190" x2="1120" y2="1290" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8BE76C"/>
+      <stop offset="0.48" stop-color="#6CCB4F"/>
+      <stop offset="1" stop-color="#51A93C"/>
+    </linearGradient>
+    <linearGradient id="greenLight" x1="650" y1="330" x2="1080" y2="780" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#B9F481"/>
+      <stop offset="1" stop-color="#70D956"/>
+    </linearGradient>
+    <linearGradient id="belly" x1="680" y1="660" x2="890" y2="1280" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFF2B9"/>
+      <stop offset="1" stop-color="#FFD86A"/>
+    </linearGradient>
+    <linearGradient id="orangeSpine" x1="0" y1="0" x2="0" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFB63D"/>
+      <stop offset="1" stop-color="#FF7C2E"/>
+    </linearGradient>
+    <path id="star" d="M 0,-48 L 13,-14 L 49,-14 L 20,7 L 31,43 L 0,22 L -31,43 L -20,7 L -49,-14 L -13,-14 Z"/>
+  </defs>
+
+  <g id="fondo" inkscape:label="Fondo suave">
+    <rect width="1600" height="1600" fill="url(#bg)"/>
+    <circle cx="1270" cy="250" r="230" fill="#FFD84D" opacity="0.23"/>
+    <circle cx="1215" cy="220" r="100" fill="#FFF7C7" opacity="0.38"/>
+    <ellipse cx="805" cy="1368" rx="465" ry="88" fill="#1F2A3D" opacity="0.16"/>
+    <use href="#star" transform="translate(242,236) scale(0.55)" fill="#FFD84D" opacity="0.86"/>
+    <use href="#star" transform="translate(1328,1260) scale(0.44)" fill="#FFD84D" opacity="0.78"/>
+  </g>
+
+  <g id="dinocho" inkscape:label="Dinocho vectorial">
+    <g id="espinas" inkscape:label="Espinas naranjas">
+      <path d="M 506,704 C 446,663 427,585 453,521 C 515,545 554,608 548,679 Z" fill="url(#orangeSpine)" stroke="#D9631F" stroke-width="8"/>
+      <path d="M 498,482 C 430,435 417,354 461,293 C 524,333 556,407 539,475 Z" fill="url(#orangeSpine)" stroke="#D9631F" stroke-width="8"/>
+      <path d="M 610,275 C 579,198 612,124 688,91 C 728,161 709,244 649,295 Z" fill="url(#orangeSpine)" stroke="#D9631F" stroke-width="8"/>
+      <path d="M 806,216 C 817,131 881,82 963,89 C 967,172 918,238 838,256 Z" fill="url(#orangeSpine)" stroke="#D9631F" stroke-width="8"/>
+      <path d="M 1008,304 C 1058,239 1138,232 1195,282 C 1156,350 1083,382 1015,350 Z" fill="url(#orangeSpine)" stroke="#D9631F" stroke-width="8"/>
+      <path d="M 1084,548 C 1154,520 1225,553 1254,621 C 1189,658 1111,647 1067,588 Z" fill="url(#orangeSpine)" stroke="#D9631F" stroke-width="8"/>
+    </g>
+
+    <g id="cola" inkscape:label="Cola">
+      <path d="M 587,1068 C 426,1132 275,1084 166,967 C 300,963 425,929 544,849 C 622,800 677,826 690,906 C 706,1000 658,1040 587,1068 Z"
+            fill="url(#greenBody)" stroke="#428E32" stroke-width="12" stroke-linejoin="round"/>
+      <circle cx="392" cy="980" r="34" fill="#459A36" opacity="0.38"/>
+      <circle cx="494" cy="934" r="24" fill="#459A36" opacity="0.32"/>
+      <path d="M 182,966 C 286,966 410,937 536,856" fill="none" stroke="#B9F481" stroke-width="18" stroke-linecap="round" opacity="0.35"/>
+    </g>
+
+    <g id="cuerpo" inkscape:label="Cuerpo y panza">
+      <ellipse cx="778" cy="896" rx="315" ry="460" fill="url(#greenBody)" stroke="#428E32" stroke-width="12"/>
+      <ellipse cx="790" cy="955" rx="178" ry="350" fill="url(#belly)" stroke="#E1B852" stroke-width="9"/>
+      <path d="M 644,742 C 720,795 871,796 944,742" fill="none" stroke="#E9BF58" stroke-width="7" stroke-linecap="round" opacity="0.68"/>
+      <path d="M 619,852 C 715,907 878,908 966,852" fill="none" stroke="#E9BF58" stroke-width="7" stroke-linecap="round" opacity="0.68"/>
+      <path d="M 613,974 C 713,1033 884,1032 976,974" fill="none" stroke="#E9BF58" stroke-width="7" stroke-linecap="round" opacity="0.68"/>
+      <path d="M 631,1105 C 729,1160 861,1161 951,1105" fill="none" stroke="#E9BF58" stroke-width="7" stroke-linecap="round" opacity="0.68"/>
+      <circle cx="588" cy="768" r="34" fill="#459A36" opacity="0.36"/>
+      <circle cx="1002" cy="824" r="27" fill="#459A36" opacity="0.30"/>
+      <circle cx="567" cy="934" r="23" fill="#459A36" opacity="0.34"/>
+      <circle cx="991" cy="1052" r="34" fill="#459A36" opacity="0.26"/>
+    </g>
+
+    <g id="patas" inkscape:label="Patas">
+      <path d="M 554,1198 C 491,1213 442,1269 451,1330 C 460,1394 546,1419 628,1395 C 683,1379 704,1326 682,1272 C 660,1217 611,1184 554,1198 Z"
+            fill="url(#greenBody)" stroke="#428E32" stroke-width="10"/>
+      <path d="M 925,1198 C 988,1213 1037,1269 1028,1330 C 1019,1394 933,1419 851,1395 C 796,1379 775,1326 797,1272 C 819,1217 868,1184 925,1198 Z"
+            fill="url(#greenBody)" stroke="#428E32" stroke-width="10"/>
+      <ellipse cx="530" cy="1352" rx="37" ry="30" fill="#FFF3C5" stroke="#D8C187" stroke-width="5"/>
+      <ellipse cx="601" cy="1360" rx="37" ry="30" fill="#FFF3C5" stroke="#D8C187" stroke-width="5"/>
+      <ellipse cx="871" cy="1360" rx="37" ry="30" fill="#FFF3C5" stroke="#D8C187" stroke-width="5"/>
+      <ellipse cx="943" cy="1352" rx="37" ry="30" fill="#FFF3C5" stroke="#D8C187" stroke-width="5"/>
+    </g>
+
+    <g id="brazos" inkscape:label="Brazos">
+      <path d="M 522,804 C 425,849 390,933 423,1007 C 454,1077 544,1081 590,1018 C 629,965 606,890 548,840 Z"
+            fill="url(#greenBody)" stroke="#428E32" stroke-width="10"/>
+      <path d="M 1026,788 C 1116,831 1175,906 1162,984 C 1149,1065 1044,1074 996,1004 C 956,945 970,864 1026,788 Z"
+            fill="url(#greenBody)" stroke="#428E32" stroke-width="10"/>
+      <ellipse cx="509" cy="1011" rx="26" ry="21" fill="#FFF3C5" stroke="#D8C187" stroke-width="4"/>
+      <ellipse cx="557" cy="997" rx="24" ry="20" fill="#FFF3C5" stroke="#D8C187" stroke-width="4"/>
+      <ellipse cx="1050" cy="995" rx="25" ry="20" fill="#FFF3C5" stroke="#D8C187" stroke-width="4"/>
+      <ellipse cx="1097" cy="1007" rx="25" ry="20" fill="#FFF3C5" stroke="#D8C187" stroke-width="4"/>
+    </g>
+
+    <g id="lapiz" inkscape:label="Lapiz de aprender">
+      <rect x="1006" y="905" width="232" height="54" rx="27" transform="rotate(19 1122 932)" fill="#FFD84D" stroke="#E5B52F" stroke-width="6"/>
+      <rect x="1014" y="905" width="50" height="54" rx="8" transform="rotate(19 1039 932)" fill="#FF6B5E"/>
+      <path d="M 1237,905 L 1301,932 L 1237,959 Z" transform="rotate(19 1269 932)" fill="#FFE7A8" stroke="#D1A56E" stroke-width="5"/>
+      <path d="M 1288,924 L 1319,932 L 1288,940 Z" transform="rotate(19 1303 932)" fill="#1F2A3D"/>
+      <path d="M 1089,918 H 1213" transform="rotate(19 1151 918)" stroke="#FFF7C7" stroke-width="8" stroke-linecap="round" opacity="0.72"/>
+    </g>
+
+    <g id="cabeza" inkscape:label="Cabeza y cara">
+      <ellipse cx="783" cy="488" rx="428" ry="335" fill="url(#greenBody)" stroke="#428E32" stroke-width="12"/>
+      <ellipse cx="790" cy="588" rx="342" ry="200" fill="url(#greenLight)" stroke="#58B844" stroke-width="8"/>
+      <circle cx="620" cy="310" r="29" fill="#459A36" opacity="0.34"/>
+      <circle cx="722" cy="270" r="24" fill="#459A36" opacity="0.28"/>
+      <circle cx="833" cy="278" r="26" fill="#459A36" opacity="0.28"/>
+      <circle cx="950" cy="332" r="31" fill="#459A36" opacity="0.30"/>
+      <circle cx="574" cy="402" r="22" fill="#459A36" opacity="0.30"/>
+      <circle cx="1012" cy="456" r="24" fill="#459A36" opacity="0.26"/>
+
+      <ellipse cx="633" cy="486" rx="91" ry="124" fill="#FFFFFF" stroke="#1F2A3D" stroke-width="8"/>
+      <ellipse cx="927" cy="486" rx="91" ry="124" fill="#FFFFFF" stroke="#1F2A3D" stroke-width="8"/>
+      <ellipse cx="650" cy="512" rx="41" ry="58" fill="#8A5A2B"/>
+      <ellipse cx="911" cy="512" rx="41" ry="58" fill="#8A5A2B"/>
+      <ellipse cx="655" cy="520" rx="25" ry="38" fill="#111827"/>
+      <ellipse cx="906" cy="520" rx="25" ry="38" fill="#111827"/>
+      <circle cx="671" cy="493" r="13" fill="#FFFFFF"/>
+      <circle cx="922" cy="493" r="13" fill="#FFFFFF"/>
+
+      <path d="M 548,380 C 590,335 656,334 695,377" fill="none" stroke="#1F2A3D" stroke-width="18" stroke-linecap="round" opacity="0.78"/>
+      <path d="M 866,377 C 908,334 977,334 1017,380" fill="none" stroke="#1F2A3D" stroke-width="18" stroke-linecap="round" opacity="0.78"/>
+
+      <ellipse cx="699" cy="598" rx="18" ry="13" fill="#245B23" opacity="0.78"/>
+      <ellipse cx="866" cy="598" rx="18" ry="13" fill="#245B23" opacity="0.78"/>
+      <path d="M 628,678 C 712,762 876,763 961,678" fill="none" stroke="#1F2A3D" stroke-width="14" stroke-linecap="round"/>
+      <path d="M 692,713 C 746,760 833,763 884,713 C 831,746 746,744 692,713 Z" fill="#B32639" opacity="0.82"/>
+      <ellipse cx="790" cy="739" rx="47" ry="24" fill="#FF8B88" opacity="0.84"/>
+      <path d="M 568,642 C 505,616 480,557 505,508" fill="none" stroke="#B9F481" stroke-width="20" stroke-linecap="round" opacity="0.28"/>
+    </g>
+
+    <g id="librito" inkscape:label="Librito de aprendizaje">
+      <g transform="translate(348,1100) rotate(-9)">
+        <rect x="0" y="0" width="214" height="152" rx="22" fill="#FFFFFF" stroke="#E9F6FF" stroke-width="8"/>
+        <path d="M 18,22 H 96 C 121,22 133,36 133,58 V 132 H 42 C 27,132 18,123 18,108 Z" fill="#73C7F2"/>
+        <path d="M 196,22 H 134 C 112,22 101,36 101,58 V 132 H 172 C 187,132 196,123 196,108 Z" fill="#FFD84D"/>
+        <path d="M 103,48 V 139" stroke="#1F2A3D" stroke-width="6" stroke-linecap="round" opacity="0.42"/>
+        <path d="M 45,61 H 80 M 45,88 H 80 M 135,61 H 169 M 135,88 H 169" stroke="#1F2A3D" stroke-width="6" stroke-linecap="round" opacity="0.32"/>
+      </g>
+    </g>
+
+    <g id="estrella-colgante" inkscape:label="Estrella amable">
+      <path d="M 985,769 C 1000,817 1016,858 1047,894" fill="none" stroke="#3D6F90" stroke-width="10" stroke-linecap="round"/>
+      <use href="#star" transform="translate(1060,924) scale(0.54)" fill="#FFD84D" stroke="#E5A829" stroke-width="8"/>
+      <circle cx="1044" cy="913" r="6" fill="#1F2A3D"/>
+      <circle cx="1076" cy="913" r="6" fill="#1F2A3D"/>
+      <path d="M 1046,938 C 1056,947 1067,947 1076,938" fill="none" stroke="#1F2A3D" stroke-width="5" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <g id="nota" inkscape:label="Nota de trabajo">
+    <text x="90" y="1510"
+          font-family="Nunito, Arial, sans-serif"
+          font-size="34"
+          font-weight="800"
+          fill="#1F2A3D"
+          opacity="0.70">Dinocho vectorial desde cero - editable en Inkscape</text>
+  </g>
+</svg>

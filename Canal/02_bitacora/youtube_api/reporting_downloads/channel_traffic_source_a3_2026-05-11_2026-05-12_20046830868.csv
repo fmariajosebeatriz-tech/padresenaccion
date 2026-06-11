@@ -1,0 +1,65 @@
+date,channel_id,video_id,live_or_on_demand,subscribed_status,country_code,traffic_source_type,traffic_source_detail,views,engaged_views,watch_time_minutes,average_view_duration_seconds,average_view_duration_percentage,red_views,red_watch_time_minutes
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,pBIlTDwr7Eo,on_demand,not_subscribed,ES,24,unknown,9,3,1.39,26.900000000000002,158.23529411764707,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,pBIlTDwr7Eo,on_demand,not_subscribed,SV,5,conejito negro,15,3,1.4233333333333333,27.133333333333336,159.60784313725489,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,pBIlTDwr7Eo,on_demand,not_subscribed,BO,5,conejito negro,2,1,0.28833333333333333,17.3,101.76470588235294,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,WVS2BNQgYkQ,on_demand,not_subscribed,ES,5,,2,2,0.37161666666666665,11.1485,42.878846153846155,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,pBIlTDwr7Eo,on_demand,not_subscribed,CR,5,,6,2,0.61333333333333329,17.25,101.47058823529412,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,pBIlTDwr7Eo,on_demand,not_subscribed,CR,5,conejito negro,2,1,0.505,30.3,178.23529411764707,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,pBIlTDwr7Eo,on_demand,not_subscribed,HN,5,conejo,2,1,0.30166666666666669,18.1,106.47058823529412,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,pBIlTDwr7Eo,on_demand,not_subscribed,CO,24,unknown,6,3,1.23,24.599999999999998,144.70588235294119,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,Pc-XEbN9bSw,on_demand,not_subscribed,CL,5,,2,1,0.81166666666666665,48.7,157.09677419354838,2,0.81166666666666665
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,Pc-XEbN9bSw,on_demand,not_subscribed,MX,5,,2,0,0.045,0,0,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,pBIlTDwr7Eo,on_demand,not_subscribed,PE,5,conejito,2,2,0.22166666666666668,6.65,39.117647058823529,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,Pc-XEbN9bSw,on_demand,not_subscribed,EC,5,,1,0,0.018333333333333333,0,0,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,pBIlTDwr7Eo,on_demand,not_subscribed,PE,24,unknown,5,2,0.41833333333333333,12.2,71.764705882352942,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,Pc-XEbN9bSw,on_demand,not_subscribed,VE,24,unknown,1,1,0.38333333333333336,23,74.193548387096769,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,aiFSIa8MNzU,on_demand,not_subscribed,MX,5,,1,0,0.015,0,0,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,JlOVjdloSjs,on_demand,not_subscribed,MX,5,,1,1,0.85676666666666668,51.406,63.4641975308642,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,pBIlTDwr7Eo,on_demand,not_subscribed,NI,5,,2,1,0.35333333333333333,21.2,124.70588235294117,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,pBIlTDwr7Eo,on_demand,not_subscribed,NI,5,conejito negro,1,0,0.06,0,0,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,pBIlTDwr7Eo,on_demand,not_subscribed,MX,5,,9,4,1.6333333333333333,24.025,141.3235294117647,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,pBIlTDwr7Eo,on_demand,not_subscribed,EC,5,,3,1,0.316,17.16,100.94117647058823,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,qVpzKp9vOv8,on_demand,not_subscribed,CO,5,,2,0,0.03833333333333333,0,0,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,pBIlTDwr7Eo,on_demand,not_subscribed,AR,5,,15,6,2.7541666666666669,26.875,158.08823529411765,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,pBIlTDwr7Eo,on_demand,not_subscribed,MX,5,conejito negro,4,3,0.72916666666666663,14.583333333333334,85.7843137254902,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,_Kzm2du-6xg,on_demand,not_subscribed,AR,5,,1,0,0.016666666666666666,0,0,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,pBIlTDwr7Eo,on_demand,not_subscribed,AR,5,conejito negro,3,0,0.036666666666666667,0,0,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,WVS2BNQgYkQ,on_demand,not_subscribed,CL,24,unknown,1,0,0.033333333333333333,0,0,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,WVS2BNQgYkQ,on_demand,not_subscribed,MX,24,unknown,2,1,0.30166666666666669,17.1,65.769230769230774,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,WVS2BNQgYkQ,on_demand,not_subscribed,VE,5,,4,1,0.57233333333333336,31.44,120.92307692307692,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,pBIlTDwr7Eo,on_demand,not_subscribed,ES,5,,3,1,0.29,16.7,98.235294117647058,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,AUezE7m06FI,on_demand,not_subscribed,CO,5,,1,0,0.013333333333333334,0,0,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,i8uZ_caQ_SA,on_demand,not_subscribed,PY,5,,1,0,0.016666666666666666,0,0,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,pBIlTDwr7Eo,on_demand,not_subscribed,ES,5,conejito negro,2,1,0.17833333333333334,9.9,58.235294117647058,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,YGUEYejvwuE,on_demand,subscribed,BO,7,G2mSHDT-HxI,1,0,0,0,0,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,pBIlTDwr7Eo,on_demand,not_subscribed,GT,5,,4,2,0.65081666666666671,19.4245,114.26176470588236,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,pBIlTDwr7Eo,on_demand,not_subscribed,PY,5,,4,0,0.031666666666666669,0,0,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,pBIlTDwr7Eo,on_demand,not_subscribed,NI,5,conejo,2,1,0.41666666666666669,25,147.05882352941177,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,q6dcip8stwI,on_demand,not_subscribed,CR,5,,2,0,0.11233333333333333,0,0,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,pBIlTDwr7Eo,on_demand,not_subscribed,US,5,conejo,2,1,0.36,21.6,127.05882352941177,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,pBIlTDwr7Eo,on_demand,not_subscribed,GT,5,conejito negro,4,1,0.305,17,100,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,pBIlTDwr7Eo,on_demand,not_subscribed,PY,5,conejito negro,16,4,1.1633333333333333,14.75,86.764705882352942,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,pBIlTDwr7Eo,on_demand,not_subscribed,CO,5,conejito negro,3,1,0.57833333333333337,34.7,204.11764705882354,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,pBIlTDwr7Eo,on_demand,not_subscribed,MX,5,conejo,1,0,0.023333333333333334,0,0,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,pBIlTDwr7Eo,on_demand,not_subscribed,EC,5,conejo,4,2,0.70166666666666666,20.7,121.76470588235294,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,pBIlTDwr7Eo,on_demand,not_subscribed,AR,5,conejo,3,2,0.425,12.75,75,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,pBIlTDwr7Eo,on_demand,not_subscribed,PE,5,,3,1,0.50666666666666671,29.1,171.1764705882353,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,Pc-XEbN9bSw,on_demand,not_subscribed,CL,24,unknown,1,1,0.076666666666666661,4.6,14.838709677419354,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,Pc-XEbN9bSw,on_demand,not_subscribed,VE,5,,9,2,0.67666666666666664,13.7,44.193548387096776,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,pBIlTDwr7Eo,on_demand,not_subscribed,PE,5,conejito negro,2,0,0.033333333333333333,0,0,2,0.033333333333333333
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,pBIlTDwr7Eo,on_demand,not_subscribed,ES,5,conejo,6,1,0.41616666666666668,24.07,141.58823529411765,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,eAK1b6CNmwU,on_demand,not_subscribed,SV,5,,1,1,0.0927,5.562,29.273684210526316,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,pBIlTDwr7Eo,on_demand,not_subscribed,US,5,conejito,1,0,0.035,0,0,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,pBIlTDwr7Eo,on_demand,not_subscribed,HN,5,,1,0,0.02,0,0,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,pBIlTDwr7Eo,on_demand,not_subscribed,MX,5,conejito,8,2,4.4083333333333332,131.7,774.70588235294122,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,pBIlTDwr7Eo,on_demand,not_subscribed,HN,5,conejito negro,5,1,0.34833333333333333,18.4,108.23529411764706,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,pBIlTDwr7Eo,on_demand,not_subscribed,CO,5,conejo,2,1,0.15833333333333333,8.5,50,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,pBIlTDwr7Eo,on_demand,not_subscribed,EC,5,conejito,3,2,0.455,13.65,80.294117647058826,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,pBIlTDwr7Eo,on_demand,not_subscribed,CL,24,unknown,5,4,0.92833333333333334,13.925,81.911764705882348,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,pBIlTDwr7Eo,on_demand,not_subscribed,MX,24,unknown,39,12,6.6628333333333334,32.626666666666665,191.92156862745097,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,pBIlTDwr7Eo,on_demand,not_subscribed,VE,5,,2,1,0.24833333333333332,14.3,84.117647058823536,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,pBIlTDwr7Eo,on_demand,not_subscribed,AR,24,unknown,3,1,0.39,19.1,112.35294117647059,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,WVS2BNQgYkQ,on_demand,not_subscribed,AR,5,,1,1,0.10166666666666667,6.1,23.46153846153846,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,Pc-XEbN9bSw,on_demand,not_subscribed,PE,24,unknown,5,2,1.525,45.7,147.41935483870967,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,pBIlTDwr7Eo,on_demand,not_subscribed,PA,5,conejito negro,2,2,0.415,12.45,73.235294117647058,0,0
+20260511,UCUTmP0mMT7-rsk_khv_iHyQ,YGUEYejvwuE,on_demand,subscribed,BO,24,unknown,1,0,0.011666666666666667,0,0,0,0

@@ -1,0 +1,2787 @@
+[
+  {
+    "start": 0,
+    "end": 2,
+    "time": "00:00-00:02",
+    "text": "",
+    "context": "[Música] Y no yo con pasitos, va, grande grande es el planeta que volví tu es",
+    "words": []
+  },
+  {
+    "start": 2,
+    "end": 4,
+    "time": "00:02-00:04",
+    "text": "",
+    "context": "[Música] Y no yo con pasitos, va, grande grande es el planeta que volví tu es",
+    "words": []
+  },
+  {
+    "start": 4,
+    "end": 6,
+    "time": "00:04-00:06",
+    "text": "",
+    "context": "[Música] Y no yo con pasitos, va, grande grande es el planeta que volví tu es",
+    "words": []
+  },
+  {
+    "start": 6,
+    "end": 8,
+    "time": "00:06-00:08",
+    "text": "",
+    "context": "[Música] Y no yo con pasitos, va, grande grande es el planeta que volví tu es",
+    "words": []
+  },
+  {
+    "start": 8,
+    "end": 10,
+    "time": "00:08-00:10",
+    "text": "",
+    "context": "[Música] Y no yo con pasitos, va, grande grande es el planeta que volví tu es",
+    "words": []
+  },
+  {
+    "start": 10,
+    "end": 12,
+    "time": "00:10-00:12",
+    "text": "",
+    "context": "[Música] Y no yo con pasitos, va, grande grande es el planeta que volví tu es",
+    "words": []
+  },
+  {
+    "start": 12,
+    "end": 14,
+    "time": "00:12-00:14",
+    "text": "",
+    "context": "[Música] Y no yo con pasitos, va, grande grande es el planeta que volví tu es",
+    "words": []
+  },
+  {
+    "start": 14,
+    "end": 16,
+    "time": "00:14-00:16",
+    "text": "",
+    "context": "[Música] Y no yo con pasitos, va, grande grande es el planeta que volví tu es",
+    "words": []
+  },
+  {
+    "start": 16,
+    "end": 18,
+    "time": "00:16-00:18",
+    "text": "",
+    "context": "[Música] Y no yo con pasitos, va, grande grande es el planeta que volví tu es",
+    "words": []
+  },
+  {
+    "start": 18,
+    "end": 20,
+    "time": "00:18-00:20",
+    "text": "",
+    "context": "[Música] Y no yo con pasitos, va, grande grande es el planeta que volví tu es",
+    "words": []
+  },
+  {
+    "start": 20,
+    "end": 22,
+    "time": "00:20-00:22",
+    "text": "",
+    "context": "[Música] Y no yo con pasitos, va, grande grande es el planeta que volví tu es",
+    "words": []
+  },
+  {
+    "start": 22,
+    "end": 24,
+    "time": "00:22-00:24",
+    "text": "",
+    "context": "[Música] Y no yo con pasitos, va, grande grande es el planeta que volví tu es",
+    "words": []
+  },
+  {
+    "start": 24,
+    "end": 26,
+    "time": "00:24-00:26",
+    "text": "",
+    "context": "[Música] Y no yo con pasitos, va, grande grande es el planeta que volví tu es",
+    "words": []
+  },
+  {
+    "start": 26,
+    "end": 28,
+    "time": "00:26-00:28",
+    "text": "Explorar",
+    "context": "[Música] Y no yo con pasitos, va, grande grande es el planeta que volví tu es / Explorar en las cactaratas de ese",
+    "words": [
+      {
+        "start": 27.4,
+        "end": 28.367,
+        "text": "Explorar"
+      }
+    ]
+  },
+  {
+    "start": 28,
+    "end": 30,
+    "time": "00:28-00:30",
+    "text": "en las",
+    "context": "Explorar en las cactaratas de ese",
+    "words": [
+      {
+        "start": 28.367,
+        "end": 29.333,
+        "text": "en"
+      },
+      {
+        "start": 29.333,
+        "end": 30.3,
+        "text": "las"
+      }
+    ]
+  },
+  {
+    "start": 30,
+    "end": 32,
+    "time": "00:30-00:32",
+    "text": "cactaratas de",
+    "context": "Explorar en las cactaratas de ese",
+    "words": [
+      {
+        "start": 30.3,
+        "end": 31.267,
+        "text": "cactaratas"
+      },
+      {
+        "start": 31.267,
+        "end": 32.233,
+        "text": "de"
+      }
+    ]
+  },
+  {
+    "start": 32,
+    "end": 34,
+    "time": "00:32-00:34",
+    "text": "ese Ahora, el",
+    "context": "Explorar en las cactaratas de ese / Ahora, el sol en el gran year, abajo, wow, que color",
+    "words": [
+      {
+        "start": 32.233,
+        "end": 33.2,
+        "text": "ese"
+      },
+      {
+        "start": 33.2,
+        "end": 33.818,
+        "text": "Ahora,"
+      },
+      {
+        "start": 33.818,
+        "end": 34.436,
+        "text": "el"
+      }
+    ]
+  },
+  {
+    "start": 34,
+    "end": 36,
+    "time": "00:34-00:36",
+    "text": "sol en el",
+    "context": "Ahora, el sol en el gran year, abajo, wow, que color",
+    "words": [
+      {
+        "start": 34.436,
+        "end": 35.055,
+        "text": "sol"
+      },
+      {
+        "start": 35.055,
+        "end": 35.673,
+        "text": "en"
+      },
+      {
+        "start": 35.673,
+        "end": 36.291,
+        "text": "el"
+      }
+    ]
+  },
+  {
+    "start": 36,
+    "end": 38,
+    "time": "00:36-00:38",
+    "text": "gran year, abajo,",
+    "context": "Ahora, el sol en el gran year, abajo, wow, que color",
+    "words": [
+      {
+        "start": 36.291,
+        "end": 36.909,
+        "text": "gran"
+      },
+      {
+        "start": 36.909,
+        "end": 37.527,
+        "text": "year,"
+      },
+      {
+        "start": 37.527,
+        "end": 38.145,
+        "text": "abajo,"
+      }
+    ]
+  },
+  {
+    "start": 38,
+    "end": 40,
+    "time": "00:38-00:40",
+    "text": "wow, que color",
+    "context": "Ahora, el sol en el gran year, abajo, wow, que color",
+    "words": [
+      {
+        "start": 38.145,
+        "end": 38.764,
+        "text": "wow,"
+      },
+      {
+        "start": 38.764,
+        "end": 39.382,
+        "text": "que"
+      },
+      {
+        "start": 39.382,
+        "end": 40,
+        "text": "color"
+      }
+    ]
+  },
+  {
+    "start": 40,
+    "end": 42,
+    "time": "00:40-00:42",
+    "text": "La Aurora pintan si el",
+    "context": "La Aurora pintan si el uber de los parabolares vino yo a ver los sujetos",
+    "words": [
+      {
+        "start": 40,
+        "end": 40.475,
+        "text": "La"
+      },
+      {
+        "start": 40.475,
+        "end": 40.949,
+        "text": "Aurora"
+      },
+      {
+        "start": 40.949,
+        "end": 41.424,
+        "text": "pintan"
+      },
+      {
+        "start": 41.424,
+        "end": 41.899,
+        "text": "si"
+      },
+      {
+        "start": 41.899,
+        "end": 42.373,
+        "text": "el"
+      }
+    ]
+  },
+  {
+    "start": 42,
+    "end": 44,
+    "time": "00:42-00:44",
+    "text": "uber de los parabolares",
+    "context": "La Aurora pintan si el uber de los parabolares vino yo a ver los sujetos",
+    "words": [
+      {
+        "start": 42.373,
+        "end": 42.848,
+        "text": "uber"
+      },
+      {
+        "start": 42.848,
+        "end": 43.323,
+        "text": "de"
+      },
+      {
+        "start": 43.323,
+        "end": 43.797,
+        "text": "los"
+      },
+      {
+        "start": 43.797,
+        "end": 44.272,
+        "text": "parabolares"
+      }
+    ]
+  },
+  {
+    "start": 44,
+    "end": 46,
+    "time": "00:44-00:46",
+    "text": "vino yo a ver",
+    "context": "La Aurora pintan si el uber de los parabolares vino yo a ver los sujetos",
+    "words": [
+      {
+        "start": 44.272,
+        "end": 44.747,
+        "text": "vino"
+      },
+      {
+        "start": 44.747,
+        "end": 45.221,
+        "text": "yo"
+      },
+      {
+        "start": 45.221,
+        "end": 45.696,
+        "text": "a"
+      },
+      {
+        "start": 45.696,
+        "end": 46.171,
+        "text": "ver"
+      }
+    ]
+  },
+  {
+    "start": 46,
+    "end": 48,
+    "time": "00:46-00:48",
+    "text": "los sujetos otra vuelta",
+    "context": "La Aurora pintan si el uber de los parabolares vino yo a ver los sujetos / otra vuelta quiero dar",
+    "words": [
+      {
+        "start": 46.171,
+        "end": 46.645,
+        "text": "los"
+      },
+      {
+        "start": 46.645,
+        "end": 47.12,
+        "text": "sujetos"
+      },
+      {
+        "start": 47.12,
+        "end": 47.8,
+        "text": "otra"
+      },
+      {
+        "start": 47.8,
+        "end": 48.48,
+        "text": "vuelta"
+      }
+    ]
+  },
+  {
+    "start": 48,
+    "end": 50,
+    "time": "00:48-00:50",
+    "text": "quiero dar miro",
+    "context": "otra vuelta quiero dar / miro concluida lo preguntó sin correr",
+    "words": [
+      {
+        "start": 48.48,
+        "end": 49.16,
+        "text": "quiero"
+      },
+      {
+        "start": 49.16,
+        "end": 49.84,
+        "text": "dar"
+      },
+      {
+        "start": 49.84,
+        "end": 50.56,
+        "text": "miro"
+      }
+    ]
+  },
+  {
+    "start": 50,
+    "end": 52,
+    "time": "00:50-00:52",
+    "text": "concluida lo",
+    "context": "miro concluida lo preguntó sin correr",
+    "words": [
+      {
+        "start": 50.56,
+        "end": 51.28,
+        "text": "concluida"
+      },
+      {
+        "start": 51.28,
+        "end": 52,
+        "text": "lo"
+      }
+    ]
+  },
+  {
+    "start": 52,
+    "end": 54,
+    "time": "00:52-00:54",
+    "text": "preguntó sin correr",
+    "context": "miro concluida lo preguntó sin correr",
+    "words": [
+      {
+        "start": 52,
+        "end": 52.72,
+        "text": "preguntó"
+      },
+      {
+        "start": 52.72,
+        "end": 53.44,
+        "text": "sin"
+      },
+      {
+        "start": 53.44,
+        "end": 54.16,
+        "text": "correr"
+      }
+    ]
+  },
+  {
+    "start": 54,
+    "end": 56,
+    "time": "00:54-00:56",
+    "text": "saludo con mi",
+    "context": "miro concluida lo preguntó sin correr / saludo con mi mano que lindo conocer",
+    "words": [
+      {
+        "start": 54.16,
+        "end": 54.857,
+        "text": "saludo"
+      },
+      {
+        "start": 54.857,
+        "end": 55.554,
+        "text": "con"
+      },
+      {
+        "start": 55.554,
+        "end": 56.251,
+        "text": "mi"
+      }
+    ]
+  },
+  {
+    "start": 56,
+    "end": 58,
+    "time": "00:56-00:58",
+    "text": "mano que lindo",
+    "context": "saludo con mi mano que lindo conocer",
+    "words": [
+      {
+        "start": 56.251,
+        "end": 56.949,
+        "text": "mano"
+      },
+      {
+        "start": 56.949,
+        "end": 57.646,
+        "text": "que"
+      },
+      {
+        "start": 57.646,
+        "end": 58.343,
+        "text": "lindo"
+      }
+    ]
+  },
+  {
+    "start": 58,
+    "end": 60,
+    "time": "00:58-01:00",
+    "text": "conocer ya cabiaja",
+    "context": "saludo con mi mano que lindo conocer / ya cabiaja",
+    "words": [
+      {
+        "start": 58.343,
+        "end": 59.04,
+        "text": "conocer"
+      },
+      {
+        "start": 59.04,
+        "end": 59.72,
+        "text": "ya"
+      },
+      {
+        "start": 59.72,
+        "end": 60.4,
+        "text": "cabiaja"
+      }
+    ]
+  },
+  {
+    "start": 60,
+    "end": 62,
+    "time": "01:00-01:02",
+    "text": "vino yo a ver",
+    "context": "ya cabiaja / vino yo a ver la bola",
+    "words": [
+      {
+        "start": 60.4,
+        "end": 60.813,
+        "text": "vino"
+      },
+      {
+        "start": 60.813,
+        "end": 61.227,
+        "text": "yo"
+      },
+      {
+        "start": 61.227,
+        "end": 61.64,
+        "text": "a"
+      },
+      {
+        "start": 61.64,
+        "end": 62.053,
+        "text": "ver"
+      }
+    ]
+  },
+  {
+    "start": 62,
+    "end": 64,
+    "time": "01:02-01:04",
+    "text": "la bola mira pregunta y salud hola mundo vamos ya",
+    "context": "vino yo a ver la bola / mira pregunta y salud hola mundo vamos ya Y ahora yo ruela voy a voy a venir a preguntar y saludo.",
+    "words": [
+      {
+        "start": 62.053,
+        "end": 62.467,
+        "text": "la"
+      },
+      {
+        "start": 62.467,
+        "end": 62.88,
+        "text": "bola"
+      },
+      {
+        "start": 62.88,
+        "end": 63.027,
+        "text": "mira"
+      },
+      {
+        "start": 63.027,
+        "end": 63.173,
+        "text": "pregunta"
+      },
+      {
+        "start": 63.173,
+        "end": 63.32,
+        "text": "y"
+      },
+      {
+        "start": 63.32,
+        "end": 63.467,
+        "text": "salud"
+      },
+      {
+        "start": 63.467,
+        "end": 63.613,
+        "text": "hola"
+      },
+      {
+        "start": 63.613,
+        "end": 63.76,
+        "text": "mundo"
+      },
+      {
+        "start": 63.76,
+        "end": 63.907,
+        "text": "vamos"
+      },
+      {
+        "start": 63.907,
+        "end": 64.053,
+        "text": "ya"
+      }
+    ]
+  },
+  {
+    "start": 64,
+    "end": 66,
+    "time": "01:04-01:06",
+    "text": "Y ahora yo ruela voy a voy a venir a preguntar y saludo. Hola,",
+    "context": "mira pregunta y salud hola mundo vamos ya Y ahora yo ruela voy a voy a venir a preguntar y saludo. / Hola, mundo, vamos ya.",
+    "words": [
+      {
+        "start": 64.053,
+        "end": 64.2,
+        "text": "Y"
+      },
+      {
+        "start": 64.2,
+        "end": 64.347,
+        "text": "ahora"
+      },
+      {
+        "start": 64.347,
+        "end": 64.493,
+        "text": "yo"
+      },
+      {
+        "start": 64.493,
+        "end": 64.64,
+        "text": "ruela"
+      },
+      {
+        "start": 64.64,
+        "end": 64.787,
+        "text": "voy"
+      },
+      {
+        "start": 64.787,
+        "end": 64.933,
+        "text": "a"
+      },
+      {
+        "start": 64.933,
+        "end": 65.08,
+        "text": "voy"
+      },
+      {
+        "start": 65.08,
+        "end": 65.227,
+        "text": "a"
+      },
+      {
+        "start": 65.227,
+        "end": 65.373,
+        "text": "venir"
+      },
+      {
+        "start": 65.373,
+        "end": 65.52,
+        "text": "a"
+      },
+      {
+        "start": 65.52,
+        "end": 65.667,
+        "text": "preguntar"
+      },
+      {
+        "start": 65.667,
+        "end": 65.813,
+        "text": "y"
+      },
+      {
+        "start": 65.813,
+        "end": 65.96,
+        "text": "saludo."
+      },
+      {
+        "start": 65.96,
+        "end": 66.49,
+        "text": "Hola,"
+      }
+    ]
+  },
+  {
+    "start": 66,
+    "end": 68,
+    "time": "01:06-01:08",
+    "text": "mundo, vamos ya.",
+    "context": "Hola, mundo, vamos ya.",
+    "words": [
+      {
+        "start": 66.49,
+        "end": 67.02,
+        "text": "mundo,"
+      },
+      {
+        "start": 67.02,
+        "end": 67.55,
+        "text": "vamos"
+      },
+      {
+        "start": 67.55,
+        "end": 68.08,
+        "text": "ya."
+      }
+    ]
+  },
+  {
+    "start": 68,
+    "end": 70,
+    "time": "01:08-01:10",
+    "text": "Ya, ya, ya. Y",
+    "context": "Hola, mundo, vamos ya. / Ya, ya, ya. / Y no te compasitos, va.",
+    "words": [
+      {
+        "start": 68.08,
+        "end": 68.573,
+        "text": "Ya,"
+      },
+      {
+        "start": 68.573,
+        "end": 69.067,
+        "text": "ya,"
+      },
+      {
+        "start": 69.067,
+        "end": 69.56,
+        "text": "ya."
+      },
+      {
+        "start": 69.56,
+        "end": 70.144,
+        "text": "Y"
+      }
+    ]
+  },
+  {
+    "start": 70,
+    "end": 72,
+    "time": "01:10-01:12",
+    "text": "no te compasitos, va.",
+    "context": "Y no te compasitos, va.",
+    "words": [
+      {
+        "start": 70.144,
+        "end": 70.728,
+        "text": "no"
+      },
+      {
+        "start": 70.728,
+        "end": 71.312,
+        "text": "te"
+      },
+      {
+        "start": 71.312,
+        "end": 71.896,
+        "text": "compasitos,"
+      },
+      {
+        "start": 71.896,
+        "end": 72.48,
+        "text": "va."
+      }
+    ]
+  },
+  {
+    "start": 72,
+    "end": 74,
+    "time": "01:12-01:14",
+    "text": "Grande grande, se",
+    "context": "Y no te compasitos, va. / Grande grande, se planeta.",
+    "words": [
+      {
+        "start": 72.48,
+        "end": 73.1,
+        "text": "Grande"
+      },
+      {
+        "start": 73.1,
+        "end": 73.72,
+        "text": "grande,"
+      },
+      {
+        "start": 73.72,
+        "end": 74.34,
+        "text": "se"
+      }
+    ]
+  },
+  {
+    "start": 74,
+    "end": 76,
+    "time": "01:14-01:16",
+    "text": "planeta. Que unito de",
+    "context": "Grande grande, se planeta. / Que unito de 6C.",
+    "words": [
+      {
+        "start": 74.34,
+        "end": 74.96,
+        "text": "planeta."
+      },
+      {
+        "start": 74.96,
+        "end": 75.39,
+        "text": "Que"
+      },
+      {
+        "start": 75.39,
+        "end": 75.82,
+        "text": "unito"
+      },
+      {
+        "start": 75.82,
+        "end": 76.25,
+        "text": "de"
+      }
+    ]
+  },
+  {
+    "start": 76,
+    "end": 78,
+    "time": "01:16-01:18",
+    "text": "6C. Y ahora...",
+    "context": "Que unito de 6C. / Y ahora...",
+    "words": [
+      {
+        "start": 76.25,
+        "end": 76.68,
+        "text": "6C."
+      },
+      {
+        "start": 76.68,
+        "end": 77.68,
+        "text": "Y"
+      },
+      {
+        "start": 77.68,
+        "end": 78.68,
+        "text": "ahora..."
+      }
+    ]
+  },
+  {
+    "start": 78,
+    "end": 80,
+    "time": "01:18-01:20",
+    "text": "En la gran",
+    "context": "Y ahora... / En la gran muralla su paso.",
+    "words": [
+      {
+        "start": 78.68,
+        "end": 79.3,
+        "text": "En"
+      },
+      {
+        "start": 79.3,
+        "end": 79.92,
+        "text": "la"
+      },
+      {
+        "start": 79.92,
+        "end": 80.54,
+        "text": "gran"
+      }
+    ]
+  },
+  {
+    "start": 80,
+    "end": 82,
+    "time": "01:20-01:22",
+    "text": "muralla su paso.",
+    "context": "En la gran muralla su paso.",
+    "words": [
+      {
+        "start": 80.54,
+        "end": 81.16,
+        "text": "muralla"
+      },
+      {
+        "start": 81.16,
+        "end": 81.78,
+        "text": "su"
+      },
+      {
+        "start": 81.78,
+        "end": 82.4,
+        "text": "paso."
+      }
+    ]
+  },
+  {
+    "start": 82,
+    "end": 84,
+    "time": "01:22-01:24",
+    "text": "Paso sin acurar. En",
+    "context": "En la gran muralla su paso. / Paso sin acurar. / En ti tenéis a mi gracia",
+    "words": [
+      {
+        "start": 82.4,
+        "end": 82.92,
+        "text": "Paso"
+      },
+      {
+        "start": 82.92,
+        "end": 83.44,
+        "text": "sin"
+      },
+      {
+        "start": 83.44,
+        "end": 83.96,
+        "text": "acurar."
+      },
+      {
+        "start": 83.96,
+        "end": 84.3,
+        "text": "En"
+      }
+    ]
+  },
+  {
+    "start": 84,
+    "end": 86,
+    "time": "01:24-01:26",
+    "text": "ti tenéis a mi gracia",
+    "context": "En ti tenéis a mi gracia",
+    "words": [
+      {
+        "start": 84.3,
+        "end": 84.64,
+        "text": "ti"
+      },
+      {
+        "start": 84.64,
+        "end": 84.98,
+        "text": "tenéis"
+      },
+      {
+        "start": 84.98,
+        "end": 85.32,
+        "text": "a"
+      },
+      {
+        "start": 85.32,
+        "end": 85.66,
+        "text": "mi"
+      },
+      {
+        "start": 85.66,
+        "end": 86,
+        "text": "gracia"
+      }
+    ]
+  },
+  {
+    "start": 86,
+    "end": 88,
+    "time": "01:26-01:28",
+    "text": "Lo estoy bien de hacer, me",
+    "context": "Lo estoy bien de hacer, me estoy muy bien",
+    "words": [
+      {
+        "start": 86,
+        "end": 86.333,
+        "text": "Lo"
+      },
+      {
+        "start": 86.333,
+        "end": 86.667,
+        "text": "estoy"
+      },
+      {
+        "start": 86.667,
+        "end": 87,
+        "text": "bien"
+      },
+      {
+        "start": 87,
+        "end": 87.333,
+        "text": "de"
+      },
+      {
+        "start": 87.333,
+        "end": 87.667,
+        "text": "hacer,"
+      },
+      {
+        "start": 87.667,
+        "end": 88,
+        "text": "me"
+      }
+    ]
+  },
+  {
+    "start": 88,
+    "end": 90,
+    "time": "01:28-01:30",
+    "text": "estoy muy bien Me estoy muy bien",
+    "context": "Lo estoy bien de hacer, me estoy muy bien / Me estoy muy bien de hacer, me estoy muy bien",
+    "words": [
+      {
+        "start": 88,
+        "end": 88.333,
+        "text": "estoy"
+      },
+      {
+        "start": 88.333,
+        "end": 88.667,
+        "text": "muy"
+      },
+      {
+        "start": 88.667,
+        "end": 89,
+        "text": "bien"
+      },
+      {
+        "start": 89,
+        "end": 89.3,
+        "text": "Me"
+      },
+      {
+        "start": 89.3,
+        "end": 89.6,
+        "text": "estoy"
+      },
+      {
+        "start": 89.6,
+        "end": 89.9,
+        "text": "muy"
+      },
+      {
+        "start": 89.9,
+        "end": 90.2,
+        "text": "bien"
+      }
+    ]
+  },
+  {
+    "start": 90,
+    "end": 92,
+    "time": "01:30-01:32",
+    "text": "de hacer, me estoy muy bien",
+    "context": "Me estoy muy bien de hacer, me estoy muy bien",
+    "words": [
+      {
+        "start": 90.2,
+        "end": 90.5,
+        "text": "de"
+      },
+      {
+        "start": 90.5,
+        "end": 90.8,
+        "text": "hacer,"
+      },
+      {
+        "start": 90.8,
+        "end": 91.1,
+        "text": "me"
+      },
+      {
+        "start": 91.1,
+        "end": 91.4,
+        "text": "estoy"
+      },
+      {
+        "start": 91.4,
+        "end": 91.7,
+        "text": "muy"
+      },
+      {
+        "start": 91.7,
+        "end": 92,
+        "text": "bien"
+      }
+    ]
+  },
+  {
+    "start": 92,
+    "end": 94,
+    "time": "01:32-01:34",
+    "text": "Me estoy muy bien de hacer, me estoy muy bien",
+    "context": "Me estoy muy bien de hacer, me estoy muy bien",
+    "words": [
+      {
+        "start": 92,
+        "end": 92.2,
+        "text": "Me"
+      },
+      {
+        "start": 92.2,
+        "end": 92.4,
+        "text": "estoy"
+      },
+      {
+        "start": 92.4,
+        "end": 92.6,
+        "text": "muy"
+      },
+      {
+        "start": 92.6,
+        "end": 92.8,
+        "text": "bien"
+      },
+      {
+        "start": 92.8,
+        "end": 93,
+        "text": "de"
+      },
+      {
+        "start": 93,
+        "end": 93.2,
+        "text": "hacer,"
+      },
+      {
+        "start": 93.2,
+        "end": 93.4,
+        "text": "me"
+      },
+      {
+        "start": 93.4,
+        "end": 93.6,
+        "text": "estoy"
+      },
+      {
+        "start": 93.6,
+        "end": 93.8,
+        "text": "muy"
+      },
+      {
+        "start": 93.8,
+        "end": 94,
+        "text": "bien"
+      }
+    ]
+  },
+  {
+    "start": 94,
+    "end": 96,
+    "time": "01:34-01:36",
+    "text": "Y estoy muy bien de hacer, me estoy muy bien",
+    "context": "Y estoy muy bien de hacer, me estoy muy bien",
+    "words": [
+      {
+        "start": 94,
+        "end": 94.2,
+        "text": "Y"
+      },
+      {
+        "start": 94.2,
+        "end": 94.4,
+        "text": "estoy"
+      },
+      {
+        "start": 94.4,
+        "end": 94.6,
+        "text": "muy"
+      },
+      {
+        "start": 94.6,
+        "end": 94.8,
+        "text": "bien"
+      },
+      {
+        "start": 94.8,
+        "end": 95,
+        "text": "de"
+      },
+      {
+        "start": 95,
+        "end": 95.2,
+        "text": "hacer,"
+      },
+      {
+        "start": 95.2,
+        "end": 95.4,
+        "text": "me"
+      },
+      {
+        "start": 95.4,
+        "end": 95.6,
+        "text": "estoy"
+      },
+      {
+        "start": 95.6,
+        "end": 95.8,
+        "text": "muy"
+      },
+      {
+        "start": 95.8,
+        "end": 96,
+        "text": "bien"
+      }
+    ]
+  },
+  {
+    "start": 96,
+    "end": 98,
+    "time": "01:36-01:38",
+    "text": "Y estoy muy bien de hacer, me estoy muy bien",
+    "context": "Y estoy muy bien de hacer, me estoy muy bien",
+    "words": [
+      {
+        "start": 96,
+        "end": 96.2,
+        "text": "Y"
+      },
+      {
+        "start": 96.2,
+        "end": 96.4,
+        "text": "estoy"
+      },
+      {
+        "start": 96.4,
+        "end": 96.6,
+        "text": "muy"
+      },
+      {
+        "start": 96.6,
+        "end": 96.8,
+        "text": "bien"
+      },
+      {
+        "start": 96.8,
+        "end": 97,
+        "text": "de"
+      },
+      {
+        "start": 97,
+        "end": 97.2,
+        "text": "hacer,"
+      },
+      {
+        "start": 97.2,
+        "end": 97.4,
+        "text": "me"
+      },
+      {
+        "start": 97.4,
+        "end": 97.6,
+        "text": "estoy"
+      },
+      {
+        "start": 97.6,
+        "end": 97.8,
+        "text": "muy"
+      },
+      {
+        "start": 97.8,
+        "end": 98,
+        "text": "bien"
+      }
+    ]
+  },
+  {
+    "start": 98,
+    "end": 100,
+    "time": "01:38-01:40",
+    "text": "Y estoy muy bien de hacer, me estoy muy bien",
+    "context": "Y estoy muy bien de hacer, me estoy muy bien",
+    "words": [
+      {
+        "start": 98,
+        "end": 98.2,
+        "text": "Y"
+      },
+      {
+        "start": 98.2,
+        "end": 98.4,
+        "text": "estoy"
+      },
+      {
+        "start": 98.4,
+        "end": 98.6,
+        "text": "muy"
+      },
+      {
+        "start": 98.6,
+        "end": 98.8,
+        "text": "bien"
+      },
+      {
+        "start": 98.8,
+        "end": 99,
+        "text": "de"
+      },
+      {
+        "start": 99,
+        "end": 99.2,
+        "text": "hacer,"
+      },
+      {
+        "start": 99.2,
+        "end": 99.4,
+        "text": "me"
+      },
+      {
+        "start": 99.4,
+        "end": 99.6,
+        "text": "estoy"
+      },
+      {
+        "start": 99.6,
+        "end": 99.8,
+        "text": "muy"
+      },
+      {
+        "start": 99.8,
+        "end": 100,
+        "text": "bien"
+      }
+    ]
+  },
+  {
+    "start": 100,
+    "end": 102,
+    "time": "01:40-01:42",
+    "text": "Y estoy muy bien de hacer, me estoy muy bien",
+    "context": "Y estoy muy bien de hacer, me estoy muy bien",
+    "words": [
+      {
+        "start": 100,
+        "end": 100.2,
+        "text": "Y"
+      },
+      {
+        "start": 100.2,
+        "end": 100.4,
+        "text": "estoy"
+      },
+      {
+        "start": 100.4,
+        "end": 100.6,
+        "text": "muy"
+      },
+      {
+        "start": 100.6,
+        "end": 100.8,
+        "text": "bien"
+      },
+      {
+        "start": 100.8,
+        "end": 101,
+        "text": "de"
+      },
+      {
+        "start": 101,
+        "end": 101.2,
+        "text": "hacer,"
+      },
+      {
+        "start": 101.2,
+        "end": 101.4,
+        "text": "me"
+      },
+      {
+        "start": 101.4,
+        "end": 101.6,
+        "text": "estoy"
+      },
+      {
+        "start": 101.6,
+        "end": 101.8,
+        "text": "muy"
+      },
+      {
+        "start": 101.8,
+        "end": 102,
+        "text": "bien"
+      }
+    ]
+  },
+  {
+    "start": 102,
+    "end": 104,
+    "time": "01:42-01:44",
+    "text": "Y estoy muy bien de hacer, me estoy muy bien",
+    "context": "Y estoy muy bien de hacer, me estoy muy bien",
+    "words": [
+      {
+        "start": 102,
+        "end": 102.2,
+        "text": "Y"
+      },
+      {
+        "start": 102.2,
+        "end": 102.4,
+        "text": "estoy"
+      },
+      {
+        "start": 102.4,
+        "end": 102.6,
+        "text": "muy"
+      },
+      {
+        "start": 102.6,
+        "end": 102.8,
+        "text": "bien"
+      },
+      {
+        "start": 102.8,
+        "end": 103,
+        "text": "de"
+      },
+      {
+        "start": 103,
+        "end": 103.2,
+        "text": "hacer,"
+      },
+      {
+        "start": 103.2,
+        "end": 103.4,
+        "text": "me"
+      },
+      {
+        "start": 103.4,
+        "end": 103.6,
+        "text": "estoy"
+      },
+      {
+        "start": 103.6,
+        "end": 103.8,
+        "text": "muy"
+      },
+      {
+        "start": 103.8,
+        "end": 104,
+        "text": "bien"
+      }
+    ]
+  },
+  {
+    "start": 104,
+    "end": 106,
+    "time": "01:44-01:46",
+    "text": "Y estoy muy bien de hacer, me estoy muy bien Y estoy muy bien de hacer, me estoy muy bien Pero es con corazón, nadie tiene que ganar cada lugar del mundo",
+    "context": "Y estoy muy bien de hacer, me estoy muy bien Y estoy muy bien de hacer, me estoy muy bien Pero es con corazón, nadie tiene que ganar cada lugar del mundo",
+    "words": [
+      {
+        "start": 104,
+        "end": 104.063,
+        "text": "Y"
+      },
+      {
+        "start": 104.063,
+        "end": 104.125,
+        "text": "estoy"
+      },
+      {
+        "start": 104.125,
+        "end": 104.188,
+        "text": "muy"
+      },
+      {
+        "start": 104.188,
+        "end": 104.25,
+        "text": "bien"
+      },
+      {
+        "start": 104.25,
+        "end": 104.313,
+        "text": "de"
+      },
+      {
+        "start": 104.313,
+        "end": 104.375,
+        "text": "hacer,"
+      },
+      {
+        "start": 104.375,
+        "end": 104.438,
+        "text": "me"
+      },
+      {
+        "start": 104.438,
+        "end": 104.5,
+        "text": "estoy"
+      },
+      {
+        "start": 104.5,
+        "end": 104.563,
+        "text": "muy"
+      },
+      {
+        "start": 104.563,
+        "end": 104.625,
+        "text": "bien"
+      },
+      {
+        "start": 104.625,
+        "end": 104.688,
+        "text": "Y"
+      },
+      {
+        "start": 104.688,
+        "end": 104.75,
+        "text": "estoy"
+      },
+      {
+        "start": 104.75,
+        "end": 104.813,
+        "text": "muy"
+      },
+      {
+        "start": 104.813,
+        "end": 104.875,
+        "text": "bien"
+      },
+      {
+        "start": 104.875,
+        "end": 104.938,
+        "text": "de"
+      },
+      {
+        "start": 104.938,
+        "end": 105,
+        "text": "hacer,"
+      },
+      {
+        "start": 105,
+        "end": 105.063,
+        "text": "me"
+      },
+      {
+        "start": 105.063,
+        "end": 105.125,
+        "text": "estoy"
+      },
+      {
+        "start": 105.125,
+        "end": 105.188,
+        "text": "muy"
+      },
+      {
+        "start": 105.188,
+        "end": 105.25,
+        "text": "bien"
+      },
+      {
+        "start": 105.25,
+        "end": 105.313,
+        "text": "Pero"
+      },
+      {
+        "start": 105.313,
+        "end": 105.375,
+        "text": "es"
+      },
+      {
+        "start": 105.375,
+        "end": 105.438,
+        "text": "con"
+      },
+      {
+        "start": 105.438,
+        "end": 105.5,
+        "text": "corazón,"
+      },
+      {
+        "start": 105.5,
+        "end": 105.563,
+        "text": "nadie"
+      },
+      {
+        "start": 105.563,
+        "end": 105.625,
+        "text": "tiene"
+      },
+      {
+        "start": 105.625,
+        "end": 105.688,
+        "text": "que"
+      },
+      {
+        "start": 105.688,
+        "end": 105.75,
+        "text": "ganar"
+      },
+      {
+        "start": 105.75,
+        "end": 105.813,
+        "text": "cada"
+      },
+      {
+        "start": 105.813,
+        "end": 105.875,
+        "text": "lugar"
+      },
+      {
+        "start": 105.875,
+        "end": 105.938,
+        "text": "del"
+      },
+      {
+        "start": 105.938,
+        "end": 106,
+        "text": "mundo"
+      }
+    ]
+  },
+  {
+    "start": 106,
+    "end": 108,
+    "time": "01:46-01:48",
+    "text": "Tienes algo para contar",
+    "context": "Tienes algo para contar miro, preguntos a lo que yo el hago",
+    "words": [
+      {
+        "start": 106,
+        "end": 106.5,
+        "text": "Tienes"
+      },
+      {
+        "start": 106.5,
+        "end": 107,
+        "text": "algo"
+      },
+      {
+        "start": 107,
+        "end": 107.5,
+        "text": "para"
+      },
+      {
+        "start": 107.5,
+        "end": 108,
+        "text": "contar"
+      }
+    ]
+  },
+  {
+    "start": 108,
+    "end": 110,
+    "time": "01:48-01:50",
+    "text": "miro, preguntos a lo",
+    "context": "Tienes algo para contar miro, preguntos a lo que yo el hago",
+    "words": [
+      {
+        "start": 108,
+        "end": 108.5,
+        "text": "miro,"
+      },
+      {
+        "start": 108.5,
+        "end": 109,
+        "text": "preguntos"
+      },
+      {
+        "start": 109,
+        "end": 109.5,
+        "text": "a"
+      },
+      {
+        "start": 109.5,
+        "end": 110,
+        "text": "lo"
+      }
+    ]
+  },
+  {
+    "start": 110,
+    "end": 112,
+    "time": "01:50-01:52",
+    "text": "que yo el hago",
+    "context": "Tienes algo para contar miro, preguntos a lo que yo el hago",
+    "words": [
+      {
+        "start": 110,
+        "end": 110.5,
+        "text": "que"
+      },
+      {
+        "start": 110.5,
+        "end": 111,
+        "text": "yo"
+      },
+      {
+        "start": 111,
+        "end": 111.5,
+        "text": "el"
+      },
+      {
+        "start": 111.5,
+        "end": 112,
+        "text": "hago"
+      }
+    ]
+  },
+  {
+    "start": 112,
+    "end": 114,
+    "time": "01:52-01:54",
+    "text": "El amor, si víajo",
+    "context": "El amor, si víajo con la ley, había jota bien con amor",
+    "words": [
+      {
+        "start": 112,
+        "end": 112.5,
+        "text": "El"
+      },
+      {
+        "start": 112.5,
+        "end": 113,
+        "text": "amor,"
+      },
+      {
+        "start": 113,
+        "end": 113.5,
+        "text": "si"
+      },
+      {
+        "start": 113.5,
+        "end": 114,
+        "text": "víajo"
+      }
+    ]
+  },
+  {
+    "start": 114,
+    "end": 116,
+    "time": "01:54-01:56",
+    "text": "con la ley, había",
+    "context": "El amor, si víajo con la ley, había jota bien con amor",
+    "words": [
+      {
+        "start": 114,
+        "end": 114.5,
+        "text": "con"
+      },
+      {
+        "start": 114.5,
+        "end": 115,
+        "text": "la"
+      },
+      {
+        "start": 115,
+        "end": 115.5,
+        "text": "ley,"
+      },
+      {
+        "start": 115.5,
+        "end": 116,
+        "text": "había"
+      }
+    ]
+  },
+  {
+    "start": 116,
+    "end": 118,
+    "time": "01:56-01:58",
+    "text": "jota bien con amor",
+    "context": "El amor, si víajo con la ley, había jota bien con amor",
+    "words": [
+      {
+        "start": 116,
+        "end": 116.5,
+        "text": "jota"
+      },
+      {
+        "start": 116.5,
+        "end": 117,
+        "text": "bien"
+      },
+      {
+        "start": 117,
+        "end": 117.5,
+        "text": "con"
+      },
+      {
+        "start": 117.5,
+        "end": 118,
+        "text": "amor"
+      }
+    ]
+  },
+  {
+    "start": 118,
+    "end": 120,
+    "time": "01:58-02:00",
+    "text": "Ya había jajaja, y no te",
+    "context": "Ya había jajaja, y no te orré la bola, voy a ver",
+    "words": [
+      {
+        "start": 118,
+        "end": 118.333,
+        "text": "Ya"
+      },
+      {
+        "start": 118.333,
+        "end": 118.667,
+        "text": "había"
+      },
+      {
+        "start": 118.667,
+        "end": 119,
+        "text": "jajaja,"
+      },
+      {
+        "start": 119,
+        "end": 119.333,
+        "text": "y"
+      },
+      {
+        "start": 119.333,
+        "end": 119.667,
+        "text": "no"
+      },
+      {
+        "start": 119.667,
+        "end": 120,
+        "text": "te"
+      }
+    ]
+  },
+  {
+    "start": 120,
+    "end": 122,
+    "time": "02:00-02:02",
+    "text": "orré la bola, voy a ver",
+    "context": "Ya había jajaja, y no te orré la bola, voy a ver",
+    "words": [
+      {
+        "start": 120,
+        "end": 120.333,
+        "text": "orré"
+      },
+      {
+        "start": 120.333,
+        "end": 120.667,
+        "text": "la"
+      },
+      {
+        "start": 120.667,
+        "end": 121,
+        "text": "bola,"
+      },
+      {
+        "start": 121,
+        "end": 121.333,
+        "text": "voy"
+      },
+      {
+        "start": 121.333,
+        "end": 121.667,
+        "text": "a"
+      },
+      {
+        "start": 121.667,
+        "end": 122,
+        "text": "ver"
+      }
+    ]
+  },
+  {
+    "start": 122,
+    "end": 124,
+    "time": "02:02-02:04",
+    "text": "Mira, preguntas a lo que yo!",
+    "context": "Mira, preguntas a lo que yo! Mira, pregunta y saludo. Hola, mundo, vamos.",
+    "words": [
+      {
+        "start": 122,
+        "end": 122.354,
+        "text": "Mira,"
+      },
+      {
+        "start": 122.354,
+        "end": 122.708,
+        "text": "preguntas"
+      },
+      {
+        "start": 122.708,
+        "end": 123.062,
+        "text": "a"
+      },
+      {
+        "start": 123.062,
+        "end": 123.415,
+        "text": "lo"
+      },
+      {
+        "start": 123.415,
+        "end": 123.769,
+        "text": "que"
+      },
+      {
+        "start": 123.769,
+        "end": 124.123,
+        "text": "yo!"
+      }
+    ]
+  },
+  {
+    "start": 124,
+    "end": 126,
+    "time": "02:04-02:06",
+    "text": "Mira, pregunta y saludo. Hola, mundo,",
+    "context": "Mira, preguntas a lo que yo! Mira, pregunta y saludo. Hola, mundo, vamos.",
+    "words": [
+      {
+        "start": 124.123,
+        "end": 124.477,
+        "text": "Mira,"
+      },
+      {
+        "start": 124.477,
+        "end": 124.831,
+        "text": "pregunta"
+      },
+      {
+        "start": 124.831,
+        "end": 125.185,
+        "text": "y"
+      },
+      {
+        "start": 125.185,
+        "end": 125.538,
+        "text": "saludo."
+      },
+      {
+        "start": 125.538,
+        "end": 125.892,
+        "text": "Hola,"
+      },
+      {
+        "start": 125.892,
+        "end": 126.246,
+        "text": "mundo,"
+      }
+    ]
+  },
+  {
+    "start": 126,
+    "end": 128,
+    "time": "02:06-02:08",
+    "text": "vamos. Ya, más, más, más.",
+    "context": "Mira, preguntas a lo que yo! Mira, pregunta y saludo. Hola, mundo, vamos. / Ya, más, más, más.",
+    "words": [
+      {
+        "start": 126.246,
+        "end": 126.6,
+        "text": "vamos."
+      },
+      {
+        "start": 126.6,
+        "end": 127,
+        "text": "Ya,"
+      },
+      {
+        "start": 127,
+        "end": 127.4,
+        "text": "más,"
+      },
+      {
+        "start": 127.4,
+        "end": 127.8,
+        "text": "más,"
+      },
+      {
+        "start": 127.8,
+        "end": 128.2,
+        "text": "más."
+      }
+    ]
+  },
+  {
+    "start": 128,
+    "end": 130,
+    "time": "02:08-02:10",
+    "text": "¡Vrisa suave! ¡Petre cantar",
+    "context": "Ya, más, más, más. / ¡Vrisa suave! / ¡Petre cantar el camino!",
+    "words": [
+      {
+        "start": 128.2,
+        "end": 128.72,
+        "text": "¡Vrisa"
+      },
+      {
+        "start": 128.72,
+        "end": 129.24,
+        "text": "suave!"
+      },
+      {
+        "start": 129.24,
+        "end": 129.74,
+        "text": "¡Petre"
+      },
+      {
+        "start": 129.74,
+        "end": 130.24,
+        "text": "cantar"
+      }
+    ]
+  },
+  {
+    "start": 130,
+    "end": 132,
+    "time": "02:10-02:12",
+    "text": "el camino! ¡Tienes la",
+    "context": "¡Petre cantar el camino! / ¡Tienes la recora de suave!",
+    "words": [
+      {
+        "start": 130.24,
+        "end": 130.74,
+        "text": "el"
+      },
+      {
+        "start": 130.74,
+        "end": 131.24,
+        "text": "camino!"
+      },
+      {
+        "start": 131.24,
+        "end": 131.712,
+        "text": "¡Tienes"
+      },
+      {
+        "start": 131.712,
+        "end": 132.184,
+        "text": "la"
+      }
+    ]
+  },
+  {
+    "start": 132,
+    "end": 134,
+    "time": "02:12-02:14",
+    "text": "recora de suave! ¡Vieno",
+    "context": "¡Tienes la recora de suave! / ¡Vieno mucho!",
+    "words": [
+      {
+        "start": 132.184,
+        "end": 132.656,
+        "text": "recora"
+      },
+      {
+        "start": 132.656,
+        "end": 133.128,
+        "text": "de"
+      },
+      {
+        "start": 133.128,
+        "end": 133.6,
+        "text": "suave!"
+      },
+      {
+        "start": 133.6,
+        "end": 134.1,
+        "text": "¡Vieno"
+      }
+    ]
+  },
+  {
+    "start": 134,
+    "end": 136,
+    "time": "02:14-02:16",
+    "text": "mucho! ¡Vienes la recora de suave!",
+    "context": "¡Vieno mucho! / ¡Vienes la recora de suave!",
+    "words": [
+      {
+        "start": 134.1,
+        "end": 134.6,
+        "text": "mucho!"
+      },
+      {
+        "start": 134.6,
+        "end": 134.92,
+        "text": "¡Vienes"
+      },
+      {
+        "start": 134.92,
+        "end": 135.24,
+        "text": "la"
+      },
+      {
+        "start": 135.24,
+        "end": 135.56,
+        "text": "recora"
+      },
+      {
+        "start": 135.56,
+        "end": 135.88,
+        "text": "de"
+      },
+      {
+        "start": 135.88,
+        "end": 136.2,
+        "text": "suave!"
+      }
+    ]
+  },
+  {
+    "start": 136,
+    "end": 138,
+    "time": "02:16-02:18",
+    "text": "¡Vienes la recora de suave! ¡Tienes mucho!",
+    "context": "¡Vienes la recora de suave! / ¡Vienes la recora de suave! / ¡Tienes mucho!",
+    "words": [
+      {
+        "start": 136.2,
+        "end": 136.44,
+        "text": "¡Vienes"
+      },
+      {
+        "start": 136.44,
+        "end": 136.68,
+        "text": "la"
+      },
+      {
+        "start": 136.68,
+        "end": 136.92,
+        "text": "recora"
+      },
+      {
+        "start": 136.92,
+        "end": 137.16,
+        "text": "de"
+      },
+      {
+        "start": 137.16,
+        "end": 137.4,
+        "text": "suave!"
+      },
+      {
+        "start": 137.4,
+        "end": 137.9,
+        "text": "¡Tienes"
+      },
+      {
+        "start": 137.9,
+        "end": 138.4,
+        "text": "mucho!"
+      }
+    ]
+  },
+  {
+    "start": 138,
+    "end": 140,
+    "time": "02:18-02:20",
+    "text": "¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes",
+    "context": "¡Tienes mucho! / ¡Tienes mucho! ¡Tienes mucho! / ¡Tienes mucho! ¡Tienes mucho!",
+    "words": [
+      {
+        "start": 138.4,
+        "end": 138.65,
+        "text": "¡Tienes"
+      },
+      {
+        "start": 138.65,
+        "end": 138.9,
+        "text": "mucho!"
+      },
+      {
+        "start": 138.9,
+        "end": 139.15,
+        "text": "¡Tienes"
+      },
+      {
+        "start": 139.15,
+        "end": 139.4,
+        "text": "mucho!"
+      },
+      {
+        "start": 139.4,
+        "end": 139.65,
+        "text": "¡Tienes"
+      },
+      {
+        "start": 139.65,
+        "end": 139.9,
+        "text": "mucho!"
+      },
+      {
+        "start": 139.9,
+        "end": 140.15,
+        "text": "¡Tienes"
+      }
+    ]
+  },
+  {
+    "start": 140,
+    "end": 142,
+    "time": "02:20-02:22",
+    "text": "mucho! ¡Tienes mucho! ¡Tienes mucho!",
+    "context": "¡Tienes mucho! ¡Tienes mucho! / ¡Tienes mucho! / ¡Tienes mucho!",
+    "words": [
+      {
+        "start": 140.15,
+        "end": 140.4,
+        "text": "mucho!"
+      },
+      {
+        "start": 140.4,
+        "end": 140.9,
+        "text": "¡Tienes"
+      },
+      {
+        "start": 140.9,
+        "end": 141.4,
+        "text": "mucho!"
+      },
+      {
+        "start": 141.4,
+        "end": 141.9,
+        "text": "¡Tienes"
+      },
+      {
+        "start": 141.9,
+        "end": 142.4,
+        "text": "mucho!"
+      }
+    ]
+  },
+  {
+    "start": 142,
+    "end": 144,
+    "time": "02:22-02:24",
+    "text": "¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes",
+    "context": "¡Tienes mucho! / ¡Tienes mucho! ¡Tienes mucho! / ¡Tienes mucho! ¡Tienes mucho!",
+    "words": [
+      {
+        "start": 142.4,
+        "end": 142.65,
+        "text": "¡Tienes"
+      },
+      {
+        "start": 142.65,
+        "end": 142.9,
+        "text": "mucho!"
+      },
+      {
+        "start": 142.9,
+        "end": 143.15,
+        "text": "¡Tienes"
+      },
+      {
+        "start": 143.15,
+        "end": 143.4,
+        "text": "mucho!"
+      },
+      {
+        "start": 143.4,
+        "end": 143.65,
+        "text": "¡Tienes"
+      },
+      {
+        "start": 143.65,
+        "end": 143.9,
+        "text": "mucho!"
+      },
+      {
+        "start": 143.9,
+        "end": 144.15,
+        "text": "¡Tienes"
+      }
+    ]
+  },
+  {
+    "start": 144,
+    "end": 146,
+    "time": "02:24-02:26",
+    "text": "mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho Y grande grande es el planeta que bonito es esto. ¡Prohora!",
+    "context": "¡Tienes mucho! ¡Tienes mucho! / ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho! ¡Tienes mucho Y grande grande es el planeta que bonito es esto. / ¡Prohora!",
+    "words": [
+      {
+        "start": 144.15,
+        "end": 144.4,
+        "text": "mucho!"
+      },
+      {
+        "start": 144.4,
+        "end": 144.408,
+        "text": "¡Tienes"
+      },
+      {
+        "start": 144.408,
+        "end": 144.416,
+        "text": "mucho!"
+      },
+      {
+        "start": 144.416,
+        "end": 144.424,
+        "text": "¡Tienes"
+      },
+      {
+        "start": 144.424,
+        "end": 144.432,
+        "text": "mucho!"
+      },
+      {
+        "start": 144.432,
+        "end": 144.441,
+        "text": "¡Tienes"
+      },
+      {
+        "start": 144.441,
+        "end": 144.449,
+        "text": "mucho!"
+      },
+      {
+        "start": 144.449,
+        "end": 144.457,
+        "text": "¡Tienes"
+      },
+      {
+        "start": 144.457,
+        "end": 144.465,
+        "text": "mucho!"
+      },
+      {
+        "start": 144.465,
+        "end": 144.473,
+        "text": "¡Tienes"
+      },
+      {
+        "start": 144.473,
+        "end": 144.481,
+        "text": "mucho!"
+      },
+      {
+        "start": 144.481,
+        "end": 144.489,
+        "text": "¡Tienes"
+      },
+      {
+        "start": 144.489,
+        "end": 144.497,
+        "text": "mucho!"
+      },
+      {
+        "start": 144.497,
+        "end": 144.505,
+        "text": "¡Tienes"
+      },
+      {
+        "start": 144.505,
+        "end": 144.514,
+        "text": "mucho!"
+      },
+      {
+        "start": 144.514,
+        "end": 144.522,
+        "text": "¡Tienes"
+      },
+      {
+        "start": 144.522,
+        "end": 144.53,
+        "text": "mucho!"
+      },
+      {
+        "start": 144.53,
+        "end": 144.538,
+        "text": "¡Tienes"
+      },
+      {
+        "start": 144.538,
+        "end": 144.546,
+        "text": "mucho!"
+      },
+      {
+        "start": 144.546,
+        "end": 144.554,
+        "text": "¡Tienes"
+      },
+      {
+        "start": 144.554,
+        "end": 144.562,
+        "text": "mucho!"
+      },
+      {
+        "start": 144.562,
+        "end": 144.57,
+        "text": "¡Tienes"
+      },
+      {
+        "start": 144.57,
+        "end": 144.578,
+        "text": "mucho!"
+      },
+      {
+        "start": 144.578,
+        "end": 144.586,
+        "text": "¡Tienes"
+      },
+      {
+        "start": 144.586,
+        "end": 144.595,
+        "text": "mucho!"
+      },
+      {
+        "start": 144.595,
+        "end": 144.603,
+        "text": "¡Tienes"
+      },
+      {
+        "start": 144.603,
+        "end": 144.611,
+        "text": "mucho!"
+      },
+      {
+        "start": 144.611,
+        "end": 144.619,
+        "text": "¡Tienes"
+      },
+      {
+        "start": 144.619,
+        "end": 144.627,
+        "text": "mucho!"
+      },
+      {
+        "start": 144.627,
+        "end": 144.635,
+        "text": "¡Tienes"
+      },
+      {
+        "start": 144.635,
+        "end": 144.643,
+        "text": "mucho!"
+      },
+      {
+        "start": 144.643,
+        "end": 144.651,
+        "text": "¡Tienes"
+      },
+      {
+        "start": 144.651,
+        "end": 144.659,
+        "text": "mucho!"
+      },
+      {
+        "start": 144.659,
+        "end": 144.668,
+        "text": "¡Tienes"
+      },
+      {
+        "start": 144.668,
+        "end": 144.676,
+        "text": "mucho!"
+      },
+      {
+        "start": 144.676,
+        "end": 144.684,
+        "text": "¡Tienes"
+      },
+      {
+        "start": 144.684,
+        "end": 144.692,
+        "text": "mucho!"
+      },
+      {
+        "start": 144.692,
+        "end": 144.7,
+        "text": "¡Tienes"
+      },
+      {
+        "start": 144.7,
+        "end": 144.708,
+        "text": "mucho!"
+      },
+      {
+        "start": 144.708,
+        "end": 144.716,
+        "text": "¡Tienes"
+      },
+      {
+        "start": 144.716,
+        "end": 144.724,
+        "text": "mucho!"
+      },
+      {
+        "start": 144.724,
+        "end": 144.732,
+        "text": "¡Tienes"
+      },
+      {
+        "start": 144.732,
+        "end": 144.741,
+        "text": "mucho!"
+      },
+      {
+        "start": 144.741,
+        "end": 144.749,
+        "text": "¡Tienes"
+      },
+      {
+        "start": 144.749,
+        "end": 144.757,
+        "text": "mucho!"
+      },
+      {
+        "start": 144.757,
+        "end": 144.765,
+        "text": "¡Tienes"
+      },
+      {
+        "start": 144.765,
+        "end": 144.773,
+        "text": "mucho!"
+      },
+      {
+        "start": 144.773,
+        "end": 144.781,
+        "text": "¡Tienes"
+      },
+      {
+        "start": 144.781,
+        "end": 144.789,
+        "text": "mucho!"
+      },
+      {
+        "start": 144.789,
+        "end": 144.797,
+        "text": "¡Tienes"
+      },
+      {
+        "start": 144.797,
+        "end": 144.805,
+        "text": "mucho!"
+      },
+      {
+        "start": 144.805,
+        "end": 144.814,
+        "text": "¡Tienes"
+      },
+      {
+        "start": 144.814,
+        "end": 144.822,
+        "text": "mucho!"
+      },
+      {
+        "start": 144.822,
+        "end": 144.83,
+        "text": "¡Tienes"
+      },
+      {
+        "start": 144.83,
+        "end": 144.838,
+        "text": "mucho!"
+      },
+      {
+        "start": 144.838,
+        "end": 144.846,
+        "text": "¡Tienes"
+      },
+      {
+        "start": 144.846,
+        "end": 144.854,
+        "text": "mucho!"
+      },
+      {
+        "start": 144.854,
+        "end": 144.862,
+        "text": "¡Tienes"
+      },
+      {
+        "start": 144.862,
+        "end": 144.87,
+        "text": "mucho!"
+      },
+      {
+        "start": 144.87,
+        "end": 144.878,
+        "text": "¡Tienes"
+      },
+      {
+        "start": 144.878,
+        "end": 144.886,
+        "text": "mucho!"
+      },
+      {
+        "start": 144.886,
+        "end": 144.895,
+        "text": "¡Tienes"
+      },
+      {
+        "start": 144.895,
+        "end": 144.903,
+        "text": "mucho!"
+      },
+      {
+        "start": 144.903,
+        "end": 144.911,
+        "text": "¡Tienes"
+      },
+      {
+        "start": 144.911,
+        "end": 144.919,
+        "text": "mucho"
+      },
+      {
+        "start": 144.919,
+        "end": 144.927,
+        "text": "Y"
+      },
+      {
+        "start": 144.927,
+        "end": 144.935,
+        "text": "grande"
+      },
+      {
+        "start": 144.935,
+        "end": 144.943,
+        "text": "grande"
+      },
+      {
+        "start": 144.943,
+        "end": 144.951,
+        "text": "es"
+      },
+      {
+        "start": 144.951,
+        "end": 144.959,
+        "text": "el"
+      },
+      {
+        "start": 144.959,
+        "end": 144.968,
+        "text": "planeta"
+      },
+      {
+        "start": 144.968,
+        "end": 144.976,
+        "text": "que"
+      },
+      {
+        "start": 144.976,
+        "end": 144.984,
+        "text": "bonito"
+      },
+      {
+        "start": 144.984,
+        "end": 144.992,
+        "text": "es"
+      },
+      {
+        "start": 144.992,
+        "end": 145,
+        "text": "esto."
+      },
+      {
+        "start": 145,
+        "end": 147,
+        "text": "¡Prohora!"
+      }
+    ]
+  },
+  {
+    "start": 146,
+    "end": 148,
+    "time": "02:26-02:28",
+    "text": "¡Mas gracias",
+    "context": "¡Prohora! / ¡Mas gracias ya!",
+    "words": [
+      {
+        "start": 147,
+        "end": 147.833,
+        "text": "¡Mas"
+      },
+      {
+        "start": 147.833,
+        "end": 148.667,
+        "text": "gracias"
+      }
+    ]
+  },
+  {
+    "start": 148,
+    "end": 150,
+    "time": "02:28-02:30",
+    "text": "ya! ¡Vincho",
+    "context": "¡Mas gracias ya! / ¡Vincho el lugar!",
+    "words": [
+      {
+        "start": 148.667,
+        "end": 149.5,
+        "text": "ya!"
+      },
+      {
+        "start": 149.5,
+        "end": 150.833,
+        "text": "¡Vincho"
+      }
+    ]
+  },
+  {
+    "start": 150,
+    "end": 152,
+    "time": "02:30-02:32",
+    "text": "el",
+    "context": "¡Vincho el lugar!",
+    "words": [
+      {
+        "start": 150.833,
+        "end": 152.167,
+        "text": "el"
+      }
+    ]
+  },
+  {
+    "start": 152,
+    "end": 154,
+    "time": "02:32-02:34",
+    "text": "lugar! Con",
+    "context": "¡Vincho el lugar! / Con respecto y alegría.",
+    "words": [
+      {
+        "start": 152.167,
+        "end": 153.5,
+        "text": "lugar!"
+      },
+      {
+        "start": 153.5,
+        "end": 154.375,
+        "text": "Con"
+      }
+    ]
+  },
+  {
+    "start": 154,
+    "end": 156,
+    "time": "02:34-02:36",
+    "text": "respecto y",
+    "context": "Con respecto y alegría.",
+    "words": [
+      {
+        "start": 154.375,
+        "end": 155.25,
+        "text": "respecto"
+      },
+      {
+        "start": 155.25,
+        "end": 156.125,
+        "text": "y"
+      }
+    ]
+  },
+  {
+    "start": 156,
+    "end": 158,
+    "time": "02:36-02:38",
+    "text": "alegría. ¡Mas llena!",
+    "context": "Con respecto y alegría. / ¡Mas llena!",
+    "words": [
+      {
+        "start": 156.125,
+        "end": 157,
+        "text": "alegría."
+      },
+      {
+        "start": 157,
+        "end": 157.75,
+        "text": "¡Mas"
+      },
+      {
+        "start": 157.75,
+        "end": 158.5,
+        "text": "llena!"
+      }
+    ]
+  },
+  {
+    "start": 158,
+    "end": 160,
+    "time": "02:38-02:40",
+    "text": "",
+    "context": "¡Mas llena! / ¡Voy a viajar! [Música]",
+    "words": []
+  },
+  {
+    "start": 160,
+    "end": 162,
+    "time": "02:40-02:42",
+    "text": "",
+    "context": "¡Voy a viajar! [Música]",
+    "words": []
+  },
+  {
+    "start": 162,
+    "end": 164,
+    "time": "02:42-02:44",
+    "text": "",
+    "context": "",
+    "words": []
+  },
+  {
+    "start": 164,
+    "end": 165.96,
+    "time": "02:44-02:45",
+    "text": "",
+    "context": "",
+    "words": []
+  }
+]

@@ -1,0 +1,62 @@
+{
+  "slug": "dinocho-va-al-jardin",
+  "title": "Dinocho Va al Jardin | Cancion Infantil para la Adaptacion Escolar",
+  "description": "Dinocho va al jardin y siente muchas cosas a la vez: ganas de jugar, nervios y un poquito de tristeza al despedirse. Con ayuda de mama/papa y la maestra, aprende una rutina simple para sentirse acompanado: abrazo, beso, mano al corazon y respirar.\n\nUna cancion infantil para la adaptacion al jardin, el primer dia de escuela, despedidas dificiles y rutinas de entrada.\n\nEn este video:\n- Primer dia de jardin\n- Despedirse de mama o papa\n- Adaptacion escolar\n- Educacion emocional para ninos\n- Cancion infantil con Dinocho\n\nSuscribite a Padres en Accion para mas canciones infantiles, videos educativos y contenido seguro para toda la familia.\n\n#CancionesInfantiles #Dinocho #PrimerDiaDeJardin #AdaptacionEscolar #EducacionEmocional",
+  "tags": [
+    "canciones infantiles",
+    "dinocho",
+    "primer dia de jardin",
+    "adaptacion escolar",
+    "jardin de infantes",
+    "separacion de mama",
+    "ansiedad de separacion ninos",
+    "canciones para ninos",
+    "educacion emocional",
+    "videos para ninos",
+    "padres en accion"
+  ],
+  "categoryId": "1",
+  "privacyStatus": "private",
+  "madeForKids": true,
+  "language": "es",
+  "thumbnail": "03_assets/miniaturas/miniatura_jardin.png",
+  "audioDir": "03_assets/audio",
+  "output": "04_render/dinocho_va_al_jardin.mp4",
+  "format": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "videoCrf": 18,
+    "audioBitrate": "192k"
+  },
+  "motion": {
+    "enabled": true,
+    "zoom": 0.08,
+    "transitionDuration": 0.9,
+    "transitions": ["fade"],
+    "variants": ["zoomIn", "panRight", "zoomOut", "panLeft", "panDown", "panUp"]
+  },
+  "effects": {
+    "enabled": true,
+    "colorPop": true,
+    "sparkles": true,
+    "lightSweep": true,
+    "vignette": true,
+    "finale": true
+  },
+  "fitScenesToAudio": true,
+  "scenes": [
+    { "image": "03_assets/imagenes/01_mochila_nervios.png", "duration": 12, "note": "Dinocho se prepara con emocion y nervios." },
+    { "image": "03_assets/canvas/20_canvas_hoy_voy_al_jardin.png", "duration": 4, "note": "Transicion de tema." },
+    { "image": "03_assets/imagenes/02_llegada_jardin.png", "duration": 16, "note": "Llegada al jardin." },
+    { "image": "03_assets/imagenes/03_despedida_cuesta.png", "duration": 18, "note": "La despedida cuesta." },
+    { "image": "03_assets/canvas/21_canvas_te_voy_a_extranar.png", "duration": 4, "note": "Validar la emocion." },
+    { "image": "03_assets/imagenes/04_mano_al_corazon.png", "duration": 18, "note": "Rutina de calma." },
+    { "image": "03_assets/canvas/22_canvas_abrazo_beso_corazon.png", "duration": 4, "note": "Recordatorio de rutina." },
+    { "image": "03_assets/canvas/23_canvas_vuelves_vuelves.png", "duration": 4, "note": "Frase central de la cancion." },
+    { "image": "03_assets/imagenes/05_amigo_invita_jugar.png", "duration": 18, "note": "Entrar al juego." },
+    { "image": "03_assets/canvas/24_canvas_puedo_pedir_ayuda.png", "duration": 4, "note": "Herramienta emocional." },
+    { "image": "03_assets/imagenes/06_reencuentro_feliz.png", "duration": 20, "note": "Reencuentro feliz." },
+    { "image": "03_assets/canvas/25_canvas_el_amor_vuelve.png", "duration": 5, "note": "Cierre." }
+  ]
+}

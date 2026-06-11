@@ -1,0 +1,3756 @@
+[
+  {
+    "start": 0,
+    "end": 1,
+    "time": "00:00-00:01",
+    "text": "",
+    "context": "[Música]",
+    "words": []
+  },
+  {
+    "start": 1,
+    "end": 2,
+    "time": "00:01-00:02",
+    "text": "",
+    "context": "[Música]",
+    "words": []
+  },
+  {
+    "start": 2,
+    "end": 3,
+    "time": "00:02-00:03",
+    "text": "",
+    "context": "[Música]",
+    "words": []
+  },
+  {
+    "start": 3,
+    "end": 4,
+    "time": "00:03-00:04",
+    "text": "",
+    "context": "[Música]",
+    "words": []
+  },
+  {
+    "start": 4,
+    "end": 5,
+    "time": "00:04-00:05",
+    "text": "",
+    "context": "[Música]",
+    "words": []
+  },
+  {
+    "start": 5,
+    "end": 6,
+    "time": "00:05-00:06",
+    "text": "",
+    "context": "[Música]",
+    "words": []
+  },
+  {
+    "start": 6,
+    "end": 7,
+    "time": "00:06-00:07",
+    "text": "",
+    "context": "[Música]",
+    "words": []
+  },
+  {
+    "start": 7,
+    "end": 8,
+    "time": "00:07-00:08",
+    "text": "",
+    "context": "[Música]",
+    "words": []
+  },
+  {
+    "start": 8,
+    "end": 9,
+    "time": "00:08-00:09",
+    "text": "Hoy mi mochila",
+    "context": "Hoy mi mochila se hacha, me dice a partir de los que eran caminadas.",
+    "words": [
+      {
+        "start": 8,
+        "end": 8.357,
+        "text": "Hoy"
+      },
+      {
+        "start": 8.357,
+        "end": 8.714,
+        "text": "mi"
+      },
+      {
+        "start": 8.714,
+        "end": 9.071,
+        "text": "mochila"
+      }
+    ]
+  },
+  {
+    "start": 9,
+    "end": 10,
+    "time": "00:09-00:10",
+    "text": "se hacha, me",
+    "context": "Hoy mi mochila se hacha, me dice a partir de los que eran caminadas.",
+    "words": [
+      {
+        "start": 9.071,
+        "end": 9.429,
+        "text": "se"
+      },
+      {
+        "start": 9.429,
+        "end": 9.786,
+        "text": "hacha,"
+      },
+      {
+        "start": 9.786,
+        "end": 10.143,
+        "text": "me"
+      }
+    ]
+  },
+  {
+    "start": 10,
+    "end": 11,
+    "time": "00:10-00:11",
+    "text": "dice a partir",
+    "context": "Hoy mi mochila se hacha, me dice a partir de los que eran caminadas.",
+    "words": [
+      {
+        "start": 10.143,
+        "end": 10.5,
+        "text": "dice"
+      },
+      {
+        "start": 10.5,
+        "end": 10.857,
+        "text": "a"
+      },
+      {
+        "start": 10.857,
+        "end": 11.214,
+        "text": "partir"
+      }
+    ]
+  },
+  {
+    "start": 11,
+    "end": 12,
+    "time": "00:11-00:12",
+    "text": "de los que",
+    "context": "Hoy mi mochila se hacha, me dice a partir de los que eran caminadas.",
+    "words": [
+      {
+        "start": 11.214,
+        "end": 11.571,
+        "text": "de"
+      },
+      {
+        "start": 11.571,
+        "end": 11.929,
+        "text": "los"
+      },
+      {
+        "start": 11.929,
+        "end": 12.286,
+        "text": "que"
+      }
+    ]
+  },
+  {
+    "start": 12,
+    "end": 13,
+    "time": "00:12-00:13",
+    "text": "eran caminadas.",
+    "context": "Hoy mi mochila se hacha, me dice a partir de los que eran caminadas.",
+    "words": [
+      {
+        "start": 12.286,
+        "end": 12.643,
+        "text": "eran"
+      },
+      {
+        "start": 12.643,
+        "end": 13,
+        "text": "caminadas."
+      }
+    ]
+  },
+  {
+    "start": 13,
+    "end": 14,
+    "time": "00:13-00:14",
+    "text": "Hay una escuela",
+    "context": "Hay una escuela esperando, ¿me?",
+    "words": [
+      {
+        "start": 13,
+        "end": 13.4,
+        "text": "Hay"
+      },
+      {
+        "start": 13.4,
+        "end": 13.8,
+        "text": "una"
+      },
+      {
+        "start": 13.8,
+        "end": 14.2,
+        "text": "escuela"
+      }
+    ]
+  },
+  {
+    "start": 14,
+    "end": 15,
+    "time": "00:14-00:15",
+    "text": "esperando, ¿me?",
+    "context": "Hay una escuela esperando, ¿me?",
+    "words": [
+      {
+        "start": 14.2,
+        "end": 14.6,
+        "text": "esperando,"
+      },
+      {
+        "start": 14.6,
+        "end": 15,
+        "text": "¿me?"
+      }
+    ]
+  },
+  {
+    "start": 15,
+    "end": 16,
+    "time": "00:15-00:16",
+    "text": "Con mi",
+    "context": "Con mi color es para aprender.",
+    "words": [
+      {
+        "start": 15,
+        "end": 15.5,
+        "text": "Con"
+      },
+      {
+        "start": 15.5,
+        "end": 16,
+        "text": "mi"
+      }
+    ]
+  },
+  {
+    "start": 16,
+    "end": 17,
+    "time": "00:16-00:17",
+    "text": "color es",
+    "context": "Con mi color es para aprender.",
+    "words": [
+      {
+        "start": 16,
+        "end": 16.5,
+        "text": "color"
+      },
+      {
+        "start": 16.5,
+        "end": 17,
+        "text": "es"
+      }
+    ]
+  },
+  {
+    "start": 17,
+    "end": 18,
+    "time": "00:17-00:18",
+    "text": "para aprender.",
+    "context": "Con mi color es para aprender.",
+    "words": [
+      {
+        "start": 17,
+        "end": 17.5,
+        "text": "para"
+      },
+      {
+        "start": 17.5,
+        "end": 18,
+        "text": "aprender."
+      }
+    ]
+  },
+  {
+    "start": 18,
+    "end": 19,
+    "time": "00:18-00:19",
+    "text": "Yo tengo cosquillas en",
+    "context": "Yo tengo cosquillas en la panza así.",
+    "words": [
+      {
+        "start": 18,
+        "end": 18.286,
+        "text": "Yo"
+      },
+      {
+        "start": 18.286,
+        "end": 18.571,
+        "text": "tengo"
+      },
+      {
+        "start": 18.571,
+        "end": 18.857,
+        "text": "cosquillas"
+      },
+      {
+        "start": 18.857,
+        "end": 19.143,
+        "text": "en"
+      }
+    ]
+  },
+  {
+    "start": 19,
+    "end": 20,
+    "time": "00:19-00:20",
+    "text": "la panza así.",
+    "context": "Yo tengo cosquillas en la panza así.",
+    "words": [
+      {
+        "start": 19.143,
+        "end": 19.429,
+        "text": "la"
+      },
+      {
+        "start": 19.429,
+        "end": 19.714,
+        "text": "panza"
+      },
+      {
+        "start": 19.714,
+        "end": 20,
+        "text": "así."
+      }
+    ]
+  },
+  {
+    "start": 20,
+    "end": 21,
+    "time": "00:20-00:21",
+    "text": "Un poquito de nervios,",
+    "context": "Un poquito de nervios, y no hasta aquí con mi mano en el corazón.",
+    "words": [
+      {
+        "start": 20,
+        "end": 20.286,
+        "text": "Un"
+      },
+      {
+        "start": 20.286,
+        "end": 20.571,
+        "text": "poquito"
+      },
+      {
+        "start": 20.571,
+        "end": 20.857,
+        "text": "de"
+      },
+      {
+        "start": 20.857,
+        "end": 21.143,
+        "text": "nervios,"
+      }
+    ]
+  },
+  {
+    "start": 21,
+    "end": 22,
+    "time": "00:21-00:22",
+    "text": "y no hasta",
+    "context": "Un poquito de nervios, y no hasta aquí con mi mano en el corazón.",
+    "words": [
+      {
+        "start": 21.143,
+        "end": 21.429,
+        "text": "y"
+      },
+      {
+        "start": 21.429,
+        "end": 21.714,
+        "text": "no"
+      },
+      {
+        "start": 21.714,
+        "end": 22,
+        "text": "hasta"
+      }
+    ]
+  },
+  {
+    "start": 22,
+    "end": 23,
+    "time": "00:22-00:23",
+    "text": "aquí con mi mano",
+    "context": "Un poquito de nervios, y no hasta aquí con mi mano en el corazón.",
+    "words": [
+      {
+        "start": 22,
+        "end": 22.286,
+        "text": "aquí"
+      },
+      {
+        "start": 22.286,
+        "end": 22.571,
+        "text": "con"
+      },
+      {
+        "start": 22.571,
+        "end": 22.857,
+        "text": "mi"
+      },
+      {
+        "start": 22.857,
+        "end": 23.143,
+        "text": "mano"
+      }
+    ]
+  },
+  {
+    "start": 23,
+    "end": 24,
+    "time": "00:23-00:24",
+    "text": "en el corazón.",
+    "context": "Un poquito de nervios, y no hasta aquí con mi mano en el corazón.",
+    "words": [
+      {
+        "start": 23.143,
+        "end": 23.429,
+        "text": "en"
+      },
+      {
+        "start": 23.429,
+        "end": 23.714,
+        "text": "el"
+      },
+      {
+        "start": 23.714,
+        "end": 24,
+        "text": "corazón."
+      }
+    ]
+  },
+  {
+    "start": 24,
+    "end": 25,
+    "time": "00:24-00:25",
+    "text": "Espero que os",
+    "context": "Espero que os haya gustado y cantar esta canción",
+    "words": [
+      {
+        "start": 24,
+        "end": 24.378,
+        "text": "Espero"
+      },
+      {
+        "start": 24.378,
+        "end": 24.756,
+        "text": "que"
+      },
+      {
+        "start": 24.756,
+        "end": 25.133,
+        "text": "os"
+      }
+    ]
+  },
+  {
+    "start": 25,
+    "end": 26,
+    "time": "00:25-00:26",
+    "text": "haya gustado y",
+    "context": "Espero que os haya gustado y cantar esta canción",
+    "words": [
+      {
+        "start": 25.133,
+        "end": 25.511,
+        "text": "haya"
+      },
+      {
+        "start": 25.511,
+        "end": 25.889,
+        "text": "gustado"
+      },
+      {
+        "start": 25.889,
+        "end": 26.267,
+        "text": "y"
+      }
+    ]
+  },
+  {
+    "start": 26,
+    "end": 27,
+    "time": "00:26-00:27",
+    "text": "cantar esta",
+    "context": "Espero que os haya gustado y cantar esta canción",
+    "words": [
+      {
+        "start": 26.267,
+        "end": 26.644,
+        "text": "cantar"
+      },
+      {
+        "start": 26.644,
+        "end": 27.022,
+        "text": "esta"
+      }
+    ]
+  },
+  {
+    "start": 27,
+    "end": 28,
+    "time": "00:27-00:28",
+    "text": "canción Voy a",
+    "context": "Espero que os haya gustado y cantar esta canción / Voy a la escuela, voy a jugar, así tu al pastinto, voy a entrar",
+    "words": [
+      {
+        "start": 27.022,
+        "end": 27.4,
+        "text": "canción"
+      },
+      {
+        "start": 27.4,
+        "end": 27.729,
+        "text": "Voy"
+      },
+      {
+        "start": 27.729,
+        "end": 28.057,
+        "text": "a"
+      }
+    ]
+  },
+  {
+    "start": 28,
+    "end": 29,
+    "time": "00:28-00:29",
+    "text": "la escuela, voy",
+    "context": "Voy a la escuela, voy a jugar, así tu al pastinto, voy a entrar",
+    "words": [
+      {
+        "start": 28.057,
+        "end": 28.386,
+        "text": "la"
+      },
+      {
+        "start": 28.386,
+        "end": 28.714,
+        "text": "escuela,"
+      },
+      {
+        "start": 28.714,
+        "end": 29.043,
+        "text": "voy"
+      }
+    ]
+  },
+  {
+    "start": 29,
+    "end": 30,
+    "time": "00:29-00:30",
+    "text": "a jugar, así",
+    "context": "Voy a la escuela, voy a jugar, así tu al pastinto, voy a entrar",
+    "words": [
+      {
+        "start": 29.043,
+        "end": 29.371,
+        "text": "a"
+      },
+      {
+        "start": 29.371,
+        "end": 29.7,
+        "text": "jugar,"
+      },
+      {
+        "start": 29.7,
+        "end": 30.029,
+        "text": "así"
+      }
+    ]
+  },
+  {
+    "start": 30,
+    "end": 31,
+    "time": "00:30-00:31",
+    "text": "tu al pastinto,",
+    "context": "Voy a la escuela, voy a jugar, así tu al pastinto, voy a entrar",
+    "words": [
+      {
+        "start": 30.029,
+        "end": 30.357,
+        "text": "tu"
+      },
+      {
+        "start": 30.357,
+        "end": 30.686,
+        "text": "al"
+      },
+      {
+        "start": 30.686,
+        "end": 31.014,
+        "text": "pastinto,"
+      }
+    ]
+  },
+  {
+    "start": 31,
+    "end": 32,
+    "time": "00:31-00:32",
+    "text": "voy a entrar",
+    "context": "Voy a la escuela, voy a jugar, así tu al pastinto, voy a entrar",
+    "words": [
+      {
+        "start": 31.014,
+        "end": 31.343,
+        "text": "voy"
+      },
+      {
+        "start": 31.343,
+        "end": 31.671,
+        "text": "a"
+      },
+      {
+        "start": 31.671,
+        "end": 32,
+        "text": "entrar"
+      }
+    ]
+  },
+  {
+    "start": 32,
+    "end": 33,
+    "time": "00:32-00:33",
+    "text": "Si algo me",
+    "context": "Si algo me cuesta puedo pedir, un ayudidad para seguir, voy a la escuela",
+    "words": [
+      {
+        "start": 32,
+        "end": 32.429,
+        "text": "Si"
+      },
+      {
+        "start": 32.429,
+        "end": 32.857,
+        "text": "algo"
+      },
+      {
+        "start": 32.857,
+        "end": 33.286,
+        "text": "me"
+      }
+    ]
+  },
+  {
+    "start": 33,
+    "end": 34,
+    "time": "00:33-00:34",
+    "text": "cuesta puedo",
+    "context": "Si algo me cuesta puedo pedir, un ayudidad para seguir, voy a la escuela",
+    "words": [
+      {
+        "start": 33.286,
+        "end": 33.714,
+        "text": "cuesta"
+      },
+      {
+        "start": 33.714,
+        "end": 34.143,
+        "text": "puedo"
+      }
+    ]
+  },
+  {
+    "start": 34,
+    "end": 35,
+    "time": "00:34-00:35",
+    "text": "pedir, un",
+    "context": "Si algo me cuesta puedo pedir, un ayudidad para seguir, voy a la escuela",
+    "words": [
+      {
+        "start": 34.143,
+        "end": 34.571,
+        "text": "pedir,"
+      },
+      {
+        "start": 34.571,
+        "end": 35,
+        "text": "un"
+      }
+    ]
+  },
+  {
+    "start": 35,
+    "end": 36,
+    "time": "00:35-00:36",
+    "text": "ayudidad para seguir,",
+    "context": "Si algo me cuesta puedo pedir, un ayudidad para seguir, voy a la escuela",
+    "words": [
+      {
+        "start": 35,
+        "end": 35.429,
+        "text": "ayudidad"
+      },
+      {
+        "start": 35.429,
+        "end": 35.857,
+        "text": "para"
+      },
+      {
+        "start": 35.857,
+        "end": 36.286,
+        "text": "seguir,"
+      }
+    ]
+  },
+  {
+    "start": 36,
+    "end": 37,
+    "time": "00:36-00:37",
+    "text": "voy a",
+    "context": "Si algo me cuesta puedo pedir, un ayudidad para seguir, voy a la escuela",
+    "words": [
+      {
+        "start": 36.286,
+        "end": 36.714,
+        "text": "voy"
+      },
+      {
+        "start": 36.714,
+        "end": 37.143,
+        "text": "a"
+      }
+    ]
+  },
+  {
+    "start": 37,
+    "end": 38,
+    "time": "00:37-00:38",
+    "text": "la escuela",
+    "context": "Si algo me cuesta puedo pedir, un ayudidad para seguir, voy a la escuela",
+    "words": [
+      {
+        "start": 37.143,
+        "end": 37.571,
+        "text": "la"
+      },
+      {
+        "start": 37.571,
+        "end": 38,
+        "text": "escuela"
+      }
+    ]
+  },
+  {
+    "start": 38,
+    "end": 39,
+    "time": "00:38-00:39",
+    "text": "Que funciona, prendo",
+    "context": "Que funciona, prendo con risa y con canción",
+    "words": [
+      {
+        "start": 38,
+        "end": 38.45,
+        "text": "Que"
+      },
+      {
+        "start": 38.45,
+        "end": 38.9,
+        "text": "funciona,"
+      },
+      {
+        "start": 38.9,
+        "end": 39.35,
+        "text": "prendo"
+      }
+    ]
+  },
+  {
+    "start": 39,
+    "end": 40,
+    "time": "00:39-00:40",
+    "text": "con risa",
+    "context": "Que funciona, prendo con risa y con canción",
+    "words": [
+      {
+        "start": 39.35,
+        "end": 39.8,
+        "text": "con"
+      },
+      {
+        "start": 39.8,
+        "end": 40.25,
+        "text": "risa"
+      }
+    ]
+  },
+  {
+    "start": 40,
+    "end": 41,
+    "time": "00:40-00:41",
+    "text": "y con",
+    "context": "Que funciona, prendo con risa y con canción",
+    "words": [
+      {
+        "start": 40.25,
+        "end": 40.7,
+        "text": "y"
+      },
+      {
+        "start": 40.7,
+        "end": 41.15,
+        "text": "con"
+      }
+    ]
+  },
+  {
+    "start": 41,
+    "end": 42,
+    "time": "00:41-00:42",
+    "text": "canción Con",
+    "context": "Que funciona, prendo con risa y con canción / Con mi noche puedo intentar mi luz, te dan me va a acompañar.",
+    "words": [
+      {
+        "start": 41.15,
+        "end": 41.6,
+        "text": "canción"
+      },
+      {
+        "start": 41.6,
+        "end": 42.015,
+        "text": "Con"
+      }
+    ]
+  },
+  {
+    "start": 42,
+    "end": 43,
+    "time": "00:42-00:43",
+    "text": "mi noche puedo",
+    "context": "Con mi noche puedo intentar mi luz, te dan me va a acompañar.",
+    "words": [
+      {
+        "start": 42.015,
+        "end": 42.431,
+        "text": "mi"
+      },
+      {
+        "start": 42.431,
+        "end": 42.846,
+        "text": "noche"
+      },
+      {
+        "start": 42.846,
+        "end": 43.262,
+        "text": "puedo"
+      }
+    ]
+  },
+  {
+    "start": 43,
+    "end": 44,
+    "time": "00:43-00:44",
+    "text": "intentar mi",
+    "context": "Con mi noche puedo intentar mi luz, te dan me va a acompañar.",
+    "words": [
+      {
+        "start": 43.262,
+        "end": 43.677,
+        "text": "intentar"
+      },
+      {
+        "start": 43.677,
+        "end": 44.092,
+        "text": "mi"
+      }
+    ]
+  },
+  {
+    "start": 44,
+    "end": 45,
+    "time": "00:44-00:45",
+    "text": "luz, te dan",
+    "context": "Con mi noche puedo intentar mi luz, te dan me va a acompañar.",
+    "words": [
+      {
+        "start": 44.092,
+        "end": 44.508,
+        "text": "luz,"
+      },
+      {
+        "start": 44.508,
+        "end": 44.923,
+        "text": "te"
+      },
+      {
+        "start": 44.923,
+        "end": 45.338,
+        "text": "dan"
+      }
+    ]
+  },
+  {
+    "start": 45,
+    "end": 46,
+    "time": "00:45-00:46",
+    "text": "me va",
+    "context": "Con mi noche puedo intentar mi luz, te dan me va a acompañar.",
+    "words": [
+      {
+        "start": 45.338,
+        "end": 45.754,
+        "text": "me"
+      },
+      {
+        "start": 45.754,
+        "end": 46.169,
+        "text": "va"
+      }
+    ]
+  },
+  {
+    "start": 46,
+    "end": 47,
+    "time": "00:46-00:47",
+    "text": "a acompañar.",
+    "context": "Con mi noche puedo intentar mi luz, te dan me va a acompañar.",
+    "words": [
+      {
+        "start": 46.169,
+        "end": 46.585,
+        "text": "a"
+      },
+      {
+        "start": 46.585,
+        "end": 47,
+        "text": "acompañar."
+      }
+    ]
+  },
+  {
+    "start": 47,
+    "end": 48,
+    "time": "00:47-00:48",
+    "text": "",
+    "context": "",
+    "words": []
+  },
+  {
+    "start": 48,
+    "end": 49,
+    "time": "00:48-00:49",
+    "text": "",
+    "context": "",
+    "words": []
+  },
+  {
+    "start": 49,
+    "end": 50,
+    "time": "00:49-00:50",
+    "text": "",
+    "context": "",
+    "words": []
+  },
+  {
+    "start": 50,
+    "end": 51,
+    "time": "00:50-00:51",
+    "text": "",
+    "context": "",
+    "words": []
+  },
+  {
+    "start": 51,
+    "end": 52,
+    "time": "00:51-00:52",
+    "text": "",
+    "context": "",
+    "words": []
+  },
+  {
+    "start": 52,
+    "end": 53,
+    "time": "00:52-00:53",
+    "text": "",
+    "context": "",
+    "words": []
+  },
+  {
+    "start": 53,
+    "end": 54,
+    "time": "00:53-00:54",
+    "text": "",
+    "context": "",
+    "words": []
+  },
+  {
+    "start": 54,
+    "end": 55,
+    "time": "00:54-00:55",
+    "text": "",
+    "context": "",
+    "words": []
+  },
+  {
+    "start": 55,
+    "end": 56,
+    "time": "00:55-00:56",
+    "text": "La maestra",
+    "context": "La maestra dice \"Hola, mi noche\".",
+    "words": [
+      {
+        "start": 55,
+        "end": 55.5,
+        "text": "La"
+      },
+      {
+        "start": 55.5,
+        "end": 56,
+        "text": "maestra"
+      }
+    ]
+  },
+  {
+    "start": 56,
+    "end": 57,
+    "time": "00:56-00:57",
+    "text": "dice \"Hola,",
+    "context": "La maestra dice \"Hola, mi noche\".",
+    "words": [
+      {
+        "start": 56,
+        "end": 56.5,
+        "text": "dice"
+      },
+      {
+        "start": 56.5,
+        "end": 57,
+        "text": "\"Hola,"
+      }
+    ]
+  },
+  {
+    "start": 57,
+    "end": 58,
+    "time": "00:57-00:58",
+    "text": "mi noche\".",
+    "context": "La maestra dice \"Hola, mi noche\".",
+    "words": [
+      {
+        "start": 57,
+        "end": 57.5,
+        "text": "mi"
+      },
+      {
+        "start": 57.5,
+        "end": 58,
+        "text": "noche\"."
+      }
+    ]
+  },
+  {
+    "start": 58,
+    "end": 59,
+    "time": "00:58-00:59",
+    "text": "Yo respondo con",
+    "context": "Yo respondo con objetos de asumbros.",
+    "words": [
+      {
+        "start": 58,
+        "end": 58.333,
+        "text": "Yo"
+      },
+      {
+        "start": 58.333,
+        "end": 58.667,
+        "text": "respondo"
+      },
+      {
+        "start": 58.667,
+        "end": 59,
+        "text": "con"
+      }
+    ]
+  },
+  {
+    "start": 59,
+    "end": 60,
+    "time": "00:59-01:00",
+    "text": "objetos de asumbros.",
+    "context": "Yo respondo con objetos de asumbros.",
+    "words": [
+      {
+        "start": 59,
+        "end": 59.333,
+        "text": "objetos"
+      },
+      {
+        "start": 59.333,
+        "end": 59.667,
+        "text": "de"
+      },
+      {
+        "start": 59.667,
+        "end": 60,
+        "text": "asumbros."
+      }
+    ]
+  },
+  {
+    "start": 60,
+    "end": 61,
+    "time": "01:00-01:01",
+    "text": "Hay el encuentro",
+    "context": "Hay el encuentro sin gran pizarro.",
+    "words": [
+      {
+        "start": 60,
+        "end": 60.333,
+        "text": "Hay"
+      },
+      {
+        "start": 60.333,
+        "end": 60.667,
+        "text": "el"
+      },
+      {
+        "start": 60.667,
+        "end": 61,
+        "text": "encuentro"
+      }
+    ]
+  },
+  {
+    "start": 61,
+    "end": 62,
+    "time": "01:01-01:02",
+    "text": "sin gran pizarro.",
+    "context": "Hay el encuentro sin gran pizarro.",
+    "words": [
+      {
+        "start": 61,
+        "end": 61.333,
+        "text": "sin"
+      },
+      {
+        "start": 61.333,
+        "end": 61.667,
+        "text": "gran"
+      },
+      {
+        "start": 61.667,
+        "end": 62,
+        "text": "pizarro."
+      }
+    ]
+  },
+  {
+    "start": 62,
+    "end": 63,
+    "time": "01:02-01:03",
+    "text": "Hay nuevos amigos",
+    "context": "Hay nuevos amigos en la canción.",
+    "words": [
+      {
+        "start": 62,
+        "end": 62.333,
+        "text": "Hay"
+      },
+      {
+        "start": 62.333,
+        "end": 62.667,
+        "text": "nuevos"
+      },
+      {
+        "start": 62.667,
+        "end": 63,
+        "text": "amigos"
+      }
+    ]
+  },
+  {
+    "start": 63,
+    "end": 64,
+    "time": "01:03-01:04",
+    "text": "en la canción.",
+    "context": "Hay nuevos amigos en la canción.",
+    "words": [
+      {
+        "start": 63,
+        "end": 63.333,
+        "text": "en"
+      },
+      {
+        "start": 63.333,
+        "end": 63.667,
+        "text": "la"
+      },
+      {
+        "start": 63.667,
+        "end": 64,
+        "text": "canción."
+      }
+    ]
+  },
+  {
+    "start": 64,
+    "end": 65,
+    "time": "01:04-01:05",
+    "text": "Sin",
+    "context": "Sin un mensaje, le digo mi ayuda. Hay un respeto en un tiempono con risco en canción.",
+    "words": [
+      {
+        "start": 64,
+        "end": 65.407,
+        "text": "Sin"
+      }
+    ]
+  },
+  {
+    "start": 65,
+    "end": 66,
+    "time": "01:05-01:06",
+    "text": "un",
+    "context": "Sin un mensaje, le digo mi ayuda. Hay un respeto en un tiempono con risco en canción.",
+    "words": [
+      {
+        "start": 65.407,
+        "end": 66.814,
+        "text": "un"
+      }
+    ]
+  },
+  {
+    "start": 66,
+    "end": 67,
+    "time": "01:06-01:07",
+    "text": "mensaje,",
+    "context": "Sin un mensaje, le digo mi ayuda. Hay un respeto en un tiempono con risco en canción.",
+    "words": [
+      {
+        "start": 66.814,
+        "end": 68.221,
+        "text": "mensaje,"
+      }
+    ]
+  },
+  {
+    "start": 67,
+    "end": 68,
+    "time": "01:07-01:08",
+    "text": "",
+    "context": "Sin un mensaje, le digo mi ayuda. Hay un respeto en un tiempono con risco en canción.",
+    "words": []
+  },
+  {
+    "start": 68,
+    "end": 69,
+    "time": "01:08-01:09",
+    "text": "le",
+    "context": "Sin un mensaje, le digo mi ayuda. Hay un respeto en un tiempono con risco en canción.",
+    "words": [
+      {
+        "start": 68.221,
+        "end": 69.628,
+        "text": "le"
+      }
+    ]
+  },
+  {
+    "start": 69,
+    "end": 70,
+    "time": "01:09-01:10",
+    "text": "digo",
+    "context": "Sin un mensaje, le digo mi ayuda. Hay un respeto en un tiempono con risco en canción.",
+    "words": [
+      {
+        "start": 69.628,
+        "end": 71.035,
+        "text": "digo"
+      }
+    ]
+  },
+  {
+    "start": 70,
+    "end": 71,
+    "time": "01:10-01:11",
+    "text": "",
+    "context": "Sin un mensaje, le digo mi ayuda. Hay un respeto en un tiempono con risco en canción.",
+    "words": []
+  },
+  {
+    "start": 71,
+    "end": 72,
+    "time": "01:11-01:12",
+    "text": "mi",
+    "context": "Sin un mensaje, le digo mi ayuda. Hay un respeto en un tiempono con risco en canción.",
+    "words": [
+      {
+        "start": 71.035,
+        "end": 72.442,
+        "text": "mi"
+      }
+    ]
+  },
+  {
+    "start": 72,
+    "end": 73,
+    "time": "01:12-01:13",
+    "text": "ayuda.",
+    "context": "Sin un mensaje, le digo mi ayuda. Hay un respeto en un tiempono con risco en canción.",
+    "words": [
+      {
+        "start": 72.442,
+        "end": 73.849,
+        "text": "ayuda."
+      }
+    ]
+  },
+  {
+    "start": 73,
+    "end": 74,
+    "time": "01:13-01:14",
+    "text": "Hay",
+    "context": "Sin un mensaje, le digo mi ayuda. Hay un respeto en un tiempono con risco en canción.",
+    "words": [
+      {
+        "start": 73.849,
+        "end": 75.256,
+        "text": "Hay"
+      }
+    ]
+  },
+  {
+    "start": 74,
+    "end": 75,
+    "time": "01:14-01:15",
+    "text": "",
+    "context": "Sin un mensaje, le digo mi ayuda. Hay un respeto en un tiempono con risco en canción.",
+    "words": []
+  },
+  {
+    "start": 75,
+    "end": 76,
+    "time": "01:15-01:16",
+    "text": "un",
+    "context": "Sin un mensaje, le digo mi ayuda. Hay un respeto en un tiempono con risco en canción.",
+    "words": [
+      {
+        "start": 75.256,
+        "end": 76.664,
+        "text": "un"
+      }
+    ]
+  },
+  {
+    "start": 76,
+    "end": 77,
+    "time": "01:16-01:17",
+    "text": "respeto",
+    "context": "Sin un mensaje, le digo mi ayuda. Hay un respeto en un tiempono con risco en canción.",
+    "words": [
+      {
+        "start": 76.664,
+        "end": 78.071,
+        "text": "respeto"
+      }
+    ]
+  },
+  {
+    "start": 77,
+    "end": 78,
+    "time": "01:17-01:18",
+    "text": "",
+    "context": "Sin un mensaje, le digo mi ayuda. Hay un respeto en un tiempono con risco en canción.",
+    "words": []
+  },
+  {
+    "start": 78,
+    "end": 79,
+    "time": "01:18-01:19",
+    "text": "en",
+    "context": "Sin un mensaje, le digo mi ayuda. Hay un respeto en un tiempono con risco en canción.",
+    "words": [
+      {
+        "start": 78.071,
+        "end": 79.478,
+        "text": "en"
+      }
+    ]
+  },
+  {
+    "start": 79,
+    "end": 80,
+    "time": "01:19-01:20",
+    "text": "un",
+    "context": "Sin un mensaje, le digo mi ayuda. Hay un respeto en un tiempono con risco en canción.",
+    "words": [
+      {
+        "start": 79.478,
+        "end": 80.885,
+        "text": "un"
+      }
+    ]
+  },
+  {
+    "start": 80,
+    "end": 81,
+    "time": "01:20-01:21",
+    "text": "tiempono",
+    "context": "Sin un mensaje, le digo mi ayuda. Hay un respeto en un tiempono con risco en canción.",
+    "words": [
+      {
+        "start": 80.885,
+        "end": 82.292,
+        "text": "tiempono"
+      }
+    ]
+  },
+  {
+    "start": 81,
+    "end": 82,
+    "time": "01:21-01:22",
+    "text": "",
+    "context": "Sin un mensaje, le digo mi ayuda. Hay un respeto en un tiempono con risco en canción.",
+    "words": []
+  },
+  {
+    "start": 82,
+    "end": 83,
+    "time": "01:22-01:23",
+    "text": "con",
+    "context": "Sin un mensaje, le digo mi ayuda. Hay un respeto en un tiempono con risco en canción.",
+    "words": [
+      {
+        "start": 82.292,
+        "end": 83.699,
+        "text": "con"
+      }
+    ]
+  },
+  {
+    "start": 83,
+    "end": 84,
+    "time": "01:23-01:24",
+    "text": "risco",
+    "context": "Sin un mensaje, le digo mi ayuda. Hay un respeto en un tiempono con risco en canción.",
+    "words": [
+      {
+        "start": 83.699,
+        "end": 85.106,
+        "text": "risco"
+      }
+    ]
+  },
+  {
+    "start": 84,
+    "end": 85,
+    "time": "01:24-01:25",
+    "text": "",
+    "context": "Sin un mensaje, le digo mi ayuda. Hay un respeto en un tiempono con risco en canción.",
+    "words": []
+  },
+  {
+    "start": 85,
+    "end": 86,
+    "time": "01:25-01:26",
+    "text": "en",
+    "context": "Sin un mensaje, le digo mi ayuda. Hay un respeto en un tiempono con risco en canción.",
+    "words": [
+      {
+        "start": 85.106,
+        "end": 86.513,
+        "text": "en"
+      }
+    ]
+  },
+  {
+    "start": 86,
+    "end": 87,
+    "time": "01:26-01:27",
+    "text": "canción.",
+    "context": "Sin un mensaje, le digo mi ayuda. Hay un respeto en un tiempono con risco en canción.",
+    "words": [
+      {
+        "start": 86.513,
+        "end": 87.92,
+        "text": "canción."
+      }
+    ]
+  },
+  {
+    "start": 87,
+    "end": 88,
+    "time": "01:27-01:28",
+    "text": "Con",
+    "context": "Sin un mensaje, le digo mi ayuda. Hay un respeto en un tiempono con risco en canción. / Con ti no puedo intentar miros, que también va a acompañar.",
+    "words": [
+      {
+        "start": 87.92,
+        "end": 88.335,
+        "text": "Con"
+      }
+    ]
+  },
+  {
+    "start": 88,
+    "end": 89,
+    "time": "01:28-01:29",
+    "text": "ti no",
+    "context": "Con ti no puedo intentar miros, que también va a acompañar.",
+    "words": [
+      {
+        "start": 88.335,
+        "end": 88.749,
+        "text": "ti"
+      },
+      {
+        "start": 88.749,
+        "end": 89.164,
+        "text": "no"
+      }
+    ]
+  },
+  {
+    "start": 89,
+    "end": 90,
+    "time": "01:29-01:30",
+    "text": "puedo intentar miros,",
+    "context": "Con ti no puedo intentar miros, que también va a acompañar.",
+    "words": [
+      {
+        "start": 89.164,
+        "end": 89.578,
+        "text": "puedo"
+      },
+      {
+        "start": 89.578,
+        "end": 89.993,
+        "text": "intentar"
+      },
+      {
+        "start": 89.993,
+        "end": 90.407,
+        "text": "miros,"
+      }
+    ]
+  },
+  {
+    "start": 90,
+    "end": 91,
+    "time": "01:30-01:31",
+    "text": "que también",
+    "context": "Con ti no puedo intentar miros, que también va a acompañar.",
+    "words": [
+      {
+        "start": 90.407,
+        "end": 90.822,
+        "text": "que"
+      },
+      {
+        "start": 90.822,
+        "end": 91.236,
+        "text": "también"
+      }
+    ]
+  },
+  {
+    "start": 91,
+    "end": 92,
+    "time": "01:31-01:32",
+    "text": "va a",
+    "context": "Con ti no puedo intentar miros, que también va a acompañar.",
+    "words": [
+      {
+        "start": 91.236,
+        "end": 91.651,
+        "text": "va"
+      },
+      {
+        "start": 91.651,
+        "end": 92.065,
+        "text": "a"
+      }
+    ]
+  },
+  {
+    "start": 92,
+    "end": 93,
+    "time": "01:32-01:33",
+    "text": "acompañar. En el",
+    "context": "Con ti no puedo intentar miros, que también va a acompañar. / En el recreo, correo feliz con parte o bloque,",
+    "words": [
+      {
+        "start": 92.065,
+        "end": 92.48,
+        "text": "acompañar."
+      },
+      {
+        "start": 92.48,
+        "end": 92.916,
+        "text": "En"
+      },
+      {
+        "start": 92.916,
+        "end": 93.351,
+        "text": "el"
+      }
+    ]
+  },
+  {
+    "start": 93,
+    "end": 94,
+    "time": "01:33-01:34",
+    "text": "recreo, correo",
+    "context": "En el recreo, correo feliz con parte o bloque,",
+    "words": [
+      {
+        "start": 93.351,
+        "end": 93.787,
+        "text": "recreo,"
+      },
+      {
+        "start": 93.787,
+        "end": 94.222,
+        "text": "correo"
+      }
+    ]
+  },
+  {
+    "start": 94,
+    "end": 95,
+    "time": "01:34-01:35",
+    "text": "feliz con",
+    "context": "En el recreo, correo feliz con parte o bloque,",
+    "words": [
+      {
+        "start": 94.222,
+        "end": 94.658,
+        "text": "feliz"
+      },
+      {
+        "start": 94.658,
+        "end": 95.093,
+        "text": "con"
+      }
+    ]
+  },
+  {
+    "start": 95,
+    "end": 96,
+    "time": "01:35-01:36",
+    "text": "parte o bloque,",
+    "context": "En el recreo, correo feliz con parte o bloque,",
+    "words": [
+      {
+        "start": 95.093,
+        "end": 95.529,
+        "text": "parte"
+      },
+      {
+        "start": 95.529,
+        "end": 95.964,
+        "text": "o"
+      },
+      {
+        "start": 95.964,
+        "end": 96.4,
+        "text": "bloque,"
+      }
+    ]
+  },
+  {
+    "start": 96,
+    "end": 97,
+    "time": "01:36-01:37",
+    "text": "que es",
+    "context": "En el recreo, correo feliz con parte o bloque, / que es cuanto hasta mil y extraño, poquito,",
+    "words": [
+      {
+        "start": 96.4,
+        "end": 96.7,
+        "text": "que"
+      },
+      {
+        "start": 96.7,
+        "end": 97,
+        "text": "es"
+      }
+    ]
+  },
+  {
+    "start": 97,
+    "end": 98,
+    "time": "01:37-01:38",
+    "text": "cuanto hasta mil y",
+    "context": "que es cuanto hasta mil y extraño, poquito,",
+    "words": [
+      {
+        "start": 97,
+        "end": 97.3,
+        "text": "cuanto"
+      },
+      {
+        "start": 97.3,
+        "end": 97.6,
+        "text": "hasta"
+      },
+      {
+        "start": 97.6,
+        "end": 97.9,
+        "text": "mil"
+      },
+      {
+        "start": 97.9,
+        "end": 98.2,
+        "text": "y"
+      }
+    ]
+  },
+  {
+    "start": 98,
+    "end": 99,
+    "time": "01:38-01:39",
+    "text": "extraño, poquito, sé",
+    "context": "que es cuanto hasta mil y extraño, poquito, / sé que hacer respiro, lento y vuelvo a aprender.",
+    "words": [
+      {
+        "start": 98.2,
+        "end": 98.5,
+        "text": "extraño,"
+      },
+      {
+        "start": 98.5,
+        "end": 98.8,
+        "text": "poquito,"
+      },
+      {
+        "start": 98.8,
+        "end": 99.2,
+        "text": "sé"
+      }
+    ]
+  },
+  {
+    "start": 99,
+    "end": 100,
+    "time": "01:39-01:40",
+    "text": "que hacer",
+    "context": "sé que hacer respiro, lento y vuelvo a aprender.",
+    "words": [
+      {
+        "start": 99.2,
+        "end": 99.6,
+        "text": "que"
+      },
+      {
+        "start": 99.6,
+        "end": 100,
+        "text": "hacer"
+      }
+    ]
+  },
+  {
+    "start": 100,
+    "end": 101,
+    "time": "01:40-01:41",
+    "text": "respiro, lento y",
+    "context": "sé que hacer respiro, lento y vuelvo a aprender.",
+    "words": [
+      {
+        "start": 100,
+        "end": 100.4,
+        "text": "respiro,"
+      },
+      {
+        "start": 100.4,
+        "end": 100.8,
+        "text": "lento"
+      },
+      {
+        "start": 100.8,
+        "end": 101.2,
+        "text": "y"
+      }
+    ]
+  },
+  {
+    "start": 101,
+    "end": 102,
+    "time": "01:41-01:42",
+    "text": "vuelvo a",
+    "context": "sé que hacer respiro, lento y vuelvo a aprender.",
+    "words": [
+      {
+        "start": 101.2,
+        "end": 101.6,
+        "text": "vuelvo"
+      },
+      {
+        "start": 101.6,
+        "end": 102,
+        "text": "a"
+      }
+    ]
+  },
+  {
+    "start": 102,
+    "end": 103,
+    "time": "01:42-01:43",
+    "text": "aprender.",
+    "context": "sé que hacer respiro, lento y vuelvo a aprender.",
+    "words": [
+      {
+        "start": 102,
+        "end": 102.4,
+        "text": "aprender."
+      }
+    ]
+  },
+  {
+    "start": 103,
+    "end": 104,
+    "time": "01:43-01:44",
+    "text": "La escuela es grande, yo también creo jugarlo, Y lo que me voy a hacer es que me",
+    "context": "La escuela es grande, yo también creo jugarlo, Y lo que me voy a hacer es que me voy a hacer un poco de de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer",
+    "words": [
+      {
+        "start": 103.6,
+        "end": 103.623,
+        "text": "La"
+      },
+      {
+        "start": 103.623,
+        "end": 103.645,
+        "text": "escuela"
+      },
+      {
+        "start": 103.645,
+        "end": 103.668,
+        "text": "es"
+      },
+      {
+        "start": 103.668,
+        "end": 103.69,
+        "text": "grande,"
+      },
+      {
+        "start": 103.69,
+        "end": 103.713,
+        "text": "yo"
+      },
+      {
+        "start": 103.713,
+        "end": 103.735,
+        "text": "también"
+      },
+      {
+        "start": 103.735,
+        "end": 103.758,
+        "text": "creo"
+      },
+      {
+        "start": 103.758,
+        "end": 103.781,
+        "text": "jugarlo,"
+      },
+      {
+        "start": 103.781,
+        "end": 103.803,
+        "text": "Y"
+      },
+      {
+        "start": 103.803,
+        "end": 103.826,
+        "text": "lo"
+      },
+      {
+        "start": 103.826,
+        "end": 103.848,
+        "text": "que"
+      },
+      {
+        "start": 103.848,
+        "end": 103.871,
+        "text": "me"
+      },
+      {
+        "start": 103.871,
+        "end": 103.894,
+        "text": "voy"
+      },
+      {
+        "start": 103.894,
+        "end": 103.916,
+        "text": "a"
+      },
+      {
+        "start": 103.916,
+        "end": 103.939,
+        "text": "hacer"
+      },
+      {
+        "start": 103.939,
+        "end": 103.961,
+        "text": "es"
+      },
+      {
+        "start": 103.961,
+        "end": 103.984,
+        "text": "que"
+      },
+      {
+        "start": 103.984,
+        "end": 104.006,
+        "text": "me"
+      }
+    ]
+  },
+  {
+    "start": 104,
+    "end": 105,
+    "time": "01:44-01:45",
+    "text": "voy a hacer un poco de de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer",
+    "context": "La escuela es grande, yo también creo jugarlo, Y lo que me voy a hacer es que me voy a hacer un poco de de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer",
+    "words": [
+      {
+        "start": 104.006,
+        "end": 104.029,
+        "text": "voy"
+      },
+      {
+        "start": 104.029,
+        "end": 104.052,
+        "text": "a"
+      },
+      {
+        "start": 104.052,
+        "end": 104.074,
+        "text": "hacer"
+      },
+      {
+        "start": 104.074,
+        "end": 104.097,
+        "text": "un"
+      },
+      {
+        "start": 104.097,
+        "end": 104.119,
+        "text": "poco"
+      },
+      {
+        "start": 104.119,
+        "end": 104.142,
+        "text": "de"
+      },
+      {
+        "start": 104.142,
+        "end": 104.165,
+        "text": "de"
+      },
+      {
+        "start": 104.165,
+        "end": 104.187,
+        "text": "que"
+      },
+      {
+        "start": 104.187,
+        "end": 104.21,
+        "text": "me"
+      },
+      {
+        "start": 104.21,
+        "end": 104.232,
+        "text": "voy"
+      },
+      {
+        "start": 104.232,
+        "end": 104.255,
+        "text": "a"
+      },
+      {
+        "start": 104.255,
+        "end": 104.277,
+        "text": "hacer"
+      },
+      {
+        "start": 104.277,
+        "end": 104.3,
+        "text": "un"
+      },
+      {
+        "start": 104.3,
+        "end": 104.323,
+        "text": "poco"
+      },
+      {
+        "start": 104.323,
+        "end": 104.345,
+        "text": "de"
+      },
+      {
+        "start": 104.345,
+        "end": 104.368,
+        "text": "que"
+      },
+      {
+        "start": 104.368,
+        "end": 104.39,
+        "text": "me"
+      },
+      {
+        "start": 104.39,
+        "end": 104.413,
+        "text": "voy"
+      },
+      {
+        "start": 104.413,
+        "end": 104.435,
+        "text": "a"
+      },
+      {
+        "start": 104.435,
+        "end": 104.458,
+        "text": "hacer"
+      },
+      {
+        "start": 104.458,
+        "end": 104.481,
+        "text": "un"
+      },
+      {
+        "start": 104.481,
+        "end": 104.503,
+        "text": "poco"
+      },
+      {
+        "start": 104.503,
+        "end": 104.526,
+        "text": "de"
+      },
+      {
+        "start": 104.526,
+        "end": 104.548,
+        "text": "que"
+      },
+      {
+        "start": 104.548,
+        "end": 104.571,
+        "text": "me"
+      },
+      {
+        "start": 104.571,
+        "end": 104.594,
+        "text": "voy"
+      },
+      {
+        "start": 104.594,
+        "end": 104.616,
+        "text": "a"
+      },
+      {
+        "start": 104.616,
+        "end": 104.639,
+        "text": "hacer"
+      },
+      {
+        "start": 104.639,
+        "end": 104.661,
+        "text": "un"
+      },
+      {
+        "start": 104.661,
+        "end": 104.684,
+        "text": "poco"
+      },
+      {
+        "start": 104.684,
+        "end": 104.706,
+        "text": "de"
+      },
+      {
+        "start": 104.706,
+        "end": 104.729,
+        "text": "que"
+      },
+      {
+        "start": 104.729,
+        "end": 104.752,
+        "text": "me"
+      },
+      {
+        "start": 104.752,
+        "end": 104.774,
+        "text": "voy"
+      },
+      {
+        "start": 104.774,
+        "end": 104.797,
+        "text": "a"
+      },
+      {
+        "start": 104.797,
+        "end": 104.819,
+        "text": "hacer"
+      },
+      {
+        "start": 104.819,
+        "end": 104.842,
+        "text": "un"
+      },
+      {
+        "start": 104.842,
+        "end": 104.865,
+        "text": "poco"
+      },
+      {
+        "start": 104.865,
+        "end": 104.887,
+        "text": "de"
+      },
+      {
+        "start": 104.887,
+        "end": 104.91,
+        "text": "que"
+      },
+      {
+        "start": 104.91,
+        "end": 104.932,
+        "text": "me"
+      },
+      {
+        "start": 104.932,
+        "end": 104.955,
+        "text": "voy"
+      },
+      {
+        "start": 104.955,
+        "end": 104.977,
+        "text": "a"
+      },
+      {
+        "start": 104.977,
+        "end": 105,
+        "text": "hacer"
+      }
+    ]
+  },
+  {
+    "start": 105,
+    "end": 106,
+    "time": "01:45-01:46",
+    "text": "que me voy a hacer un poco de que me voy a",
+    "context": "que me voy a hacer un poco de que me voy a",
+    "words": [
+      {
+        "start": 105,
+        "end": 105.083,
+        "text": "que"
+      },
+      {
+        "start": 105.083,
+        "end": 105.167,
+        "text": "me"
+      },
+      {
+        "start": 105.167,
+        "end": 105.25,
+        "text": "voy"
+      },
+      {
+        "start": 105.25,
+        "end": 105.333,
+        "text": "a"
+      },
+      {
+        "start": 105.333,
+        "end": 105.417,
+        "text": "hacer"
+      },
+      {
+        "start": 105.417,
+        "end": 105.5,
+        "text": "un"
+      },
+      {
+        "start": 105.5,
+        "end": 105.583,
+        "text": "poco"
+      },
+      {
+        "start": 105.583,
+        "end": 105.667,
+        "text": "de"
+      },
+      {
+        "start": 105.667,
+        "end": 105.75,
+        "text": "que"
+      },
+      {
+        "start": 105.75,
+        "end": 105.833,
+        "text": "me"
+      },
+      {
+        "start": 105.833,
+        "end": 105.917,
+        "text": "voy"
+      },
+      {
+        "start": 105.917,
+        "end": 106,
+        "text": "a"
+      }
+    ]
+  },
+  {
+    "start": 106,
+    "end": 107,
+    "time": "01:46-01:47",
+    "text": "hacer un poco de que me voy",
+    "context": "hacer un poco de que me voy a hacer un poco de que me",
+    "words": [
+      {
+        "start": 106,
+        "end": 106.143,
+        "text": "hacer"
+      },
+      {
+        "start": 106.143,
+        "end": 106.286,
+        "text": "un"
+      },
+      {
+        "start": 106.286,
+        "end": 106.429,
+        "text": "poco"
+      },
+      {
+        "start": 106.429,
+        "end": 106.571,
+        "text": "de"
+      },
+      {
+        "start": 106.571,
+        "end": 106.714,
+        "text": "que"
+      },
+      {
+        "start": 106.714,
+        "end": 106.857,
+        "text": "me"
+      },
+      {
+        "start": 106.857,
+        "end": 107,
+        "text": "voy"
+      }
+    ]
+  },
+  {
+    "start": 107,
+    "end": 108,
+    "time": "01:47-01:48",
+    "text": "a hacer un poco de que me",
+    "context": "hacer un poco de que me voy a hacer un poco de que me",
+    "words": [
+      {
+        "start": 107,
+        "end": 107.143,
+        "text": "a"
+      },
+      {
+        "start": 107.143,
+        "end": 107.286,
+        "text": "hacer"
+      },
+      {
+        "start": 107.286,
+        "end": 107.429,
+        "text": "un"
+      },
+      {
+        "start": 107.429,
+        "end": 107.571,
+        "text": "poco"
+      },
+      {
+        "start": 107.571,
+        "end": 107.714,
+        "text": "de"
+      },
+      {
+        "start": 107.714,
+        "end": 107.857,
+        "text": "que"
+      },
+      {
+        "start": 107.857,
+        "end": 108,
+        "text": "me"
+      }
+    ]
+  },
+  {
+    "start": 108,
+    "end": 109,
+    "time": "01:48-01:49",
+    "text": "me voy a hacer un poco de que me voy a hacer",
+    "context": "me voy a hacer un poco de que me voy a hacer",
+    "words": [
+      {
+        "start": 108,
+        "end": 108.083,
+        "text": "me"
+      },
+      {
+        "start": 108.083,
+        "end": 108.167,
+        "text": "voy"
+      },
+      {
+        "start": 108.167,
+        "end": 108.25,
+        "text": "a"
+      },
+      {
+        "start": 108.25,
+        "end": 108.333,
+        "text": "hacer"
+      },
+      {
+        "start": 108.333,
+        "end": 108.417,
+        "text": "un"
+      },
+      {
+        "start": 108.417,
+        "end": 108.5,
+        "text": "poco"
+      },
+      {
+        "start": 108.5,
+        "end": 108.583,
+        "text": "de"
+      },
+      {
+        "start": 108.583,
+        "end": 108.667,
+        "text": "que"
+      },
+      {
+        "start": 108.667,
+        "end": 108.75,
+        "text": "me"
+      },
+      {
+        "start": 108.75,
+        "end": 108.833,
+        "text": "voy"
+      },
+      {
+        "start": 108.833,
+        "end": 108.917,
+        "text": "a"
+      },
+      {
+        "start": 108.917,
+        "end": 109,
+        "text": "hacer"
+      }
+    ]
+  },
+  {
+    "start": 109,
+    "end": 110,
+    "time": "01:49-01:50",
+    "text": "un poco de que me voy a hacer un poco de que me voy a",
+    "context": "un poco de que me voy a hacer un poco de que me voy a",
+    "words": [
+      {
+        "start": 109,
+        "end": 109.067,
+        "text": "un"
+      },
+      {
+        "start": 109.067,
+        "end": 109.133,
+        "text": "poco"
+      },
+      {
+        "start": 109.133,
+        "end": 109.2,
+        "text": "de"
+      },
+      {
+        "start": 109.2,
+        "end": 109.267,
+        "text": "que"
+      },
+      {
+        "start": 109.267,
+        "end": 109.333,
+        "text": "me"
+      },
+      {
+        "start": 109.333,
+        "end": 109.4,
+        "text": "voy"
+      },
+      {
+        "start": 109.4,
+        "end": 109.467,
+        "text": "a"
+      },
+      {
+        "start": 109.467,
+        "end": 109.533,
+        "text": "hacer"
+      },
+      {
+        "start": 109.533,
+        "end": 109.6,
+        "text": "un"
+      },
+      {
+        "start": 109.6,
+        "end": 109.667,
+        "text": "poco"
+      },
+      {
+        "start": 109.667,
+        "end": 109.733,
+        "text": "de"
+      },
+      {
+        "start": 109.733,
+        "end": 109.8,
+        "text": "que"
+      },
+      {
+        "start": 109.8,
+        "end": 109.867,
+        "text": "me"
+      },
+      {
+        "start": 109.867,
+        "end": 109.933,
+        "text": "voy"
+      },
+      {
+        "start": 109.933,
+        "end": 110,
+        "text": "a"
+      }
+    ]
+  },
+  {
+    "start": 110,
+    "end": 111,
+    "time": "01:50-01:51",
+    "text": "hacer un poco de que me voy a hacer un poco de que me voy a",
+    "context": "hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a",
+    "words": [
+      {
+        "start": 110,
+        "end": 110.063,
+        "text": "hacer"
+      },
+      {
+        "start": 110.063,
+        "end": 110.125,
+        "text": "un"
+      },
+      {
+        "start": 110.125,
+        "end": 110.188,
+        "text": "poco"
+      },
+      {
+        "start": 110.188,
+        "end": 110.25,
+        "text": "de"
+      },
+      {
+        "start": 110.25,
+        "end": 110.313,
+        "text": "que"
+      },
+      {
+        "start": 110.313,
+        "end": 110.375,
+        "text": "me"
+      },
+      {
+        "start": 110.375,
+        "end": 110.438,
+        "text": "voy"
+      },
+      {
+        "start": 110.438,
+        "end": 110.5,
+        "text": "a"
+      },
+      {
+        "start": 110.5,
+        "end": 110.563,
+        "text": "hacer"
+      },
+      {
+        "start": 110.563,
+        "end": 110.625,
+        "text": "un"
+      },
+      {
+        "start": 110.625,
+        "end": 110.688,
+        "text": "poco"
+      },
+      {
+        "start": 110.688,
+        "end": 110.75,
+        "text": "de"
+      },
+      {
+        "start": 110.75,
+        "end": 110.813,
+        "text": "que"
+      },
+      {
+        "start": 110.813,
+        "end": 110.875,
+        "text": "me"
+      },
+      {
+        "start": 110.875,
+        "end": 110.938,
+        "text": "voy"
+      },
+      {
+        "start": 110.938,
+        "end": 111,
+        "text": "a"
+      }
+    ]
+  },
+  {
+    "start": 111,
+    "end": 112,
+    "time": "01:51-01:52",
+    "text": "hacer un poco de que me voy a hacer un poco de que me voy a",
+    "context": "hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a",
+    "words": [
+      {
+        "start": 111,
+        "end": 111.063,
+        "text": "hacer"
+      },
+      {
+        "start": 111.063,
+        "end": 111.125,
+        "text": "un"
+      },
+      {
+        "start": 111.125,
+        "end": 111.188,
+        "text": "poco"
+      },
+      {
+        "start": 111.188,
+        "end": 111.25,
+        "text": "de"
+      },
+      {
+        "start": 111.25,
+        "end": 111.313,
+        "text": "que"
+      },
+      {
+        "start": 111.313,
+        "end": 111.375,
+        "text": "me"
+      },
+      {
+        "start": 111.375,
+        "end": 111.438,
+        "text": "voy"
+      },
+      {
+        "start": 111.438,
+        "end": 111.5,
+        "text": "a"
+      },
+      {
+        "start": 111.5,
+        "end": 111.563,
+        "text": "hacer"
+      },
+      {
+        "start": 111.563,
+        "end": 111.625,
+        "text": "un"
+      },
+      {
+        "start": 111.625,
+        "end": 111.688,
+        "text": "poco"
+      },
+      {
+        "start": 111.688,
+        "end": 111.75,
+        "text": "de"
+      },
+      {
+        "start": 111.75,
+        "end": 111.813,
+        "text": "que"
+      },
+      {
+        "start": 111.813,
+        "end": 111.875,
+        "text": "me"
+      },
+      {
+        "start": 111.875,
+        "end": 111.938,
+        "text": "voy"
+      },
+      {
+        "start": 111.938,
+        "end": 112,
+        "text": "a"
+      }
+    ]
+  },
+  {
+    "start": 112,
+    "end": 113,
+    "time": "01:52-01:53",
+    "text": "hacer un poco de que me voy a hacer un poco de que me voy a",
+    "context": "hacer un poco de que me voy a hacer un poco de que me voy a",
+    "words": [
+      {
+        "start": 112,
+        "end": 112.063,
+        "text": "hacer"
+      },
+      {
+        "start": 112.063,
+        "end": 112.125,
+        "text": "un"
+      },
+      {
+        "start": 112.125,
+        "end": 112.188,
+        "text": "poco"
+      },
+      {
+        "start": 112.188,
+        "end": 112.25,
+        "text": "de"
+      },
+      {
+        "start": 112.25,
+        "end": 112.313,
+        "text": "que"
+      },
+      {
+        "start": 112.313,
+        "end": 112.375,
+        "text": "me"
+      },
+      {
+        "start": 112.375,
+        "end": 112.438,
+        "text": "voy"
+      },
+      {
+        "start": 112.438,
+        "end": 112.5,
+        "text": "a"
+      },
+      {
+        "start": 112.5,
+        "end": 112.563,
+        "text": "hacer"
+      },
+      {
+        "start": 112.563,
+        "end": 112.625,
+        "text": "un"
+      },
+      {
+        "start": 112.625,
+        "end": 112.688,
+        "text": "poco"
+      },
+      {
+        "start": 112.688,
+        "end": 112.75,
+        "text": "de"
+      },
+      {
+        "start": 112.75,
+        "end": 112.813,
+        "text": "que"
+      },
+      {
+        "start": 112.813,
+        "end": 112.875,
+        "text": "me"
+      },
+      {
+        "start": 112.875,
+        "end": 112.938,
+        "text": "voy"
+      },
+      {
+        "start": 112.938,
+        "end": 113,
+        "text": "a"
+      }
+    ]
+  },
+  {
+    "start": 113,
+    "end": 114,
+    "time": "01:53-01:54",
+    "text": "hacer un poco de que me voy a hacer un poco de que me voy a",
+    "context": "hacer un poco de que me voy a hacer un poco de que me voy a",
+    "words": [
+      {
+        "start": 113,
+        "end": 113.063,
+        "text": "hacer"
+      },
+      {
+        "start": 113.063,
+        "end": 113.125,
+        "text": "un"
+      },
+      {
+        "start": 113.125,
+        "end": 113.188,
+        "text": "poco"
+      },
+      {
+        "start": 113.188,
+        "end": 113.25,
+        "text": "de"
+      },
+      {
+        "start": 113.25,
+        "end": 113.313,
+        "text": "que"
+      },
+      {
+        "start": 113.313,
+        "end": 113.375,
+        "text": "me"
+      },
+      {
+        "start": 113.375,
+        "end": 113.438,
+        "text": "voy"
+      },
+      {
+        "start": 113.438,
+        "end": 113.5,
+        "text": "a"
+      },
+      {
+        "start": 113.5,
+        "end": 113.563,
+        "text": "hacer"
+      },
+      {
+        "start": 113.563,
+        "end": 113.625,
+        "text": "un"
+      },
+      {
+        "start": 113.625,
+        "end": 113.688,
+        "text": "poco"
+      },
+      {
+        "start": 113.688,
+        "end": 113.75,
+        "text": "de"
+      },
+      {
+        "start": 113.75,
+        "end": 113.813,
+        "text": "que"
+      },
+      {
+        "start": 113.813,
+        "end": 113.875,
+        "text": "me"
+      },
+      {
+        "start": 113.875,
+        "end": 113.938,
+        "text": "voy"
+      },
+      {
+        "start": 113.938,
+        "end": 114,
+        "text": "a"
+      }
+    ]
+  },
+  {
+    "start": 114,
+    "end": 115,
+    "time": "01:54-01:55",
+    "text": "hacer un poco de que me voy a hacer un poco de que me voy a",
+    "context": "hacer un poco de que me voy a hacer un poco de que me voy a",
+    "words": [
+      {
+        "start": 114,
+        "end": 114.063,
+        "text": "hacer"
+      },
+      {
+        "start": 114.063,
+        "end": 114.125,
+        "text": "un"
+      },
+      {
+        "start": 114.125,
+        "end": 114.188,
+        "text": "poco"
+      },
+      {
+        "start": 114.188,
+        "end": 114.25,
+        "text": "de"
+      },
+      {
+        "start": 114.25,
+        "end": 114.313,
+        "text": "que"
+      },
+      {
+        "start": 114.313,
+        "end": 114.375,
+        "text": "me"
+      },
+      {
+        "start": 114.375,
+        "end": 114.438,
+        "text": "voy"
+      },
+      {
+        "start": 114.438,
+        "end": 114.5,
+        "text": "a"
+      },
+      {
+        "start": 114.5,
+        "end": 114.563,
+        "text": "hacer"
+      },
+      {
+        "start": 114.563,
+        "end": 114.625,
+        "text": "un"
+      },
+      {
+        "start": 114.625,
+        "end": 114.688,
+        "text": "poco"
+      },
+      {
+        "start": 114.688,
+        "end": 114.75,
+        "text": "de"
+      },
+      {
+        "start": 114.75,
+        "end": 114.813,
+        "text": "que"
+      },
+      {
+        "start": 114.813,
+        "end": 114.875,
+        "text": "me"
+      },
+      {
+        "start": 114.875,
+        "end": 114.938,
+        "text": "voy"
+      },
+      {
+        "start": 114.938,
+        "end": 115,
+        "text": "a"
+      }
+    ]
+  },
+  {
+    "start": 115,
+    "end": 116,
+    "time": "01:55-01:56",
+    "text": "hacer un poco de que me voy a hacer un poco de que me voy a",
+    "context": "hacer un poco de que me voy a hacer un poco de que me voy a",
+    "words": [
+      {
+        "start": 115,
+        "end": 115.063,
+        "text": "hacer"
+      },
+      {
+        "start": 115.063,
+        "end": 115.125,
+        "text": "un"
+      },
+      {
+        "start": 115.125,
+        "end": 115.188,
+        "text": "poco"
+      },
+      {
+        "start": 115.188,
+        "end": 115.25,
+        "text": "de"
+      },
+      {
+        "start": 115.25,
+        "end": 115.313,
+        "text": "que"
+      },
+      {
+        "start": 115.313,
+        "end": 115.375,
+        "text": "me"
+      },
+      {
+        "start": 115.375,
+        "end": 115.438,
+        "text": "voy"
+      },
+      {
+        "start": 115.438,
+        "end": 115.5,
+        "text": "a"
+      },
+      {
+        "start": 115.5,
+        "end": 115.563,
+        "text": "hacer"
+      },
+      {
+        "start": 115.563,
+        "end": 115.625,
+        "text": "un"
+      },
+      {
+        "start": 115.625,
+        "end": 115.688,
+        "text": "poco"
+      },
+      {
+        "start": 115.688,
+        "end": 115.75,
+        "text": "de"
+      },
+      {
+        "start": 115.75,
+        "end": 115.813,
+        "text": "que"
+      },
+      {
+        "start": 115.813,
+        "end": 115.875,
+        "text": "me"
+      },
+      {
+        "start": 115.875,
+        "end": 115.938,
+        "text": "voy"
+      },
+      {
+        "start": 115.938,
+        "end": 116,
+        "text": "a"
+      }
+    ]
+  },
+  {
+    "start": 116,
+    "end": 117,
+    "time": "01:56-01:57",
+    "text": "hacer un poco de que me voy a",
+    "context": "hacer un poco de que me voy a hacer un poco de que me voy a",
+    "words": [
+      {
+        "start": 116,
+        "end": 116.125,
+        "text": "hacer"
+      },
+      {
+        "start": 116.125,
+        "end": 116.25,
+        "text": "un"
+      },
+      {
+        "start": 116.25,
+        "end": 116.375,
+        "text": "poco"
+      },
+      {
+        "start": 116.375,
+        "end": 116.5,
+        "text": "de"
+      },
+      {
+        "start": 116.5,
+        "end": 116.625,
+        "text": "que"
+      },
+      {
+        "start": 116.625,
+        "end": 116.75,
+        "text": "me"
+      },
+      {
+        "start": 116.75,
+        "end": 116.875,
+        "text": "voy"
+      },
+      {
+        "start": 116.875,
+        "end": 117,
+        "text": "a"
+      }
+    ]
+  },
+  {
+    "start": 117,
+    "end": 118,
+    "time": "01:57-01:58",
+    "text": "hacer un poco de que me voy a",
+    "context": "hacer un poco de que me voy a hacer un poco de que me voy a",
+    "words": [
+      {
+        "start": 117,
+        "end": 117.125,
+        "text": "hacer"
+      },
+      {
+        "start": 117.125,
+        "end": 117.25,
+        "text": "un"
+      },
+      {
+        "start": 117.25,
+        "end": 117.375,
+        "text": "poco"
+      },
+      {
+        "start": 117.375,
+        "end": 117.5,
+        "text": "de"
+      },
+      {
+        "start": 117.5,
+        "end": 117.625,
+        "text": "que"
+      },
+      {
+        "start": 117.625,
+        "end": 117.75,
+        "text": "me"
+      },
+      {
+        "start": 117.75,
+        "end": 117.875,
+        "text": "voy"
+      },
+      {
+        "start": 117.875,
+        "end": 118,
+        "text": "a"
+      }
+    ]
+  },
+  {
+    "start": 118,
+    "end": 119,
+    "time": "01:58-01:59",
+    "text": "hacer un poco de que me voy a hacer un poco de que me voy a",
+    "context": "hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a",
+    "words": [
+      {
+        "start": 118,
+        "end": 118.063,
+        "text": "hacer"
+      },
+      {
+        "start": 118.063,
+        "end": 118.125,
+        "text": "un"
+      },
+      {
+        "start": 118.125,
+        "end": 118.188,
+        "text": "poco"
+      },
+      {
+        "start": 118.188,
+        "end": 118.25,
+        "text": "de"
+      },
+      {
+        "start": 118.25,
+        "end": 118.313,
+        "text": "que"
+      },
+      {
+        "start": 118.313,
+        "end": 118.375,
+        "text": "me"
+      },
+      {
+        "start": 118.375,
+        "end": 118.438,
+        "text": "voy"
+      },
+      {
+        "start": 118.438,
+        "end": 118.5,
+        "text": "a"
+      },
+      {
+        "start": 118.5,
+        "end": 118.563,
+        "text": "hacer"
+      },
+      {
+        "start": 118.563,
+        "end": 118.625,
+        "text": "un"
+      },
+      {
+        "start": 118.625,
+        "end": 118.688,
+        "text": "poco"
+      },
+      {
+        "start": 118.688,
+        "end": 118.75,
+        "text": "de"
+      },
+      {
+        "start": 118.75,
+        "end": 118.813,
+        "text": "que"
+      },
+      {
+        "start": 118.813,
+        "end": 118.875,
+        "text": "me"
+      },
+      {
+        "start": 118.875,
+        "end": 118.938,
+        "text": "voy"
+      },
+      {
+        "start": 118.938,
+        "end": 119,
+        "text": "a"
+      }
+    ]
+  },
+  {
+    "start": 119,
+    "end": 120,
+    "time": "01:59-02:00",
+    "text": "hacer un poco de que me voy a hacer un poco de que me voy a",
+    "context": "hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a",
+    "words": [
+      {
+        "start": 119,
+        "end": 119.063,
+        "text": "hacer"
+      },
+      {
+        "start": 119.063,
+        "end": 119.125,
+        "text": "un"
+      },
+      {
+        "start": 119.125,
+        "end": 119.188,
+        "text": "poco"
+      },
+      {
+        "start": 119.188,
+        "end": 119.25,
+        "text": "de"
+      },
+      {
+        "start": 119.25,
+        "end": 119.313,
+        "text": "que"
+      },
+      {
+        "start": 119.313,
+        "end": 119.375,
+        "text": "me"
+      },
+      {
+        "start": 119.375,
+        "end": 119.438,
+        "text": "voy"
+      },
+      {
+        "start": 119.438,
+        "end": 119.5,
+        "text": "a"
+      },
+      {
+        "start": 119.5,
+        "end": 119.563,
+        "text": "hacer"
+      },
+      {
+        "start": 119.563,
+        "end": 119.625,
+        "text": "un"
+      },
+      {
+        "start": 119.625,
+        "end": 119.688,
+        "text": "poco"
+      },
+      {
+        "start": 119.688,
+        "end": 119.75,
+        "text": "de"
+      },
+      {
+        "start": 119.75,
+        "end": 119.813,
+        "text": "que"
+      },
+      {
+        "start": 119.813,
+        "end": 119.875,
+        "text": "me"
+      },
+      {
+        "start": 119.875,
+        "end": 119.938,
+        "text": "voy"
+      },
+      {
+        "start": 119.938,
+        "end": 120,
+        "text": "a"
+      }
+    ]
+  },
+  {
+    "start": 120,
+    "end": 121,
+    "time": "02:00-02:01",
+    "text": "hacer un poco de que me voy a hacer un poco de que me voy a",
+    "context": "hacer un poco de que me voy a hacer un poco de que me voy a",
+    "words": [
+      {
+        "start": 120,
+        "end": 120.063,
+        "text": "hacer"
+      },
+      {
+        "start": 120.063,
+        "end": 120.125,
+        "text": "un"
+      },
+      {
+        "start": 120.125,
+        "end": 120.188,
+        "text": "poco"
+      },
+      {
+        "start": 120.188,
+        "end": 120.25,
+        "text": "de"
+      },
+      {
+        "start": 120.25,
+        "end": 120.313,
+        "text": "que"
+      },
+      {
+        "start": 120.313,
+        "end": 120.375,
+        "text": "me"
+      },
+      {
+        "start": 120.375,
+        "end": 120.438,
+        "text": "voy"
+      },
+      {
+        "start": 120.438,
+        "end": 120.5,
+        "text": "a"
+      },
+      {
+        "start": 120.5,
+        "end": 120.563,
+        "text": "hacer"
+      },
+      {
+        "start": 120.563,
+        "end": 120.625,
+        "text": "un"
+      },
+      {
+        "start": 120.625,
+        "end": 120.688,
+        "text": "poco"
+      },
+      {
+        "start": 120.688,
+        "end": 120.75,
+        "text": "de"
+      },
+      {
+        "start": 120.75,
+        "end": 120.813,
+        "text": "que"
+      },
+      {
+        "start": 120.813,
+        "end": 120.875,
+        "text": "me"
+      },
+      {
+        "start": 120.875,
+        "end": 120.938,
+        "text": "voy"
+      },
+      {
+        "start": 120.938,
+        "end": 121,
+        "text": "a"
+      }
+    ]
+  },
+  {
+    "start": 121,
+    "end": 122,
+    "time": "02:01-02:02",
+    "text": "hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a",
+    "context": "hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a",
+    "words": [
+      {
+        "start": 121,
+        "end": 121.042,
+        "text": "hacer"
+      },
+      {
+        "start": 121.042,
+        "end": 121.083,
+        "text": "un"
+      },
+      {
+        "start": 121.083,
+        "end": 121.125,
+        "text": "poco"
+      },
+      {
+        "start": 121.125,
+        "end": 121.167,
+        "text": "de"
+      },
+      {
+        "start": 121.167,
+        "end": 121.208,
+        "text": "que"
+      },
+      {
+        "start": 121.208,
+        "end": 121.25,
+        "text": "me"
+      },
+      {
+        "start": 121.25,
+        "end": 121.292,
+        "text": "voy"
+      },
+      {
+        "start": 121.292,
+        "end": 121.333,
+        "text": "a"
+      },
+      {
+        "start": 121.333,
+        "end": 121.375,
+        "text": "hacer"
+      },
+      {
+        "start": 121.375,
+        "end": 121.417,
+        "text": "un"
+      },
+      {
+        "start": 121.417,
+        "end": 121.458,
+        "text": "poco"
+      },
+      {
+        "start": 121.458,
+        "end": 121.5,
+        "text": "de"
+      },
+      {
+        "start": 121.5,
+        "end": 121.542,
+        "text": "que"
+      },
+      {
+        "start": 121.542,
+        "end": 121.583,
+        "text": "me"
+      },
+      {
+        "start": 121.583,
+        "end": 121.625,
+        "text": "voy"
+      },
+      {
+        "start": 121.625,
+        "end": 121.667,
+        "text": "a"
+      },
+      {
+        "start": 121.667,
+        "end": 121.708,
+        "text": "hacer"
+      },
+      {
+        "start": 121.708,
+        "end": 121.75,
+        "text": "un"
+      },
+      {
+        "start": 121.75,
+        "end": 121.792,
+        "text": "poco"
+      },
+      {
+        "start": 121.792,
+        "end": 121.833,
+        "text": "de"
+      },
+      {
+        "start": 121.833,
+        "end": 121.875,
+        "text": "que"
+      },
+      {
+        "start": 121.875,
+        "end": 121.917,
+        "text": "me"
+      },
+      {
+        "start": 121.917,
+        "end": 121.958,
+        "text": "voy"
+      },
+      {
+        "start": 121.958,
+        "end": 122,
+        "text": "a"
+      }
+    ]
+  },
+  {
+    "start": 122,
+    "end": 123,
+    "time": "02:02-02:03",
+    "text": "hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a",
+    "context": "hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a",
+    "words": [
+      {
+        "start": 122,
+        "end": 122.042,
+        "text": "hacer"
+      },
+      {
+        "start": 122.042,
+        "end": 122.083,
+        "text": "un"
+      },
+      {
+        "start": 122.083,
+        "end": 122.125,
+        "text": "poco"
+      },
+      {
+        "start": 122.125,
+        "end": 122.167,
+        "text": "de"
+      },
+      {
+        "start": 122.167,
+        "end": 122.208,
+        "text": "que"
+      },
+      {
+        "start": 122.208,
+        "end": 122.25,
+        "text": "me"
+      },
+      {
+        "start": 122.25,
+        "end": 122.292,
+        "text": "voy"
+      },
+      {
+        "start": 122.292,
+        "end": 122.333,
+        "text": "a"
+      },
+      {
+        "start": 122.333,
+        "end": 122.375,
+        "text": "hacer"
+      },
+      {
+        "start": 122.375,
+        "end": 122.417,
+        "text": "un"
+      },
+      {
+        "start": 122.417,
+        "end": 122.458,
+        "text": "poco"
+      },
+      {
+        "start": 122.458,
+        "end": 122.5,
+        "text": "de"
+      },
+      {
+        "start": 122.5,
+        "end": 122.542,
+        "text": "que"
+      },
+      {
+        "start": 122.542,
+        "end": 122.583,
+        "text": "me"
+      },
+      {
+        "start": 122.583,
+        "end": 122.625,
+        "text": "voy"
+      },
+      {
+        "start": 122.625,
+        "end": 122.667,
+        "text": "a"
+      },
+      {
+        "start": 122.667,
+        "end": 122.708,
+        "text": "hacer"
+      },
+      {
+        "start": 122.708,
+        "end": 122.75,
+        "text": "un"
+      },
+      {
+        "start": 122.75,
+        "end": 122.792,
+        "text": "poco"
+      },
+      {
+        "start": 122.792,
+        "end": 122.833,
+        "text": "de"
+      },
+      {
+        "start": 122.833,
+        "end": 122.875,
+        "text": "que"
+      },
+      {
+        "start": 122.875,
+        "end": 122.917,
+        "text": "me"
+      },
+      {
+        "start": 122.917,
+        "end": 122.958,
+        "text": "voy"
+      },
+      {
+        "start": 122.958,
+        "end": 123,
+        "text": "a"
+      }
+    ]
+  },
+  {
+    "start": 123,
+    "end": 124,
+    "time": "02:03-02:04",
+    "text": "",
+    "context": "hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a cantar si algo me gusta puedo pedir y con mi noche voy a seguir! [Música]",
+    "words": []
+  },
+  {
+    "start": 124,
+    "end": 125,
+    "time": "02:04-02:05",
+    "text": "",
+    "context": "hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a cantar si algo me gusta puedo pedir y con mi noche voy a seguir! [Música]",
+    "words": []
+  },
+  {
+    "start": 125,
+    "end": 126,
+    "time": "02:05-02:06",
+    "text": "",
+    "context": "hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a cantar si algo me gusta puedo pedir y con mi noche voy a seguir! [Música]",
+    "words": []
+  },
+  {
+    "start": 126,
+    "end": 127,
+    "time": "02:06-02:07",
+    "text": "",
+    "context": "hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a cantar si algo me gusta puedo pedir y con mi noche voy a seguir! [Música]",
+    "words": []
+  },
+  {
+    "start": 127,
+    "end": 128,
+    "time": "02:07-02:08",
+    "text": "",
+    "context": "hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a cantar si algo me gusta puedo pedir y con mi noche voy a seguir! [Música]",
+    "words": []
+  },
+  {
+    "start": 128,
+    "end": 129,
+    "time": "02:08-02:09",
+    "text": "",
+    "context": "hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a cantar si algo me gusta puedo pedir y con mi noche voy a seguir! [Música]",
+    "words": []
+  },
+  {
+    "start": 129,
+    "end": 130,
+    "time": "02:09-02:10",
+    "text": "",
+    "context": "hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a cantar si algo me gusta puedo pedir y con mi noche voy a seguir! [Música]",
+    "words": []
+  },
+  {
+    "start": 130,
+    "end": 131,
+    "time": "02:10-02:11",
+    "text": "",
+    "context": "hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a cantar si algo me gusta puedo pedir y con mi noche voy a seguir! [Música]",
+    "words": []
+  },
+  {
+    "start": 131,
+    "end": 132,
+    "time": "02:11-02:12",
+    "text": "",
+    "context": "hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a cantar si algo me gusta puedo pedir y con mi noche voy a seguir! [Música]",
+    "words": []
+  },
+  {
+    "start": 132,
+    "end": 133,
+    "time": "02:12-02:13",
+    "text": "",
+    "context": "hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a cantar si algo me gusta puedo pedir y con mi noche voy a seguir! [Música]",
+    "words": []
+  },
+  {
+    "start": 133,
+    "end": 134,
+    "time": "02:13-02:14",
+    "text": "",
+    "context": "hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a cantar si algo me gusta puedo pedir y con mi noche voy a seguir! [Música]",
+    "words": []
+  },
+  {
+    "start": 134,
+    "end": 135,
+    "time": "02:14-02:15",
+    "text": "",
+    "context": "hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a cantar si algo me gusta puedo pedir y con mi noche voy a seguir! [Música]",
+    "words": []
+  },
+  {
+    "start": 135,
+    "end": 136,
+    "time": "02:15-02:16",
+    "text": "",
+    "context": "hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a cantar si algo me gusta puedo pedir y con mi noche voy a seguir! [Música]",
+    "words": []
+  },
+  {
+    "start": 136,
+    "end": 137,
+    "time": "02:16-02:17",
+    "text": "",
+    "context": "hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a cantar si algo me gusta puedo pedir y con mi noche voy a seguir! [Música]",
+    "words": []
+  },
+  {
+    "start": 137,
+    "end": 138,
+    "time": "02:17-02:18",
+    "text": "",
+    "context": "hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a cantar si algo me gusta puedo pedir y con mi noche voy a seguir! [Música]",
+    "words": []
+  },
+  {
+    "start": 138,
+    "end": 139,
+    "time": "02:18-02:19",
+    "text": "",
+    "context": "hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a cantar si algo me gusta puedo pedir y con mi noche voy a seguir! [Música]",
+    "words": []
+  },
+  {
+    "start": 139,
+    "end": 140,
+    "time": "02:19-02:20",
+    "text": "",
+    "context": "hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a cantar si algo me gusta puedo pedir y con mi noche voy a seguir! [Música]",
+    "words": []
+  },
+  {
+    "start": 140,
+    "end": 140.56,
+    "time": "02:20-02:20",
+    "text": "",
+    "context": "hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a cantar si algo me gusta puedo pedir y con mi noche voy a seguir! [Música]",
+    "words": []
+  }
+]

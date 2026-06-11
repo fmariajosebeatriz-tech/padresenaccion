@@ -1,0 +1,32 @@
+{
+  "fetchedAt": "2026-05-31T00:11:48.329Z",
+  "mode": "dry-run",
+  "channelId": "UCUTmP0mMT7-rsk_khv_iHyQ",
+  "before": {
+    "channel": {
+      "title": "Padres en accion",
+      "description": "¡Bienvenidos a Padres en Acción! 🎵👶🦖\n\nTu destino favorito para el aprendizaje divertido y musical. Aquí encontrarás videos educativos llenos de color y melodías pegajosas que harán que tus pequeños aprendan mientras se divierten.\n\n🎨 Descubre los colores\n🦕 Viaja en el tiempo con los dinosaurios\n🧼 Aprende buenos hábitos\n❤️ Desarrolla habilidades sociales\n🔢 ¡Y mucho más!\n\nNuestros videos combinan:\n• Imágenes cautivadoras\n• Canciones infantiles originales\n• Contenido educativo de calidad\n• Temas adaptados a diferentes edades\n\nIdeal para:\n📚 Padres que buscan recursos educativos\n👩‍🏫 Educadores y maestros\n🏡 Tiempo de aprendizaje en familia\n\nÚnete a nuestra comunidad de pequeños exploradores y padres comprometidos. ¡Suscríbete para no perderte ninguna aventura educativa! @PadresenAccion-l3f\n\nNuevo contenido: ¡Todos los martes y viernes!\n\n#EducaciónInfantil #AprendizajeDivertido #CancionesInfantiles #PadresEnAcción\n",
+      "keywords": "\"canciones infantiles\" \"videos educativos para niños\" \"padres en acción\" \"aprendizaje divertido\" \"educación preescolar\" \"música infantil educativa\" \"videos didácticos infantiles\" \"canciones de dinosaurios\" \"aprender los colores\" \"hábitos para niños\" \"valores infantiles\" \"estimulación temprana\" \"canciones para bebés\" \"desarrollo infantil\" \"animaciones educativas\" \"cuentos cantados\" \"recursos educativos\" \"juegos educativos\" \"contenido infantil\" \"educación en casa\" dinos legos juguetes abc ABC",
+      "country": "AR"
+    },
+    "image": {
+      "bannerExternalUrl": "https://yt3.googleusercontent.com/eQv3NxTRzaWPXSOr0IGWvdVbZysOWzhJirWK_adSnzsmw9kfboLnjD_3yCS6_dFnRNM1EOEy"
+    }
+  },
+  "requestBody": {
+    "id": "UCUTmP0mMT7-rsk_khv_iHyQ",
+    "brandingSettings": {
+      "channel": {
+        "title": "Padres en accion",
+        "description": "Canciones, cuentos y aventuras infantiles para aprender jugando.\n\nEn Padres en accion creamos videos seguros para ninos, familias y docentes: canciones originales, cuentos musicales, dinosaurios tiernos, rutinas, colores, habitos, amistad y pequenas herramientas para entender lo que sentimos.\n\nDinocho es nuestro amigo principal: con el aprendemos a respirar, compartir, esperar turnos, dormir con calma, volver a intentar, pedir ayuda y disfrutar el juego.\n\nTambien exploramos nuevas historias educativas para que cada video ayude en casa, en el jardin y en momentos cotidianos.\n\nContenido del canal:\n- Canciones infantiles originales\n- Cuentos y aventuras educativas\n- Dinosaurios tiernos y personajes amigables\n- Educacion emocional para ninos\n- Rutinas, habitos, colores, juego y aprendizaje familiar\n\nSuscribite para nuevas aventuras, canciones y cuentos para crecer jugando.",
+        "keywords": "\"padres en accion\" \"dinocho\" \"canciones infantiles\" \"canciones infantiles en espanol\" \"videos para ninos\" \"aprender jugando\" \"aventuras infantiles\" \"educacion emocional infantil\" \"cuentos infantiles\" \"cuentos musicales\" \"dinosaurios para ninos\" \"canciones de dinosaurios\" \"aprender a compartir\" \"aprender a perder\" \"miedo a la oscuridad\" \"canciones para dormir\" \"jardin de infantes\" \"preescolar\" \"rutinas para ninos\" \"respirar uno dos tres\" \"habilidades sociales\" \"contenido infantil educativo\"",
+        "country": "AR"
+      },
+      "image": {
+        "bannerExternalUrl": "https://yt3.googleusercontent.com/eQv3NxTRzaWPXSOr0IGWvdVbZysOWzhJirWK_adSnzsmw9kfboLnjD_3yCS6_dFnRNM1EOEy",
+        "pendingBannerImagePath": "C:\\Users\\user\\Documents\\Proyectos\\Padresenaccion\\Canal\\01_branding\\assets_recomendados\\banner_dinocho_padres_en_accion_2048x1152.png",
+        "note": "En --apply se subira con channelBanners.insert y se usara la URL resultante."
+      }
+    }
+  }
+}

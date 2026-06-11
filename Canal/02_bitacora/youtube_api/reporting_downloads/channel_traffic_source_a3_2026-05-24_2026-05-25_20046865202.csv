@@ -1,0 +1,5 @@
+date,channel_id,video_id,live_or_on_demand,subscribed_status,country_code,traffic_source_type,traffic_source_detail,views,engaged_views,watch_time_minutes,average_view_duration_seconds,average_view_duration_percentage,red_views,red_watch_time_minutes
+20260524,UCUTmP0mMT7-rsk_khv_iHyQ,dVc3bpcAJFI,on_demand,not_subscribed,CO,9,com.motorola.camera5,1,1,1.855,111.3,99.375,0,0
+20260524,UCUTmP0mMT7-rsk_khv_iHyQ,dVc3bpcAJFI,on_demand,not_subscribed,CO,9,Google Search,2,2,3.59,107.7,96.160714285714292,0,0
+20260524,UCUTmP0mMT7-rsk_khv_iHyQ,ae_GMWJ3Ve4,on_demand,not_subscribed,AR,5,,1,1,0.32306666666666667,19.384,27.301408450704226,1,0.32306666666666667
+20260524,UCUTmP0mMT7-rsk_khv_iHyQ,JlOVjdloSjs,on_demand,not_subscribed,MX,5,,1,1,0.64666666666666661,38.8,47.901234567901234,0,0

@@ -1,0 +1,13 @@
+{
+  "name": "dinocho-viaja-aventura",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "record:hd": "node scripts/record-hd-demo.mjs",
+    "serve": "node server.mjs"
+  },
+  "dependencies": {
+    "phaser": "3.90.0"
+  }
+}

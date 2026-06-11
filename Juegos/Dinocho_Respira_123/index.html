@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dinocho Respira 1 2 3</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="game" data-screen="intro" data-phase="ready">
+      <div class="topbar" aria-label="Controles del juego">
+        <div class="brand">
+          <span class="brand-mark">123</span>
+          <span>Dinocho Respira</span>
+        </div>
+        <div class="top-actions">
+          <button class="tool-button" id="soundButton" type="button" aria-pressed="true">Sonido</button>
+          <button class="tool-button" id="recordButton" type="button" aria-pressed="false">Grabación</button>
+          <button class="tool-button" id="fullscreenButton" type="button">Pantalla</button>
+          <button class="tool-button" id="resetButton" type="button">Reiniciar</button>
+        </div>
+      </div>
+
+      <section class="stage" aria-live="polite">
+        <div class="sky">
+          <span class="bubble bubble-a"></span>
+          <span class="bubble bubble-b"></span>
+          <span class="bubble bubble-c"></span>
+          <span class="bubble bubble-d"></span>
+          <span class="bubble bubble-e"></span>
+          <span class="spark spark-a"></span>
+          <span class="spark spark-b"></span>
+          <span class="spark spark-c"></span>
+        </div>
+
+        <div class="horizon">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+        <div class="scene-copy">
+          <p class="scene-kicker" id="roundLabel">Ronda 1 de 3</p>
+          <h1 id="mainTitle">Respira con Dinocho</h1>
+          <p id="messageText">Cuando aparece una emoción grande, Dinocho usa su respiración mágica.</p>
+        </div>
+
+        <div class="dino-wrap" aria-hidden="true">
+          <span class="shadow"></span>
+          <img class="dinocho" src="./assets/dinocho.png" alt="" />
+        </div>
+
+        <div class="breath-panel">
+          <div class="breath-orb" id="breathOrb">
+            <span class="orb-ring"></span>
+            <span class="orb-number" id="orbNumber">1</span>
+            <span class="orb-label" id="orbLabel">Inspiro</span>
+          </div>
+          <div class="calm">
+            <span>Calma</span>
+            <div class="calm-track" aria-hidden="true">
+              <span id="calmFill"></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="sequence" aria-label="Secuencia de respiración">
+          <button class="step-button" data-step="1" type="button">
+            <span>1</span>
+            <small>Inspiro</small>
+          </button>
+          <button class="step-button" data-step="2" type="button">
+            <span>2</span>
+            <small>Pauso</small>
+          </button>
+          <button class="step-button" data-step="3" type="button">
+            <span>3</span>
+            <small>Suelto</small>
+          </button>
+        </div>
+
+        <div class="start-panel">
+          <button class="primary-button" id="startButton" type="button">Jugar</button>
+          <button class="secondary-button" id="autoButton" type="button">Auto 1 2 3</button>
+        </div>
+
+        <div class="win-panel" role="status">
+          <p>Dinocho volvió a estar tranquilo.</p>
+          <button class="primary-button" id="againButton" type="button">Jugar otra vez</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="./game.js"></script>
+  </body>
+</html>

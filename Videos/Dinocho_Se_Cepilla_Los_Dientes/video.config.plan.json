@@ -1,0 +1,173 @@
+{
+  "slug": "dinocho-se-cepilla-los-dientes",
+  "title": "Dinocho se cepilla los dientes | Canción infantil para la rutina diaria",
+  "description": "Dinocho quiere seguir jugando, pero llega el momento de cepillarse los dientes. Con ayuda de Papá Dino y una canción fácil de repetir, aprende una rutina simple: arriba, abajo, atrás, adelante, suavecito y listo.\n\nUna canción infantil alegre para acompañar el cepillado diario sin retos, sin miedo y con mucho juego.\n\n#Dinocho #CepillarseLosDientes #CancionesInfantiles #RutinasParaNiños #PadresEnAccion",
+  "tags": [
+    "Dinocho",
+    "cepillarse los dientes",
+    "lavarse los dientes niños",
+    "canción para cepillarse los dientes",
+    "canciones infantiles",
+    "rutina infantil",
+    "rutina antes de dormir",
+    "hábitos para niños",
+    "videos para niños",
+    "canciones educativas",
+    "educación infantil",
+    "Padres en Acción",
+    "sonrisa brillante",
+    "aprender jugando"
+  ],
+  "categoryId": "27",
+  "privacyStatus": "private",
+  "madeForKids": true,
+  "language": "es",
+  "thumbnail": "03_assets/miniaturas/miniatura_dinocho_cepilla_dientes.png",
+  "audio": "03_assets/audio/dinocho_se_cepilla_los_dientes.mp3",
+  "audioDir": "03_assets/audio",
+  "imageMetadata": "03_assets/image_scene_metadata.json",
+  "output": "04_render/dinocho_se_cepilla_los_dientes.mp4",
+  "finalOutput": "04_render/dinocho_se_cepilla_los_dientes_final_con_outro.mp4",
+  "targetDuration": 151.272,
+  "format": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "videoCrf": 18,
+    "audioBitrate": "192k"
+  },
+  "fitScenesToAudio": true,
+  "motion": {
+    "enabled": true,
+    "zoom": 0.05,
+    "transitionDuration": 0.55,
+    "transitions": [
+      "fade"
+    ],
+    "variants": [
+      "zoomIn",
+      "panRight",
+      "zoomOut",
+      "panLeft",
+      "panDown",
+      "panUp"
+    ]
+  },
+  "effects": {
+    "enabled": true,
+    "colorPop": true,
+    "sparkles": true,
+    "lightSweep": true,
+    "vignette": true,
+    "finale": true,
+    "saturation": 1.06,
+    "contrast": 1.03,
+    "brightness": 0.01
+  },
+  "channelOutro": {
+    "enabled": true,
+    "video": "Canal/01_branding/outro/outro_dinocho_heygen_aprobado_16x9_suscribete_estrellas_megusta.mp4"
+  },
+  "scenes": [
+    {
+      "image": "03_assets/imagenes/11_despues_de_cenar_pasillo.png",
+      "duration": 7,
+      "note": "Dinocho termina la cena y camina hacia el ba?o con su juguete."
+    },
+    {
+      "image": "03_assets/imagenes/01_bano_calido_rutina.png",
+      "duration": 7.3,
+      "note": "Dinocho entra al ba?o con cepillo y vasito visibles."
+    },
+    {
+      "image": "03_assets/imagenes/02_quiere_seguir_jugando.png",
+      "duration": 7.4,
+      "note": "Dinocho quiere seguir jugando y le cuesta empezar."
+    },
+    {
+      "image": "03_assets/imagenes/03_papa_dino_acompana.png",
+      "duration": 7.6,
+      "note": "Pap? Dino valida sin retar y acompa?a a su altura."
+    },
+    {
+      "image": "03_assets/imagenes/12_elige_cepillo.png",
+      "duration": 7.3,
+      "note": "Dinocho elige su cepillo y se siente parte de la rutina."
+    },
+    {
+      "image": "03_assets/imagenes/13_pasta_poquito.png",
+      "duration": 7.4,
+      "note": "Pap? Dino muestra una cantidad peque?a de pasta dental."
+    },
+    {
+      "image": "03_assets/imagenes/14_moja_cepillo.png",
+      "duration": 7.3,
+      "note": "Dinocho moja el cepillo con cuidado."
+    },
+    {
+      "image": "03_assets/imagenes/04_cepillo_juego_timer.png",
+      "duration": 7.7,
+      "note": "El cepillo y el timer vuelven la rutina cantable."
+    },
+    {
+      "image": "03_assets/imagenes/15_primer_intento_ritmo.png",
+      "duration": 7.5,
+      "note": "Dinocho hace el primer movimiento siguiendo el ritmo."
+    },
+    {
+      "image": "03_assets/imagenes/05_arriba_abajo.png",
+      "duration": 7.6,
+      "note": "Movimiento arriba y abajo."
+    },
+    {
+      "image": "03_assets/imagenes/06_atras_adelante.png",
+      "duration": 7.5,
+      "note": "Movimiento atr?s y adelante."
+    },
+    {
+      "image": "03_assets/imagenes/16_papa_imita_espejo.png",
+      "duration": 7.6,
+      "note": "Pap? Dino imita el movimiento como juego frente al espejo."
+    },
+    {
+      "image": "03_assets/imagenes/17_muelitas_suaves.png",
+      "duration": 7.5,
+      "note": "Dinocho cepilla las muelitas con suavidad."
+    },
+    {
+      "image": "03_assets/imagenes/07_dos_minutitos.png",
+      "duration": 8,
+      "note": "Timer y canci?n para sostener el tiempo."
+    },
+    {
+      "image": "03_assets/imagenes/08_pido_ayuda.png",
+      "duration": 7.6,
+      "note": "Dinocho pide ayuda para terminar sin frustrarse."
+    },
+    {
+      "image": "03_assets/imagenes/18_enjuague_vasito.png",
+      "duration": 7.4,
+      "note": "Dinocho se enjuaga con vasito, sin mostrar detalles inc?modos."
+    },
+    {
+      "image": "03_assets/imagenes/19_guarda_cepillo.png",
+      "duration": 7.3,
+      "note": "Dinocho guarda el cepillo y deja el ba?o ordenado."
+    },
+    {
+      "image": "03_assets/imagenes/09_sonrisa_brillante.png",
+      "duration": 7.5,
+      "note": "Dinocho termina y sonr?e."
+    },
+    {
+      "image": "03_assets/imagenes/20_rutina_lograda.png",
+      "duration": 7.7,
+      "note": "Dinocho y Pap? Dino celebran la rutina lograda con suavidad."
+    },
+    {
+      "image": "03_assets/imagenes/10_listo_para_cuento.png",
+      "duration": 9.072,
+      "note": "Cierre familiar listo para cuento."
+    }
+  ]
+}

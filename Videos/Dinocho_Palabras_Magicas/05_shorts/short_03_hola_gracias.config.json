@@ -1,0 +1,41 @@
+{
+  "slug": "dinocho-short-hola-y-gracias",
+  "title": "Hola y gracias | Canción Infantil con Dinocho #Shorts",
+  "description": "Hola y gracias se vuelven una canción alegre con Dinocho.\n\nUn Short infantil para repetir palabras amables y aprender buenos modales jugando.\n\nSuscríbete a Padres en Acción para más canciones infantiles, cuentos y aventuras para crecer jugando.\n\n#Shorts #Dinocho #HolaYGracias #CancionesInfantiles #PalabrasMagicas",
+  "tags": [
+    "shorts",
+    "Dinocho",
+    "hola y gracias",
+    "palabras mágicas",
+    "canciones infantiles",
+    "buenos modales para niños",
+    "videos educativos para niños",
+    "Padres en Acción"
+  ],
+  "categoryId": "27",
+  "privacyStatus": "private",
+  "madeForKids": true,
+  "language": "es",
+  "thumbnail": "03_assets/miniaturas/miniatura_short_03_hola_y_gracias.jpg",
+  "output": "05_shorts/render/short_03_hola_y_gracias.mp4",
+  "source": "04_render/dinocho_palabras_magicas_calmado_hola_gracias_final_con_outro.mp4",
+  "image": "03_assets/imagenes_shorts_9x16/short_03_hola_gracias_vertical.png",
+  "durationSeconds": 22.482,
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "aspect": "9:16"
+  },
+  "channelOutro": {
+    "enabled": true,
+    "video": "Canal/01_branding/shorts/shorts_endcard_logo_suscribete_4s.mp4",
+    "note": "Cierre vertical estándar de Shorts; no usa el outro 16:9 del video largo."
+  },
+  "shortTiming": {
+    "startSeconds": 68.6,
+    "contentDurationSeconds": 18.45,
+    "endcardDurationSeconds": 4,
+    "idea": "Coro final: mejor parte de repetición con letra grande y nueva imagen vertical de grupo."
+  }
+}

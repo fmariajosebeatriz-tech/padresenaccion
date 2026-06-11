@@ -1,0 +1,144 @@
+{
+  "slug": "dinocho-viaja-por-el-mundo-hd-prueba",
+  "title": "Dinocho viaja por el mundo | Prueba fondos HD",
+  "madeForKids": true,
+  "language": "es",
+  "audio": "../Dinocho_Viaja_por_el_Mundo/04_audio/dinocho_viaja_por_el_mundo_suno_original.mp3",
+  "fitScenesToAudio": false,
+  "output": "04_render/dinocho_viaja_por_el_mundo_hd_prueba.mp4",
+  "finalOutput": "04_render/dinocho_viaja_por_el_mundo_hd_prueba_final_con_outro.mp4",
+  "format": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "videoCrf": 18,
+    "audioBitrate": "192k"
+  },
+  "motion": {
+    "enabled": true,
+    "zoom": 0.08,
+    "transitionDuration": 0.45,
+    "transitions": ["fade", "smoothleft", "smoothright"],
+    "variants": ["zoomIn", "panRight", "zoomOut", "panLeft", "panDown", "panUp"]
+  },
+  "effects": {
+    "enabled": true,
+    "colorPop": true,
+    "sparkles": true,
+    "lightSweep": true,
+    "vignette": false,
+    "finale": true
+  },
+  "scenes": [
+    {
+      "image": "03_assets/imagenes/hd_01_mapa_magico_apertura.png",
+      "duration": 7,
+      "note": "00:00-00:07 Mapa HD con Dinocho."
+    },
+    {
+      "image": "03_assets/imagenes/hd_02_dinocho_armando_maleta.png",
+      "duration": 7,
+      "note": "00:07-00:14 Dinocho preparando maleta con fondo HD."
+    },
+    {
+      "image": "03_assets/imagenes/hd_03_dinocho_sale_a_viajar.png",
+      "duration": 6,
+      "note": "00:14-00:20 Salida de viaje / aeropuerto HD."
+    },
+    {
+      "image": "03_assets/imagenes/hd_04_dinocho_avioneta_ventana.png",
+      "duration": 7.4,
+      "note": "00:20-00:27 Dinocho con avioneta HD."
+    },
+    {
+      "image": "03_assets/imagenes/hd_iguazu_falls_dinocho.png",
+      "duration": 5.8,
+      "note": "00:27.4-00:33.2 Cataratas HD."
+    },
+    {
+      "image": "03_assets/imagenes/hd_grand_canyon_dinocho.png",
+      "duration": 6.8,
+      "note": "00:33.2-00:40 Gran canon HD."
+    },
+    {
+      "image": "03_assets/imagenes/hd_aurora_boreal_dinocho.png",
+      "duration": 9.84,
+      "note": "00:40-00:49.84 Aurora boreal HD."
+    },
+    {
+      "image": "03_assets/imagenes/hd_35_dinocho_mapa_en_avioneta.png",
+      "duration": 9.2,
+      "note": "00:49.84-00:59.04 Dinocho con mapa en avion."
+    },
+    {
+      "image": "03_assets/imagenes/hd_04_dinocho_avioneta_ventana.png",
+      "duration": 9.04,
+      "note": "00:59.04-01:08 Viaje en avioneta HD."
+    },
+    {
+      "image": "03_assets/imagenes/hd_20_transicion_huellitas_mapa.png",
+      "duration": 8.6,
+      "note": "01:08-01:16.68 Transicion de mapa HD."
+    },
+    {
+      "image": "03_assets/imagenes/hd_35_dinocho_mapa_en_avioneta.png",
+      "duration": 2,
+      "note": "01:16.68-01:18.68 Preparacion en avioneta HD."
+    },
+    {
+      "image": "03_assets/imagenes/hd_great_wall_dinocho.png",
+      "duration": 5.28,
+      "note": "01:18.68-01:23.96 Gran muralla HD."
+    },
+    {
+      "image": "03_assets/imagenes/hd_chichen_itza_dinocho.png",
+      "duration": 5.04,
+      "note": "01:23.96-01:29 Chichen Itza HD."
+    },
+    {
+      "image": "03_assets/imagenes/hd_machu_picchu_dinocho.png",
+      "duration": 15,
+      "note": "01:29-01:44 Machu Picchu HD."
+    },
+    {
+      "image": "03_assets/imagenes/hd_20_transicion_huellitas_mapa.png",
+      "duration": 8,
+      "note": "01:44-01:52 Mapa HD."
+    },
+    {
+      "image": "03_assets/imagenes/hd_50_dinocho_cuida_flor_y_papel.png",
+      "duration": 6,
+      "note": "01:52-01:58 Cuidado de naturaleza HD."
+    },
+    {
+      "image": "03_assets/imagenes/hd_04_dinocho_avioneta_ventana.png",
+      "duration": 10.2,
+      "note": "01:58-02:08.2 Ultimo viaje en avioneta HD."
+    },
+    {
+      "image": "03_assets/imagenes/hd_taj_mahal_dinocho.png",
+      "duration": 1.8,
+      "note": "02:08.2-02:10 Taj Mahal HD."
+    },
+    {
+      "image": "03_assets/imagenes/hd_petra_dinocho.png",
+      "duration": 2.6,
+      "note": "02:10-02:12.6 Petra HD."
+    },
+    {
+      "image": "03_assets/imagenes/hd_great_barrier_reef_dinocho.png",
+      "duration": 4.8,
+      "note": "02:12.6-02:17.4 Gran barrera de coral HD."
+    },
+    {
+      "image": "03_assets/imagenes/hd_20_transicion_huellitas_mapa.png",
+      "duration": 9.6,
+      "note": "02:17.4-02:27 Final de estribillo con mapa HD."
+    },
+    {
+      "image": "03_assets/imagenes/hd_99_vuelta_a_casa.png",
+      "duration": 18.96,
+      "note": "02:27-02:45.96 Dinocho vuelve al hogar HD."
+    }
+  ]
+}

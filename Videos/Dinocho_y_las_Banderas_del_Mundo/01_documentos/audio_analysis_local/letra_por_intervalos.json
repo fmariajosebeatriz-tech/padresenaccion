@@ -1,0 +1,3971 @@
+[
+  {
+    "start": 0,
+    "end": 7,
+    "time": "00:00-00:07",
+    "text": "Mi noche miraba en heras ¿Cuántas hay",
+    "context": "Mi noche miraba en heras / ¿Cuántas hay para aprender?",
+    "words": [
+      {
+        "start": 0,
+        "end": 1,
+        "text": "Mi"
+      },
+      {
+        "start": 1,
+        "end": 2,
+        "text": "noche"
+      },
+      {
+        "start": 2,
+        "end": 3,
+        "text": "miraba"
+      },
+      {
+        "start": 3,
+        "end": 4,
+        "text": "en"
+      },
+      {
+        "start": 4,
+        "end": 5,
+        "text": "heras"
+      },
+      {
+        "start": 5,
+        "end": 6.25,
+        "text": "¿Cuántas"
+      },
+      {
+        "start": 6.25,
+        "end": 7.5,
+        "text": "hay"
+      }
+    ]
+  },
+  {
+    "start": 7,
+    "end": 14,
+    "time": "00:07-00:14",
+    "text": "para aprender? La maestra y se",
+    "context": "¿Cuántas hay para aprender? / La maestra y se suele",
+    "words": [
+      {
+        "start": 7.5,
+        "end": 8.75,
+        "text": "para"
+      },
+      {
+        "start": 8.75,
+        "end": 10,
+        "text": "aprender?"
+      },
+      {
+        "start": 10,
+        "end": 11,
+        "text": "La"
+      },
+      {
+        "start": 11,
+        "end": 12,
+        "text": "maestra"
+      },
+      {
+        "start": 12,
+        "end": 13,
+        "text": "y"
+      },
+      {
+        "start": 13,
+        "end": 14,
+        "text": "se"
+      }
+    ]
+  },
+  {
+    "start": 14,
+    "end": 21,
+    "time": "00:14-00:21",
+    "text": "suele Vamos una por vez Mira, pregunto",
+    "context": "La maestra y se suele / Vamos una por vez / Mira, pregunto saludo",
+    "words": [
+      {
+        "start": 14,
+        "end": 15,
+        "text": "suele"
+      },
+      {
+        "start": 15,
+        "end": 16,
+        "text": "Vamos"
+      },
+      {
+        "start": 16,
+        "end": 17,
+        "text": "una"
+      },
+      {
+        "start": 17,
+        "end": 18,
+        "text": "por"
+      },
+      {
+        "start": 18,
+        "end": 19,
+        "text": "vez"
+      },
+      {
+        "start": 19,
+        "end": 20.667,
+        "text": "Mira,"
+      },
+      {
+        "start": 20.667,
+        "end": 22.333,
+        "text": "pregunto"
+      }
+    ]
+  },
+  {
+    "start": 21,
+    "end": 28,
+    "time": "00:21-00:28",
+    "text": "saludo Hola, hola, hola, hola ¡Presisto! ¡Presisto! ¡Presisto! ¡Presisto!",
+    "context": "Mira, pregunto saludo / Hola, hola, hola, hola ¡Presisto! ¡Presisto! ¡Presisto! / ¡Presisto!",
+    "words": [
+      {
+        "start": 22.333,
+        "end": 24,
+        "text": "saludo"
+      },
+      {
+        "start": 24,
+        "end": 24.286,
+        "text": "Hola,"
+      },
+      {
+        "start": 24.286,
+        "end": 24.571,
+        "text": "hola,"
+      },
+      {
+        "start": 24.571,
+        "end": 24.857,
+        "text": "hola,"
+      },
+      {
+        "start": 24.857,
+        "end": 25.143,
+        "text": "hola"
+      },
+      {
+        "start": 25.143,
+        "end": 25.429,
+        "text": "¡Presisto!"
+      },
+      {
+        "start": 25.429,
+        "end": 25.714,
+        "text": "¡Presisto!"
+      },
+      {
+        "start": 25.714,
+        "end": 26,
+        "text": "¡Presisto!"
+      },
+      {
+        "start": 26,
+        "end": 28,
+        "text": "¡Presisto!"
+      }
+    ]
+  },
+  {
+    "start": 28,
+    "end": 35,
+    "time": "00:28-00:35",
+    "text": "¡Presisto! ¡Presisto! ¡Presisto! ¡Presisto!",
+    "context": "¡Presisto! / ¡Presisto! / ¡Presisto! / ¡Presisto!",
+    "words": [
+      {
+        "start": 28,
+        "end": 30,
+        "text": "¡Presisto!"
+      },
+      {
+        "start": 30,
+        "end": 32,
+        "text": "¡Presisto!"
+      },
+      {
+        "start": 32,
+        "end": 34,
+        "text": "¡Presisto!"
+      },
+      {
+        "start": 34,
+        "end": 36,
+        "text": "¡Presisto!"
+      }
+    ]
+  },
+  {
+    "start": 35,
+    "end": 42,
+    "time": "00:35-00:42",
+    "text": "¡Presisto! ¡Presisto! ¡Presisto!",
+    "context": "¡Presisto! / ¡Presisto! / ¡Presisto! / ¡Presisto!",
+    "words": [
+      {
+        "start": 36,
+        "end": 38,
+        "text": "¡Presisto!"
+      },
+      {
+        "start": 38,
+        "end": 40,
+        "text": "¡Presisto!"
+      },
+      {
+        "start": 40,
+        "end": 42,
+        "text": "¡Presisto!"
+      }
+    ]
+  },
+  {
+    "start": 42,
+    "end": 49,
+    "time": "00:42-00:49",
+    "text": "¡Presisto! ¡Presisto! ¡Presisto! ¡Presisto! Para mirar México 3.0 y un escudo especial. Brasil tiene vero de grande. Amarillo y",
+    "context": "¡Presisto! / ¡Presisto! ¡Presisto! ¡Presisto! Para mirar México 3.0 y un escudo especial. / Brasil tiene vero de grande. / Amarillo y azul también.",
+    "words": [
+      {
+        "start": 42,
+        "end": 44,
+        "text": "¡Presisto!"
+      },
+      {
+        "start": 44,
+        "end": 44.147,
+        "text": "¡Presisto!"
+      },
+      {
+        "start": 44.147,
+        "end": 44.295,
+        "text": "¡Presisto!"
+      },
+      {
+        "start": 44.295,
+        "end": 44.442,
+        "text": "¡Presisto!"
+      },
+      {
+        "start": 44.442,
+        "end": 44.589,
+        "text": "Para"
+      },
+      {
+        "start": 44.589,
+        "end": 44.736,
+        "text": "mirar"
+      },
+      {
+        "start": 44.736,
+        "end": 44.884,
+        "text": "México"
+      },
+      {
+        "start": 44.884,
+        "end": 45.031,
+        "text": "3.0"
+      },
+      {
+        "start": 45.031,
+        "end": 45.178,
+        "text": "y"
+      },
+      {
+        "start": 45.178,
+        "end": 45.325,
+        "text": "un"
+      },
+      {
+        "start": 45.325,
+        "end": 45.473,
+        "text": "escudo"
+      },
+      {
+        "start": 45.473,
+        "end": 45.62,
+        "text": "especial."
+      },
+      {
+        "start": 45.62,
+        "end": 46.152,
+        "text": "Brasil"
+      },
+      {
+        "start": 46.152,
+        "end": 46.684,
+        "text": "tiene"
+      },
+      {
+        "start": 46.684,
+        "end": 47.216,
+        "text": "vero"
+      },
+      {
+        "start": 47.216,
+        "end": 47.748,
+        "text": "de"
+      },
+      {
+        "start": 47.748,
+        "end": 48.28,
+        "text": "grande."
+      },
+      {
+        "start": 48.28,
+        "end": 48.85,
+        "text": "Amarillo"
+      },
+      {
+        "start": 48.85,
+        "end": 49.42,
+        "text": "y"
+      }
+    ]
+  },
+  {
+    "start": 49,
+    "end": 56,
+    "time": "00:49-00:56",
+    "text": "azul también. ¡Nadamos trao una obra! Roja roja la puedes ver. Nos carrerá",
+    "context": "Amarillo y azul también. / ¡Nadamos trao una obra! / Roja roja la puedes ver. / Nos carrerá nuestro curso.",
+    "words": [
+      {
+        "start": 49.42,
+        "end": 49.99,
+        "text": "azul"
+      },
+      {
+        "start": 49.99,
+        "end": 50.56,
+        "text": "también."
+      },
+      {
+        "start": 50.56,
+        "end": 51.11,
+        "text": "¡Nadamos"
+      },
+      {
+        "start": 51.11,
+        "end": 51.66,
+        "text": "trao"
+      },
+      {
+        "start": 51.66,
+        "end": 52.21,
+        "text": "una"
+      },
+      {
+        "start": 52.21,
+        "end": 52.76,
+        "text": "obra!"
+      },
+      {
+        "start": 52.76,
+        "end": 53.2,
+        "text": "Roja"
+      },
+      {
+        "start": 53.2,
+        "end": 53.64,
+        "text": "roja"
+      },
+      {
+        "start": 53.64,
+        "end": 54.08,
+        "text": "la"
+      },
+      {
+        "start": 54.08,
+        "end": 54.52,
+        "text": "puedes"
+      },
+      {
+        "start": 54.52,
+        "end": 54.96,
+        "text": "ver."
+      },
+      {
+        "start": 54.96,
+        "end": 55.55,
+        "text": "Nos"
+      },
+      {
+        "start": 55.55,
+        "end": 56.14,
+        "text": "carrerá"
+      }
+    ]
+  },
+  {
+    "start": 56,
+    "end": 63,
+    "time": "00:56-01:03",
+    "text": "nuestro curso. La gente tiene que ganar cada hombre. ¡Nos veran el bien! Un",
+    "context": "Nos carrerá nuestro curso. / La gente tiene que ganar cada hombre. / ¡Nos veran el bien! / Un historia quiere contar",
+    "words": [
+      {
+        "start": 56.14,
+        "end": 56.73,
+        "text": "nuestro"
+      },
+      {
+        "start": 56.73,
+        "end": 57.32,
+        "text": "curso."
+      },
+      {
+        "start": 57.32,
+        "end": 57.777,
+        "text": "La"
+      },
+      {
+        "start": 57.777,
+        "end": 58.234,
+        "text": "gente"
+      },
+      {
+        "start": 58.234,
+        "end": 58.691,
+        "text": "tiene"
+      },
+      {
+        "start": 58.691,
+        "end": 59.149,
+        "text": "que"
+      },
+      {
+        "start": 59.149,
+        "end": 59.606,
+        "text": "ganar"
+      },
+      {
+        "start": 59.606,
+        "end": 60.063,
+        "text": "cada"
+      },
+      {
+        "start": 60.063,
+        "end": 60.52,
+        "text": "hombre."
+      },
+      {
+        "start": 60.52,
+        "end": 61.04,
+        "text": "¡Nos"
+      },
+      {
+        "start": 61.04,
+        "end": 61.56,
+        "text": "veran"
+      },
+      {
+        "start": 61.56,
+        "end": 62.08,
+        "text": "el"
+      },
+      {
+        "start": 62.08,
+        "end": 62.6,
+        "text": "bien!"
+      },
+      {
+        "start": 62.6,
+        "end": 63.2,
+        "text": "Un"
+      }
+    ]
+  },
+  {
+    "start": 63,
+    "end": 70,
+    "time": "01:03-01:10",
+    "text": "historia quiere contar Mira, preguntas al mundo",
+    "context": "Un historia quiere contar / Mira, preguntas al mundo",
+    "words": [
+      {
+        "start": 63.2,
+        "end": 63.8,
+        "text": "historia"
+      },
+      {
+        "start": 63.8,
+        "end": 64.4,
+        "text": "quiere"
+      },
+      {
+        "start": 64.4,
+        "end": 65,
+        "text": "contar"
+      },
+      {
+        "start": 67,
+        "end": 67.75,
+        "text": "Mira,"
+      },
+      {
+        "start": 67.75,
+        "end": 68.5,
+        "text": "preguntas"
+      },
+      {
+        "start": 68.5,
+        "end": 69.25,
+        "text": "al"
+      },
+      {
+        "start": 69.25,
+        "end": 70,
+        "text": "mundo"
+      }
+    ]
+  },
+  {
+    "start": 70,
+    "end": 77,
+    "time": "01:10-01:17",
+    "text": "Hola, hola Hola, hola Hola, hola Hola, hola Mira,",
+    "context": "Hola, hola / Hola, hola / Hola, hola / Hola, hola / Mira, pregunta saludo",
+    "words": [
+      {
+        "start": 70,
+        "end": 71,
+        "text": "Hola,"
+      },
+      {
+        "start": 71,
+        "end": 72,
+        "text": "hola"
+      },
+      {
+        "start": 72,
+        "end": 72.5,
+        "text": "Hola,"
+      },
+      {
+        "start": 72.5,
+        "end": 73,
+        "text": "hola"
+      },
+      {
+        "start": 73,
+        "end": 73.5,
+        "text": "Hola,"
+      },
+      {
+        "start": 73.5,
+        "end": 74,
+        "text": "hola"
+      },
+      {
+        "start": 74,
+        "end": 75,
+        "text": "Hola,"
+      },
+      {
+        "start": 75,
+        "end": 76,
+        "text": "hola"
+      },
+      {
+        "start": 76,
+        "end": 77,
+        "text": "Mira,"
+      }
+    ]
+  },
+  {
+    "start": 77,
+    "end": 84,
+    "time": "01:17-01:24",
+    "text": "pregunta saludo Aprenden que tanto junto Con el error para el color Hola, oh, oh, oh, oh, oh,",
+    "context": "Mira, pregunta saludo / Aprenden que tanto junto / Con el error para el color Hola, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh Pero yo no puedo decir que no hay que ir a mi vida. Yo no puedo decir que no hay que ir a mi vida.",
+    "words": [
+      {
+        "start": 77,
+        "end": 78,
+        "text": "pregunta"
+      },
+      {
+        "start": 78,
+        "end": 79,
+        "text": "saludo"
+      },
+      {
+        "start": 81,
+        "end": 81.5,
+        "text": "Aprenden"
+      },
+      {
+        "start": 81.5,
+        "end": 82,
+        "text": "que"
+      },
+      {
+        "start": 82,
+        "end": 82.5,
+        "text": "tanto"
+      },
+      {
+        "start": 82.5,
+        "end": 83,
+        "text": "junto"
+      },
+      {
+        "start": 83,
+        "end": 83.089,
+        "text": "Con"
+      },
+      {
+        "start": 83.089,
+        "end": 83.179,
+        "text": "el"
+      },
+      {
+        "start": 83.179,
+        "end": 83.268,
+        "text": "error"
+      },
+      {
+        "start": 83.268,
+        "end": 83.358,
+        "text": "para"
+      },
+      {
+        "start": 83.358,
+        "end": 83.447,
+        "text": "el"
+      },
+      {
+        "start": 83.447,
+        "end": 83.537,
+        "text": "color"
+      },
+      {
+        "start": 83.537,
+        "end": 83.626,
+        "text": "Hola,"
+      },
+      {
+        "start": 83.626,
+        "end": 83.715,
+        "text": "oh,"
+      },
+      {
+        "start": 83.715,
+        "end": 83.805,
+        "text": "oh,"
+      },
+      {
+        "start": 83.805,
+        "end": 83.894,
+        "text": "oh,"
+      },
+      {
+        "start": 83.894,
+        "end": 83.984,
+        "text": "oh,"
+      },
+      {
+        "start": 83.984,
+        "end": 84.073,
+        "text": "oh,"
+      }
+    ]
+  },
+  {
+    "start": 84,
+    "end": 91,
+    "time": "01:24-01:31",
+    "text": "oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh,",
+    "context": "Con el error para el color Hola, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh Pero yo no puedo decir que no hay que ir a mi vida. Yo no puedo decir que no hay que ir a mi vida.",
+    "words": [
+      {
+        "start": 84.073,
+        "end": 84.163,
+        "text": "oh,"
+      },
+      {
+        "start": 84.163,
+        "end": 84.252,
+        "text": "oh,"
+      },
+      {
+        "start": 84.252,
+        "end": 84.341,
+        "text": "oh,"
+      },
+      {
+        "start": 84.341,
+        "end": 84.431,
+        "text": "oh,"
+      },
+      {
+        "start": 84.431,
+        "end": 84.52,
+        "text": "oh,"
+      },
+      {
+        "start": 84.52,
+        "end": 84.61,
+        "text": "oh,"
+      },
+      {
+        "start": 84.61,
+        "end": 84.699,
+        "text": "oh,"
+      },
+      {
+        "start": 84.699,
+        "end": 84.789,
+        "text": "oh,"
+      },
+      {
+        "start": 84.789,
+        "end": 84.878,
+        "text": "oh,"
+      },
+      {
+        "start": 84.878,
+        "end": 84.967,
+        "text": "oh,"
+      },
+      {
+        "start": 84.967,
+        "end": 85.057,
+        "text": "oh,"
+      },
+      {
+        "start": 85.057,
+        "end": 85.146,
+        "text": "oh,"
+      },
+      {
+        "start": 85.146,
+        "end": 85.236,
+        "text": "oh,"
+      },
+      {
+        "start": 85.236,
+        "end": 85.325,
+        "text": "oh,"
+      },
+      {
+        "start": 85.325,
+        "end": 85.415,
+        "text": "oh,"
+      },
+      {
+        "start": 85.415,
+        "end": 85.504,
+        "text": "oh,"
+      },
+      {
+        "start": 85.504,
+        "end": 85.593,
+        "text": "oh,"
+      },
+      {
+        "start": 85.593,
+        "end": 85.683,
+        "text": "oh,"
+      },
+      {
+        "start": 85.683,
+        "end": 85.772,
+        "text": "oh,"
+      },
+      {
+        "start": 85.772,
+        "end": 85.862,
+        "text": "oh,"
+      },
+      {
+        "start": 85.862,
+        "end": 85.951,
+        "text": "oh,"
+      },
+      {
+        "start": 85.951,
+        "end": 86.041,
+        "text": "oh,"
+      },
+      {
+        "start": 86.041,
+        "end": 86.13,
+        "text": "oh,"
+      },
+      {
+        "start": 86.13,
+        "end": 86.22,
+        "text": "oh,"
+      },
+      {
+        "start": 86.22,
+        "end": 86.309,
+        "text": "oh,"
+      },
+      {
+        "start": 86.309,
+        "end": 86.398,
+        "text": "oh,"
+      },
+      {
+        "start": 86.398,
+        "end": 86.488,
+        "text": "oh,"
+      },
+      {
+        "start": 86.488,
+        "end": 86.577,
+        "text": "oh,"
+      },
+      {
+        "start": 86.577,
+        "end": 86.667,
+        "text": "oh,"
+      },
+      {
+        "start": 86.667,
+        "end": 86.756,
+        "text": "oh,"
+      },
+      {
+        "start": 86.756,
+        "end": 86.846,
+        "text": "oh,"
+      },
+      {
+        "start": 86.846,
+        "end": 86.935,
+        "text": "oh,"
+      },
+      {
+        "start": 86.935,
+        "end": 87.024,
+        "text": "oh,"
+      },
+      {
+        "start": 87.024,
+        "end": 87.114,
+        "text": "oh,"
+      },
+      {
+        "start": 87.114,
+        "end": 87.203,
+        "text": "oh,"
+      },
+      {
+        "start": 87.203,
+        "end": 87.293,
+        "text": "oh,"
+      },
+      {
+        "start": 87.293,
+        "end": 87.382,
+        "text": "oh,"
+      },
+      {
+        "start": 87.382,
+        "end": 87.472,
+        "text": "oh,"
+      },
+      {
+        "start": 87.472,
+        "end": 87.561,
+        "text": "oh,"
+      },
+      {
+        "start": 87.561,
+        "end": 87.65,
+        "text": "oh,"
+      },
+      {
+        "start": 87.65,
+        "end": 87.74,
+        "text": "oh,"
+      },
+      {
+        "start": 87.74,
+        "end": 87.829,
+        "text": "oh,"
+      },
+      {
+        "start": 87.829,
+        "end": 87.919,
+        "text": "oh,"
+      },
+      {
+        "start": 87.919,
+        "end": 88.008,
+        "text": "oh,"
+      },
+      {
+        "start": 88.008,
+        "end": 88.098,
+        "text": "oh,"
+      },
+      {
+        "start": 88.098,
+        "end": 88.187,
+        "text": "oh,"
+      },
+      {
+        "start": 88.187,
+        "end": 88.276,
+        "text": "oh,"
+      },
+      {
+        "start": 88.276,
+        "end": 88.366,
+        "text": "oh,"
+      },
+      {
+        "start": 88.366,
+        "end": 88.455,
+        "text": "oh,"
+      },
+      {
+        "start": 88.455,
+        "end": 88.545,
+        "text": "oh,"
+      },
+      {
+        "start": 88.545,
+        "end": 88.634,
+        "text": "oh,"
+      },
+      {
+        "start": 88.634,
+        "end": 88.724,
+        "text": "oh,"
+      },
+      {
+        "start": 88.724,
+        "end": 88.813,
+        "text": "oh,"
+      },
+      {
+        "start": 88.813,
+        "end": 88.902,
+        "text": "oh,"
+      },
+      {
+        "start": 88.902,
+        "end": 88.992,
+        "text": "oh,"
+      },
+      {
+        "start": 88.992,
+        "end": 89.081,
+        "text": "oh,"
+      },
+      {
+        "start": 89.081,
+        "end": 89.171,
+        "text": "oh,"
+      },
+      {
+        "start": 89.171,
+        "end": 89.26,
+        "text": "oh,"
+      },
+      {
+        "start": 89.26,
+        "end": 89.35,
+        "text": "oh,"
+      },
+      {
+        "start": 89.35,
+        "end": 89.439,
+        "text": "oh,"
+      },
+      {
+        "start": 89.439,
+        "end": 89.528,
+        "text": "oh,"
+      },
+      {
+        "start": 89.528,
+        "end": 89.618,
+        "text": "oh,"
+      },
+      {
+        "start": 89.618,
+        "end": 89.707,
+        "text": "oh,"
+      },
+      {
+        "start": 89.707,
+        "end": 89.797,
+        "text": "oh,"
+      },
+      {
+        "start": 89.797,
+        "end": 89.886,
+        "text": "oh,"
+      },
+      {
+        "start": 89.886,
+        "end": 89.976,
+        "text": "oh,"
+      },
+      {
+        "start": 89.976,
+        "end": 90.065,
+        "text": "oh,"
+      },
+      {
+        "start": 90.065,
+        "end": 90.154,
+        "text": "oh,"
+      },
+      {
+        "start": 90.154,
+        "end": 90.244,
+        "text": "oh,"
+      },
+      {
+        "start": 90.244,
+        "end": 90.333,
+        "text": "oh,"
+      },
+      {
+        "start": 90.333,
+        "end": 90.423,
+        "text": "oh,"
+      },
+      {
+        "start": 90.423,
+        "end": 90.512,
+        "text": "oh,"
+      },
+      {
+        "start": 90.512,
+        "end": 90.602,
+        "text": "oh,"
+      },
+      {
+        "start": 90.602,
+        "end": 90.691,
+        "text": "oh,"
+      },
+      {
+        "start": 90.691,
+        "end": 90.78,
+        "text": "oh,"
+      },
+      {
+        "start": 90.78,
+        "end": 90.87,
+        "text": "oh,"
+      },
+      {
+        "start": 90.87,
+        "end": 90.959,
+        "text": "oh,"
+      },
+      {
+        "start": 90.959,
+        "end": 91.049,
+        "text": "oh,"
+      }
+    ]
+  },
+  {
+    "start": 91,
+    "end": 98,
+    "time": "01:31-01:38",
+    "text": "oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh,",
+    "context": "Con el error para el color Hola, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh Pero yo no puedo decir que no hay que ir a mi vida. Yo no puedo decir que no hay que ir a mi vida.",
+    "words": [
+      {
+        "start": 91.049,
+        "end": 91.138,
+        "text": "oh,"
+      },
+      {
+        "start": 91.138,
+        "end": 91.228,
+        "text": "oh,"
+      },
+      {
+        "start": 91.228,
+        "end": 91.317,
+        "text": "oh,"
+      },
+      {
+        "start": 91.317,
+        "end": 91.407,
+        "text": "oh,"
+      },
+      {
+        "start": 91.407,
+        "end": 91.496,
+        "text": "oh,"
+      },
+      {
+        "start": 91.496,
+        "end": 91.585,
+        "text": "oh,"
+      },
+      {
+        "start": 91.585,
+        "end": 91.675,
+        "text": "oh,"
+      },
+      {
+        "start": 91.675,
+        "end": 91.764,
+        "text": "oh,"
+      },
+      {
+        "start": 91.764,
+        "end": 91.854,
+        "text": "oh,"
+      },
+      {
+        "start": 91.854,
+        "end": 91.943,
+        "text": "oh,"
+      },
+      {
+        "start": 91.943,
+        "end": 92.033,
+        "text": "oh,"
+      },
+      {
+        "start": 92.033,
+        "end": 92.122,
+        "text": "oh,"
+      },
+      {
+        "start": 92.122,
+        "end": 92.211,
+        "text": "oh,"
+      },
+      {
+        "start": 92.211,
+        "end": 92.301,
+        "text": "oh,"
+      },
+      {
+        "start": 92.301,
+        "end": 92.39,
+        "text": "oh,"
+      },
+      {
+        "start": 92.39,
+        "end": 92.48,
+        "text": "oh,"
+      },
+      {
+        "start": 92.48,
+        "end": 92.569,
+        "text": "oh,"
+      },
+      {
+        "start": 92.569,
+        "end": 92.659,
+        "text": "oh,"
+      },
+      {
+        "start": 92.659,
+        "end": 92.748,
+        "text": "oh,"
+      },
+      {
+        "start": 92.748,
+        "end": 92.837,
+        "text": "oh,"
+      },
+      {
+        "start": 92.837,
+        "end": 92.927,
+        "text": "oh,"
+      },
+      {
+        "start": 92.927,
+        "end": 93.016,
+        "text": "oh,"
+      },
+      {
+        "start": 93.016,
+        "end": 93.106,
+        "text": "oh,"
+      },
+      {
+        "start": 93.106,
+        "end": 93.195,
+        "text": "oh,"
+      },
+      {
+        "start": 93.195,
+        "end": 93.285,
+        "text": "oh,"
+      },
+      {
+        "start": 93.285,
+        "end": 93.374,
+        "text": "oh,"
+      },
+      {
+        "start": 93.374,
+        "end": 93.463,
+        "text": "oh,"
+      },
+      {
+        "start": 93.463,
+        "end": 93.553,
+        "text": "oh,"
+      },
+      {
+        "start": 93.553,
+        "end": 93.642,
+        "text": "oh,"
+      },
+      {
+        "start": 93.642,
+        "end": 93.732,
+        "text": "oh,"
+      },
+      {
+        "start": 93.732,
+        "end": 93.821,
+        "text": "oh,"
+      },
+      {
+        "start": 93.821,
+        "end": 93.911,
+        "text": "oh,"
+      },
+      {
+        "start": 93.911,
+        "end": 94,
+        "text": "oh,"
+      },
+      {
+        "start": 94,
+        "end": 94.089,
+        "text": "oh,"
+      },
+      {
+        "start": 94.089,
+        "end": 94.179,
+        "text": "oh,"
+      },
+      {
+        "start": 94.179,
+        "end": 94.268,
+        "text": "oh,"
+      },
+      {
+        "start": 94.268,
+        "end": 94.358,
+        "text": "oh,"
+      },
+      {
+        "start": 94.358,
+        "end": 94.447,
+        "text": "oh,"
+      },
+      {
+        "start": 94.447,
+        "end": 94.537,
+        "text": "oh,"
+      },
+      {
+        "start": 94.537,
+        "end": 94.626,
+        "text": "oh,"
+      },
+      {
+        "start": 94.626,
+        "end": 94.715,
+        "text": "oh,"
+      },
+      {
+        "start": 94.715,
+        "end": 94.805,
+        "text": "oh,"
+      },
+      {
+        "start": 94.805,
+        "end": 94.894,
+        "text": "oh,"
+      },
+      {
+        "start": 94.894,
+        "end": 94.984,
+        "text": "oh,"
+      },
+      {
+        "start": 94.984,
+        "end": 95.073,
+        "text": "oh,"
+      },
+      {
+        "start": 95.073,
+        "end": 95.163,
+        "text": "oh,"
+      },
+      {
+        "start": 95.163,
+        "end": 95.252,
+        "text": "oh,"
+      },
+      {
+        "start": 95.252,
+        "end": 95.341,
+        "text": "oh,"
+      },
+      {
+        "start": 95.341,
+        "end": 95.431,
+        "text": "oh,"
+      },
+      {
+        "start": 95.431,
+        "end": 95.52,
+        "text": "oh,"
+      },
+      {
+        "start": 95.52,
+        "end": 95.61,
+        "text": "oh,"
+      },
+      {
+        "start": 95.61,
+        "end": 95.699,
+        "text": "oh,"
+      },
+      {
+        "start": 95.699,
+        "end": 95.789,
+        "text": "oh,"
+      },
+      {
+        "start": 95.789,
+        "end": 95.878,
+        "text": "oh,"
+      },
+      {
+        "start": 95.878,
+        "end": 95.967,
+        "text": "oh,"
+      },
+      {
+        "start": 95.967,
+        "end": 96.057,
+        "text": "oh,"
+      },
+      {
+        "start": 96.057,
+        "end": 96.146,
+        "text": "oh,"
+      },
+      {
+        "start": 96.146,
+        "end": 96.236,
+        "text": "oh,"
+      },
+      {
+        "start": 96.236,
+        "end": 96.325,
+        "text": "oh,"
+      },
+      {
+        "start": 96.325,
+        "end": 96.415,
+        "text": "oh,"
+      },
+      {
+        "start": 96.415,
+        "end": 96.504,
+        "text": "oh,"
+      },
+      {
+        "start": 96.504,
+        "end": 96.593,
+        "text": "oh,"
+      },
+      {
+        "start": 96.593,
+        "end": 96.683,
+        "text": "oh,"
+      },
+      {
+        "start": 96.683,
+        "end": 96.772,
+        "text": "oh,"
+      },
+      {
+        "start": 96.772,
+        "end": 96.862,
+        "text": "oh,"
+      },
+      {
+        "start": 96.862,
+        "end": 96.951,
+        "text": "oh,"
+      },
+      {
+        "start": 96.951,
+        "end": 97.041,
+        "text": "oh,"
+      },
+      {
+        "start": 97.041,
+        "end": 97.13,
+        "text": "oh,"
+      },
+      {
+        "start": 97.13,
+        "end": 97.22,
+        "text": "oh,"
+      },
+      {
+        "start": 97.22,
+        "end": 97.309,
+        "text": "oh,"
+      },
+      {
+        "start": 97.309,
+        "end": 97.398,
+        "text": "oh,"
+      },
+      {
+        "start": 97.398,
+        "end": 97.488,
+        "text": "oh,"
+      },
+      {
+        "start": 97.488,
+        "end": 97.577,
+        "text": "oh,"
+      },
+      {
+        "start": 97.577,
+        "end": 97.667,
+        "text": "oh,"
+      },
+      {
+        "start": 97.667,
+        "end": 97.756,
+        "text": "oh,"
+      },
+      {
+        "start": 97.756,
+        "end": 97.846,
+        "text": "oh,"
+      },
+      {
+        "start": 97.846,
+        "end": 97.935,
+        "text": "oh,"
+      },
+      {
+        "start": 97.935,
+        "end": 98.024,
+        "text": "oh,"
+      }
+    ]
+  },
+  {
+    "start": 98,
+    "end": 105,
+    "time": "01:38-01:45",
+    "text": "oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh Pero yo no puedo decir que no hay que ir a mi vida. Yo no puedo decir que no hay que ir a mi vida.",
+    "context": "Con el error para el color Hola, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh Pero yo no puedo decir que no hay que ir a mi vida. Yo no puedo decir que no hay que ir a mi vida.",
+    "words": [
+      {
+        "start": 98.024,
+        "end": 98.114,
+        "text": "oh,"
+      },
+      {
+        "start": 98.114,
+        "end": 98.203,
+        "text": "oh,"
+      },
+      {
+        "start": 98.203,
+        "end": 98.293,
+        "text": "oh,"
+      },
+      {
+        "start": 98.293,
+        "end": 98.382,
+        "text": "oh,"
+      },
+      {
+        "start": 98.382,
+        "end": 98.472,
+        "text": "oh,"
+      },
+      {
+        "start": 98.472,
+        "end": 98.561,
+        "text": "oh,"
+      },
+      {
+        "start": 98.561,
+        "end": 98.65,
+        "text": "oh,"
+      },
+      {
+        "start": 98.65,
+        "end": 98.74,
+        "text": "oh,"
+      },
+      {
+        "start": 98.74,
+        "end": 98.829,
+        "text": "oh,"
+      },
+      {
+        "start": 98.829,
+        "end": 98.919,
+        "text": "oh,"
+      },
+      {
+        "start": 98.919,
+        "end": 99.008,
+        "text": "oh,"
+      },
+      {
+        "start": 99.008,
+        "end": 99.098,
+        "text": "oh,"
+      },
+      {
+        "start": 99.098,
+        "end": 99.187,
+        "text": "oh,"
+      },
+      {
+        "start": 99.187,
+        "end": 99.276,
+        "text": "oh,"
+      },
+      {
+        "start": 99.276,
+        "end": 99.366,
+        "text": "oh,"
+      },
+      {
+        "start": 99.366,
+        "end": 99.455,
+        "text": "oh,"
+      },
+      {
+        "start": 99.455,
+        "end": 99.545,
+        "text": "oh,"
+      },
+      {
+        "start": 99.545,
+        "end": 99.634,
+        "text": "oh,"
+      },
+      {
+        "start": 99.634,
+        "end": 99.724,
+        "text": "oh,"
+      },
+      {
+        "start": 99.724,
+        "end": 99.813,
+        "text": "oh,"
+      },
+      {
+        "start": 99.813,
+        "end": 99.902,
+        "text": "oh,"
+      },
+      {
+        "start": 99.902,
+        "end": 99.992,
+        "text": "oh,"
+      },
+      {
+        "start": 99.992,
+        "end": 100.081,
+        "text": "oh,"
+      },
+      {
+        "start": 100.081,
+        "end": 100.171,
+        "text": "oh,"
+      },
+      {
+        "start": 100.171,
+        "end": 100.26,
+        "text": "oh,"
+      },
+      {
+        "start": 100.26,
+        "end": 100.35,
+        "text": "oh,"
+      },
+      {
+        "start": 100.35,
+        "end": 100.439,
+        "text": "oh,"
+      },
+      {
+        "start": 100.439,
+        "end": 100.528,
+        "text": "oh,"
+      },
+      {
+        "start": 100.528,
+        "end": 100.618,
+        "text": "oh,"
+      },
+      {
+        "start": 100.618,
+        "end": 100.707,
+        "text": "oh,"
+      },
+      {
+        "start": 100.707,
+        "end": 100.797,
+        "text": "oh,"
+      },
+      {
+        "start": 100.797,
+        "end": 100.886,
+        "text": "oh,"
+      },
+      {
+        "start": 100.886,
+        "end": 100.976,
+        "text": "oh,"
+      },
+      {
+        "start": 100.976,
+        "end": 101.065,
+        "text": "oh,"
+      },
+      {
+        "start": 101.065,
+        "end": 101.154,
+        "text": "oh,"
+      },
+      {
+        "start": 101.154,
+        "end": 101.244,
+        "text": "oh,"
+      },
+      {
+        "start": 101.244,
+        "end": 101.333,
+        "text": "oh,"
+      },
+      {
+        "start": 101.333,
+        "end": 101.423,
+        "text": "oh,"
+      },
+      {
+        "start": 101.423,
+        "end": 101.512,
+        "text": "oh,"
+      },
+      {
+        "start": 101.512,
+        "end": 101.602,
+        "text": "oh,"
+      },
+      {
+        "start": 101.602,
+        "end": 101.691,
+        "text": "oh,"
+      },
+      {
+        "start": 101.691,
+        "end": 101.78,
+        "text": "oh,"
+      },
+      {
+        "start": 101.78,
+        "end": 101.87,
+        "text": "oh,"
+      },
+      {
+        "start": 101.87,
+        "end": 101.959,
+        "text": "oh,"
+      },
+      {
+        "start": 101.959,
+        "end": 102.049,
+        "text": "oh,"
+      },
+      {
+        "start": 102.049,
+        "end": 102.138,
+        "text": "oh,"
+      },
+      {
+        "start": 102.138,
+        "end": 102.228,
+        "text": "oh,"
+      },
+      {
+        "start": 102.228,
+        "end": 102.317,
+        "text": "oh,"
+      },
+      {
+        "start": 102.317,
+        "end": 102.407,
+        "text": "oh,"
+      },
+      {
+        "start": 102.407,
+        "end": 102.496,
+        "text": "oh,"
+      },
+      {
+        "start": 102.496,
+        "end": 102.585,
+        "text": "oh,"
+      },
+      {
+        "start": 102.585,
+        "end": 102.675,
+        "text": "oh,"
+      },
+      {
+        "start": 102.675,
+        "end": 102.764,
+        "text": "oh"
+      },
+      {
+        "start": 102.764,
+        "end": 102.854,
+        "text": "Pero"
+      },
+      {
+        "start": 102.854,
+        "end": 102.943,
+        "text": "yo"
+      },
+      {
+        "start": 102.943,
+        "end": 103.033,
+        "text": "no"
+      },
+      {
+        "start": 103.033,
+        "end": 103.122,
+        "text": "puedo"
+      },
+      {
+        "start": 103.122,
+        "end": 103.211,
+        "text": "decir"
+      },
+      {
+        "start": 103.211,
+        "end": 103.301,
+        "text": "que"
+      },
+      {
+        "start": 103.301,
+        "end": 103.39,
+        "text": "no"
+      },
+      {
+        "start": 103.39,
+        "end": 103.48,
+        "text": "hay"
+      },
+      {
+        "start": 103.48,
+        "end": 103.569,
+        "text": "que"
+      },
+      {
+        "start": 103.569,
+        "end": 103.659,
+        "text": "ir"
+      },
+      {
+        "start": 103.659,
+        "end": 103.748,
+        "text": "a"
+      },
+      {
+        "start": 103.748,
+        "end": 103.837,
+        "text": "mi"
+      },
+      {
+        "start": 103.837,
+        "end": 103.927,
+        "text": "vida."
+      },
+      {
+        "start": 103.927,
+        "end": 104.016,
+        "text": "Yo"
+      },
+      {
+        "start": 104.016,
+        "end": 104.106,
+        "text": "no"
+      },
+      {
+        "start": 104.106,
+        "end": 104.195,
+        "text": "puedo"
+      },
+      {
+        "start": 104.195,
+        "end": 104.285,
+        "text": "decir"
+      },
+      {
+        "start": 104.285,
+        "end": 104.374,
+        "text": "que"
+      },
+      {
+        "start": 104.374,
+        "end": 104.463,
+        "text": "no"
+      },
+      {
+        "start": 104.463,
+        "end": 104.553,
+        "text": "hay"
+      },
+      {
+        "start": 104.553,
+        "end": 104.642,
+        "text": "que"
+      },
+      {
+        "start": 104.642,
+        "end": 104.732,
+        "text": "ir"
+      },
+      {
+        "start": 104.732,
+        "end": 104.821,
+        "text": "a"
+      },
+      {
+        "start": 104.821,
+        "end": 104.911,
+        "text": "mi"
+      },
+      {
+        "start": 104.911,
+        "end": 105,
+        "text": "vida."
+      }
+    ]
+  },
+  {
+    "start": 105,
+    "end": 112,
+    "time": "01:45-01:52",
+    "text": "Yo no puedo decir que no hay que ir a mi vida. Yo no puedo decir que no hay que ir a mi vida. Yo no puedo decir que no hay que ir a mi vida.",
+    "context": "Yo no puedo decir que no hay que ir a mi vida. / Yo no puedo decir que no hay que ir a mi vida. / Yo no puedo decir que no hay que ir a mi vida.",
+    "words": [
+      {
+        "start": 105,
+        "end": 105.167,
+        "text": "Yo"
+      },
+      {
+        "start": 105.167,
+        "end": 105.333,
+        "text": "no"
+      },
+      {
+        "start": 105.333,
+        "end": 105.5,
+        "text": "puedo"
+      },
+      {
+        "start": 105.5,
+        "end": 105.667,
+        "text": "decir"
+      },
+      {
+        "start": 105.667,
+        "end": 105.833,
+        "text": "que"
+      },
+      {
+        "start": 105.833,
+        "end": 106,
+        "text": "no"
+      },
+      {
+        "start": 106,
+        "end": 106.167,
+        "text": "hay"
+      },
+      {
+        "start": 106.167,
+        "end": 106.333,
+        "text": "que"
+      },
+      {
+        "start": 106.333,
+        "end": 106.5,
+        "text": "ir"
+      },
+      {
+        "start": 106.5,
+        "end": 106.667,
+        "text": "a"
+      },
+      {
+        "start": 106.667,
+        "end": 106.833,
+        "text": "mi"
+      },
+      {
+        "start": 106.833,
+        "end": 107,
+        "text": "vida."
+      },
+      {
+        "start": 107,
+        "end": 107.167,
+        "text": "Yo"
+      },
+      {
+        "start": 107.167,
+        "end": 107.333,
+        "text": "no"
+      },
+      {
+        "start": 107.333,
+        "end": 107.5,
+        "text": "puedo"
+      },
+      {
+        "start": 107.5,
+        "end": 107.667,
+        "text": "decir"
+      },
+      {
+        "start": 107.667,
+        "end": 107.833,
+        "text": "que"
+      },
+      {
+        "start": 107.833,
+        "end": 108,
+        "text": "no"
+      },
+      {
+        "start": 108,
+        "end": 108.167,
+        "text": "hay"
+      },
+      {
+        "start": 108.167,
+        "end": 108.333,
+        "text": "que"
+      },
+      {
+        "start": 108.333,
+        "end": 108.5,
+        "text": "ir"
+      },
+      {
+        "start": 108.5,
+        "end": 108.667,
+        "text": "a"
+      },
+      {
+        "start": 108.667,
+        "end": 108.833,
+        "text": "mi"
+      },
+      {
+        "start": 108.833,
+        "end": 109,
+        "text": "vida."
+      },
+      {
+        "start": 109,
+        "end": 109.25,
+        "text": "Yo"
+      },
+      {
+        "start": 109.25,
+        "end": 109.5,
+        "text": "no"
+      },
+      {
+        "start": 109.5,
+        "end": 109.75,
+        "text": "puedo"
+      },
+      {
+        "start": 109.75,
+        "end": 110,
+        "text": "decir"
+      },
+      {
+        "start": 110,
+        "end": 110.25,
+        "text": "que"
+      },
+      {
+        "start": 110.25,
+        "end": 110.5,
+        "text": "no"
+      },
+      {
+        "start": 110.5,
+        "end": 110.75,
+        "text": "hay"
+      },
+      {
+        "start": 110.75,
+        "end": 111,
+        "text": "que"
+      },
+      {
+        "start": 111,
+        "end": 111.25,
+        "text": "ir"
+      },
+      {
+        "start": 111.25,
+        "end": 111.5,
+        "text": "a"
+      },
+      {
+        "start": 111.5,
+        "end": 111.75,
+        "text": "mi"
+      },
+      {
+        "start": 111.75,
+        "end": 112,
+        "text": "vida."
+      }
+    ]
+  },
+  {
+    "start": 112,
+    "end": 119,
+    "time": "01:52-01:59",
+    "text": "Yo no puedo decir que no hay que ir a mi vida. Yo no puedo decir que no hay que ir a mi vida. Yo no puedo decir que no hay que ir a mi vida. Yo no puedo decir que no",
+    "context": "Yo no puedo decir que no hay que ir a mi vida. / Yo no puedo decir que no hay que ir a mi vida. / Yo no puedo decir que no hay que ir a mi vida. / Yo no puedo decir que no hay que ir a mi vida.",
+    "words": [
+      {
+        "start": 112,
+        "end": 112.167,
+        "text": "Yo"
+      },
+      {
+        "start": 112.167,
+        "end": 112.333,
+        "text": "no"
+      },
+      {
+        "start": 112.333,
+        "end": 112.5,
+        "text": "puedo"
+      },
+      {
+        "start": 112.5,
+        "end": 112.667,
+        "text": "decir"
+      },
+      {
+        "start": 112.667,
+        "end": 112.833,
+        "text": "que"
+      },
+      {
+        "start": 112.833,
+        "end": 113,
+        "text": "no"
+      },
+      {
+        "start": 113,
+        "end": 113.167,
+        "text": "hay"
+      },
+      {
+        "start": 113.167,
+        "end": 113.333,
+        "text": "que"
+      },
+      {
+        "start": 113.333,
+        "end": 113.5,
+        "text": "ir"
+      },
+      {
+        "start": 113.5,
+        "end": 113.667,
+        "text": "a"
+      },
+      {
+        "start": 113.667,
+        "end": 113.833,
+        "text": "mi"
+      },
+      {
+        "start": 113.833,
+        "end": 114,
+        "text": "vida."
+      },
+      {
+        "start": 114,
+        "end": 114.167,
+        "text": "Yo"
+      },
+      {
+        "start": 114.167,
+        "end": 114.333,
+        "text": "no"
+      },
+      {
+        "start": 114.333,
+        "end": 114.5,
+        "text": "puedo"
+      },
+      {
+        "start": 114.5,
+        "end": 114.667,
+        "text": "decir"
+      },
+      {
+        "start": 114.667,
+        "end": 114.833,
+        "text": "que"
+      },
+      {
+        "start": 114.833,
+        "end": 115,
+        "text": "no"
+      },
+      {
+        "start": 115,
+        "end": 115.167,
+        "text": "hay"
+      },
+      {
+        "start": 115.167,
+        "end": 115.333,
+        "text": "que"
+      },
+      {
+        "start": 115.333,
+        "end": 115.5,
+        "text": "ir"
+      },
+      {
+        "start": 115.5,
+        "end": 115.667,
+        "text": "a"
+      },
+      {
+        "start": 115.667,
+        "end": 115.833,
+        "text": "mi"
+      },
+      {
+        "start": 115.833,
+        "end": 116,
+        "text": "vida."
+      },
+      {
+        "start": 116,
+        "end": 116.167,
+        "text": "Yo"
+      },
+      {
+        "start": 116.167,
+        "end": 116.333,
+        "text": "no"
+      },
+      {
+        "start": 116.333,
+        "end": 116.5,
+        "text": "puedo"
+      },
+      {
+        "start": 116.5,
+        "end": 116.667,
+        "text": "decir"
+      },
+      {
+        "start": 116.667,
+        "end": 116.833,
+        "text": "que"
+      },
+      {
+        "start": 116.833,
+        "end": 117,
+        "text": "no"
+      },
+      {
+        "start": 117,
+        "end": 117.167,
+        "text": "hay"
+      },
+      {
+        "start": 117.167,
+        "end": 117.333,
+        "text": "que"
+      },
+      {
+        "start": 117.333,
+        "end": 117.5,
+        "text": "ir"
+      },
+      {
+        "start": 117.5,
+        "end": 117.667,
+        "text": "a"
+      },
+      {
+        "start": 117.667,
+        "end": 117.833,
+        "text": "mi"
+      },
+      {
+        "start": 117.833,
+        "end": 118,
+        "text": "vida."
+      },
+      {
+        "start": 118,
+        "end": 118.167,
+        "text": "Yo"
+      },
+      {
+        "start": 118.167,
+        "end": 118.333,
+        "text": "no"
+      },
+      {
+        "start": 118.333,
+        "end": 118.5,
+        "text": "puedo"
+      },
+      {
+        "start": 118.5,
+        "end": 118.667,
+        "text": "decir"
+      },
+      {
+        "start": 118.667,
+        "end": 118.833,
+        "text": "que"
+      },
+      {
+        "start": 118.833,
+        "end": 119,
+        "text": "no"
+      }
+    ]
+  },
+  {
+    "start": 119,
+    "end": 126,
+    "time": "01:59-02:06",
+    "text": "hay que ir a mi vida. Yo no puedo decir que no hay que ir a mi vida. Yo no puedo decir que no hay que ir a mi vida. Yo no puedo decir que no hay que ir a mi vida. Yo no puedo decir que no hay que ir a mi vida. Yo no puedo decir que no hay que ir a mi vida. Yo no puedo decir que ir a mi vida. Yo no puedo decir que no hay que ir a mi vida. Yo no puedo decir que ir a mi vida. Ahora el mundo, en mi noche no sabe todo Espero ya saben empezar Mira el",
+    "context": "Yo no puedo decir que no hay que ir a mi vida. / Yo no puedo decir que no hay que ir a mi vida. / Yo no puedo decir que no hay que ir a mi vida. / Yo no puedo decir que no hay que ir a mi vida. / Yo no puedo decir que no hay que ir a mi vida. / Yo no puedo decir que no hay que ir a mi vida. Yo no puedo decir que ir a mi vida. Yo no puedo decir que no hay que ir a mi vida. Yo no puedo decir que ir a mi vida. Ahora el mundo, en mi noche no sabe todo Espero ya saben empezar / Mira el conojo curioso",
+    "words": [
+      {
+        "start": 119,
+        "end": 119.167,
+        "text": "hay"
+      },
+      {
+        "start": 119.167,
+        "end": 119.333,
+        "text": "que"
+      },
+      {
+        "start": 119.333,
+        "end": 119.5,
+        "text": "ir"
+      },
+      {
+        "start": 119.5,
+        "end": 119.667,
+        "text": "a"
+      },
+      {
+        "start": 119.667,
+        "end": 119.833,
+        "text": "mi"
+      },
+      {
+        "start": 119.833,
+        "end": 120,
+        "text": "vida."
+      },
+      {
+        "start": 120,
+        "end": 120.083,
+        "text": "Yo"
+      },
+      {
+        "start": 120.083,
+        "end": 120.167,
+        "text": "no"
+      },
+      {
+        "start": 120.167,
+        "end": 120.25,
+        "text": "puedo"
+      },
+      {
+        "start": 120.25,
+        "end": 120.333,
+        "text": "decir"
+      },
+      {
+        "start": 120.333,
+        "end": 120.417,
+        "text": "que"
+      },
+      {
+        "start": 120.417,
+        "end": 120.5,
+        "text": "no"
+      },
+      {
+        "start": 120.5,
+        "end": 120.583,
+        "text": "hay"
+      },
+      {
+        "start": 120.583,
+        "end": 120.667,
+        "text": "que"
+      },
+      {
+        "start": 120.667,
+        "end": 120.75,
+        "text": "ir"
+      },
+      {
+        "start": 120.75,
+        "end": 120.833,
+        "text": "a"
+      },
+      {
+        "start": 120.833,
+        "end": 120.917,
+        "text": "mi"
+      },
+      {
+        "start": 120.917,
+        "end": 121,
+        "text": "vida."
+      },
+      {
+        "start": 121,
+        "end": 121.083,
+        "text": "Yo"
+      },
+      {
+        "start": 121.083,
+        "end": 121.167,
+        "text": "no"
+      },
+      {
+        "start": 121.167,
+        "end": 121.25,
+        "text": "puedo"
+      },
+      {
+        "start": 121.25,
+        "end": 121.333,
+        "text": "decir"
+      },
+      {
+        "start": 121.333,
+        "end": 121.417,
+        "text": "que"
+      },
+      {
+        "start": 121.417,
+        "end": 121.5,
+        "text": "no"
+      },
+      {
+        "start": 121.5,
+        "end": 121.583,
+        "text": "hay"
+      },
+      {
+        "start": 121.583,
+        "end": 121.667,
+        "text": "que"
+      },
+      {
+        "start": 121.667,
+        "end": 121.75,
+        "text": "ir"
+      },
+      {
+        "start": 121.75,
+        "end": 121.833,
+        "text": "a"
+      },
+      {
+        "start": 121.833,
+        "end": 121.917,
+        "text": "mi"
+      },
+      {
+        "start": 121.917,
+        "end": 122,
+        "text": "vida."
+      },
+      {
+        "start": 122,
+        "end": 122.083,
+        "text": "Yo"
+      },
+      {
+        "start": 122.083,
+        "end": 122.167,
+        "text": "no"
+      },
+      {
+        "start": 122.167,
+        "end": 122.25,
+        "text": "puedo"
+      },
+      {
+        "start": 122.25,
+        "end": 122.333,
+        "text": "decir"
+      },
+      {
+        "start": 122.333,
+        "end": 122.417,
+        "text": "que"
+      },
+      {
+        "start": 122.417,
+        "end": 122.5,
+        "text": "no"
+      },
+      {
+        "start": 122.5,
+        "end": 122.583,
+        "text": "hay"
+      },
+      {
+        "start": 122.583,
+        "end": 122.667,
+        "text": "que"
+      },
+      {
+        "start": 122.667,
+        "end": 122.75,
+        "text": "ir"
+      },
+      {
+        "start": 122.75,
+        "end": 122.833,
+        "text": "a"
+      },
+      {
+        "start": 122.833,
+        "end": 122.917,
+        "text": "mi"
+      },
+      {
+        "start": 122.917,
+        "end": 123,
+        "text": "vida."
+      },
+      {
+        "start": 123,
+        "end": 123.083,
+        "text": "Yo"
+      },
+      {
+        "start": 123.083,
+        "end": 123.167,
+        "text": "no"
+      },
+      {
+        "start": 123.167,
+        "end": 123.25,
+        "text": "puedo"
+      },
+      {
+        "start": 123.25,
+        "end": 123.333,
+        "text": "decir"
+      },
+      {
+        "start": 123.333,
+        "end": 123.417,
+        "text": "que"
+      },
+      {
+        "start": 123.417,
+        "end": 123.5,
+        "text": "no"
+      },
+      {
+        "start": 123.5,
+        "end": 123.583,
+        "text": "hay"
+      },
+      {
+        "start": 123.583,
+        "end": 123.667,
+        "text": "que"
+      },
+      {
+        "start": 123.667,
+        "end": 123.75,
+        "text": "ir"
+      },
+      {
+        "start": 123.75,
+        "end": 123.833,
+        "text": "a"
+      },
+      {
+        "start": 123.833,
+        "end": 123.917,
+        "text": "mi"
+      },
+      {
+        "start": 123.917,
+        "end": 124,
+        "text": "vida."
+      },
+      {
+        "start": 124,
+        "end": 124.018,
+        "text": "Yo"
+      },
+      {
+        "start": 124.018,
+        "end": 124.036,
+        "text": "no"
+      },
+      {
+        "start": 124.036,
+        "end": 124.055,
+        "text": "puedo"
+      },
+      {
+        "start": 124.055,
+        "end": 124.073,
+        "text": "decir"
+      },
+      {
+        "start": 124.073,
+        "end": 124.091,
+        "text": "que"
+      },
+      {
+        "start": 124.091,
+        "end": 124.109,
+        "text": "no"
+      },
+      {
+        "start": 124.109,
+        "end": 124.127,
+        "text": "hay"
+      },
+      {
+        "start": 124.127,
+        "end": 124.145,
+        "text": "que"
+      },
+      {
+        "start": 124.145,
+        "end": 124.164,
+        "text": "ir"
+      },
+      {
+        "start": 124.164,
+        "end": 124.182,
+        "text": "a"
+      },
+      {
+        "start": 124.182,
+        "end": 124.2,
+        "text": "mi"
+      },
+      {
+        "start": 124.2,
+        "end": 124.218,
+        "text": "vida."
+      },
+      {
+        "start": 124.218,
+        "end": 124.236,
+        "text": "Yo"
+      },
+      {
+        "start": 124.236,
+        "end": 124.255,
+        "text": "no"
+      },
+      {
+        "start": 124.255,
+        "end": 124.273,
+        "text": "puedo"
+      },
+      {
+        "start": 124.273,
+        "end": 124.291,
+        "text": "decir"
+      },
+      {
+        "start": 124.291,
+        "end": 124.309,
+        "text": "que"
+      },
+      {
+        "start": 124.309,
+        "end": 124.327,
+        "text": "ir"
+      },
+      {
+        "start": 124.327,
+        "end": 124.345,
+        "text": "a"
+      },
+      {
+        "start": 124.345,
+        "end": 124.364,
+        "text": "mi"
+      },
+      {
+        "start": 124.364,
+        "end": 124.382,
+        "text": "vida."
+      },
+      {
+        "start": 124.382,
+        "end": 124.4,
+        "text": "Yo"
+      },
+      {
+        "start": 124.4,
+        "end": 124.418,
+        "text": "no"
+      },
+      {
+        "start": 124.418,
+        "end": 124.436,
+        "text": "puedo"
+      },
+      {
+        "start": 124.436,
+        "end": 124.455,
+        "text": "decir"
+      },
+      {
+        "start": 124.455,
+        "end": 124.473,
+        "text": "que"
+      },
+      {
+        "start": 124.473,
+        "end": 124.491,
+        "text": "no"
+      },
+      {
+        "start": 124.491,
+        "end": 124.509,
+        "text": "hay"
+      },
+      {
+        "start": 124.509,
+        "end": 124.527,
+        "text": "que"
+      },
+      {
+        "start": 124.527,
+        "end": 124.545,
+        "text": "ir"
+      },
+      {
+        "start": 124.545,
+        "end": 124.564,
+        "text": "a"
+      },
+      {
+        "start": 124.564,
+        "end": 124.582,
+        "text": "mi"
+      },
+      {
+        "start": 124.582,
+        "end": 124.6,
+        "text": "vida."
+      },
+      {
+        "start": 124.6,
+        "end": 124.618,
+        "text": "Yo"
+      },
+      {
+        "start": 124.618,
+        "end": 124.636,
+        "text": "no"
+      },
+      {
+        "start": 124.636,
+        "end": 124.655,
+        "text": "puedo"
+      },
+      {
+        "start": 124.655,
+        "end": 124.673,
+        "text": "decir"
+      },
+      {
+        "start": 124.673,
+        "end": 124.691,
+        "text": "que"
+      },
+      {
+        "start": 124.691,
+        "end": 124.709,
+        "text": "ir"
+      },
+      {
+        "start": 124.709,
+        "end": 124.727,
+        "text": "a"
+      },
+      {
+        "start": 124.727,
+        "end": 124.745,
+        "text": "mi"
+      },
+      {
+        "start": 124.745,
+        "end": 124.764,
+        "text": "vida."
+      },
+      {
+        "start": 124.764,
+        "end": 124.782,
+        "text": "Ahora"
+      },
+      {
+        "start": 124.782,
+        "end": 124.8,
+        "text": "el"
+      },
+      {
+        "start": 124.8,
+        "end": 124.818,
+        "text": "mundo,"
+      },
+      {
+        "start": 124.818,
+        "end": 124.836,
+        "text": "en"
+      },
+      {
+        "start": 124.836,
+        "end": 124.855,
+        "text": "mi"
+      },
+      {
+        "start": 124.855,
+        "end": 124.873,
+        "text": "noche"
+      },
+      {
+        "start": 124.873,
+        "end": 124.891,
+        "text": "no"
+      },
+      {
+        "start": 124.891,
+        "end": 124.909,
+        "text": "sabe"
+      },
+      {
+        "start": 124.909,
+        "end": 124.927,
+        "text": "todo"
+      },
+      {
+        "start": 124.927,
+        "end": 124.945,
+        "text": "Espero"
+      },
+      {
+        "start": 124.945,
+        "end": 124.964,
+        "text": "ya"
+      },
+      {
+        "start": 124.964,
+        "end": 124.982,
+        "text": "saben"
+      },
+      {
+        "start": 124.982,
+        "end": 125,
+        "text": "empezar"
+      },
+      {
+        "start": 125,
+        "end": 125.5,
+        "text": "Mira"
+      },
+      {
+        "start": 125.5,
+        "end": 126,
+        "text": "el"
+      }
+    ]
+  },
+  {
+    "start": 126,
+    "end": 133,
+    "time": "02:06-02:13",
+    "text": "conojo curioso Preguntar y saludo Me gusta",
+    "context": "Mira el conojo curioso / Preguntar y saludo / Me gusta saludo",
+    "words": [
+      {
+        "start": 126,
+        "end": 126.5,
+        "text": "conojo"
+      },
+      {
+        "start": 126.5,
+        "end": 127,
+        "text": "curioso"
+      },
+      {
+        "start": 127,
+        "end": 128,
+        "text": "Preguntar"
+      },
+      {
+        "start": 128,
+        "end": 129,
+        "text": "y"
+      },
+      {
+        "start": 129,
+        "end": 130,
+        "text": "saludo"
+      },
+      {
+        "start": 132,
+        "end": 132.667,
+        "text": "Me"
+      },
+      {
+        "start": 132.667,
+        "end": 133.333,
+        "text": "gusta"
+      }
+    ]
+  },
+  {
+    "start": 133,
+    "end": 140,
+    "time": "02:13-02:20",
+    "text": "saludo Hola Hola Hola Hola Hola Hola",
+    "context": "Me gusta saludo / Hola Hola Hola Hola / Hola Hola",
+    "words": [
+      {
+        "start": 133.333,
+        "end": 134,
+        "text": "saludo"
+      },
+      {
+        "start": 134,
+        "end": 134.75,
+        "text": "Hola"
+      },
+      {
+        "start": 134.75,
+        "end": 135.5,
+        "text": "Hola"
+      },
+      {
+        "start": 135.5,
+        "end": 136.25,
+        "text": "Hola"
+      },
+      {
+        "start": 136.25,
+        "end": 137,
+        "text": "Hola"
+      },
+      {
+        "start": 137,
+        "end": 138.5,
+        "text": "Hola"
+      },
+      {
+        "start": 138.5,
+        "end": 140,
+        "text": "Hola"
+      }
+    ]
+  },
+  {
+    "start": 140,
+    "end": 147,
+    "time": "02:20-02:27",
+    "text": "Preguntar saludo ¡Muy! ¡Preguntas saludo! ¡Ah! ¡Aplenme en cuanto",
+    "context": "Preguntar saludo / ¡Muy! ¡Preguntas saludo! / ¡Ah! / ¡Aplenme en cuanto junto con la�!",
+    "words": [
+      {
+        "start": 141,
+        "end": 142,
+        "text": "Preguntar"
+      },
+      {
+        "start": 142,
+        "end": 143,
+        "text": "saludo"
+      },
+      {
+        "start": 142,
+        "end": 142.667,
+        "text": "¡Muy!"
+      },
+      {
+        "start": 142.667,
+        "end": 143.333,
+        "text": "¡Preguntas"
+      },
+      {
+        "start": 143.333,
+        "end": 144,
+        "text": "saludo!"
+      },
+      {
+        "start": 144,
+        "end": 145,
+        "text": "¡Ah!"
+      },
+      {
+        "start": 145,
+        "end": 145.833,
+        "text": "¡Aplenme"
+      },
+      {
+        "start": 145.833,
+        "end": 146.667,
+        "text": "en"
+      },
+      {
+        "start": 146.667,
+        "end": 147.5,
+        "text": "cuanto"
+      }
+    ]
+  },
+  {
+    "start": 147,
+    "end": 154,
+    "time": "02:27-02:34",
+    "text": "junto con la�! ¡Para más por forma! ¡Vinocho!",
+    "context": "¡Aplenme en cuanto junto con la�! / ¡Para más por forma! / ¡Vinocho!",
+    "words": [
+      {
+        "start": 147.5,
+        "end": 148.333,
+        "text": "junto"
+      },
+      {
+        "start": 148.333,
+        "end": 149.167,
+        "text": "con"
+      },
+      {
+        "start": 149.167,
+        "end": 150,
+        "text": "la�!"
+      },
+      {
+        "start": 150,
+        "end": 150.75,
+        "text": "¡Para"
+      },
+      {
+        "start": 150.75,
+        "end": 151.5,
+        "text": "más"
+      },
+      {
+        "start": 151.5,
+        "end": 152.25,
+        "text": "por"
+      },
+      {
+        "start": 152.25,
+        "end": 153,
+        "text": "forma!"
+      },
+      {
+        "start": 153,
+        "end": 154,
+        "text": "¡Vinocho!"
+      }
+    ]
+  },
+  {
+    "start": 154,
+    "end": 161,
+    "time": "02:34-02:41",
+    "text": "¡A mirando y superguntas y asumas! ¡Rajas! ¡Sos castores!",
+    "context": "¡A mirando y superguntas y asumas! / ¡Rajas! / ¡Sos castores!",
+    "words": [
+      {
+        "start": 154,
+        "end": 154.667,
+        "text": "¡A"
+      },
+      {
+        "start": 154.667,
+        "end": 155.333,
+        "text": "mirando"
+      },
+      {
+        "start": 155.333,
+        "end": 156,
+        "text": "y"
+      },
+      {
+        "start": 156,
+        "end": 156.667,
+        "text": "superguntas"
+      },
+      {
+        "start": 156.667,
+        "end": 157.333,
+        "text": "y"
+      },
+      {
+        "start": 157.333,
+        "end": 158,
+        "text": "asumas!"
+      },
+      {
+        "start": 158,
+        "end": 159,
+        "text": "¡Rajas!"
+      },
+      {
+        "start": 159,
+        "end": 160,
+        "text": "¡Sos"
+      },
+      {
+        "start": 160,
+        "end": 161,
+        "text": "castores!"
+      }
+    ]
+  },
+  {
+    "start": 161,
+    "end": 168,
+    "time": "02:41-02:48",
+    "text": "¡Estejas junto al mal! ¡Sirculas! ¡Colores! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sir al mar! ¡Sir con los secos! ¡Sos! ¡Sos! ¡Sos! ¡Sos!",
+    "context": "¡Estejas junto al mal! / ¡Sirculas! / ¡Colores! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sir al mar! ¡Sir con los secos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡ saludo! ¡Hola! ¡Hola!",
+    "words": [
+      {
+        "start": 161,
+        "end": 161.5,
+        "text": "¡Estejas"
+      },
+      {
+        "start": 161.5,
+        "end": 162,
+        "text": "junto"
+      },
+      {
+        "start": 162,
+        "end": 162.5,
+        "text": "al"
+      },
+      {
+        "start": 162.5,
+        "end": 163,
+        "text": "mal!"
+      },
+      {
+        "start": 163,
+        "end": 164,
+        "text": "¡Sirculas!"
+      },
+      {
+        "start": 164,
+        "end": 164.163,
+        "text": "¡Colores!"
+      },
+      {
+        "start": 164.163,
+        "end": 164.326,
+        "text": "¡Sirculas!"
+      },
+      {
+        "start": 164.326,
+        "end": 164.488,
+        "text": "¡Sirculas!"
+      },
+      {
+        "start": 164.488,
+        "end": 164.651,
+        "text": "¡Sirculas!"
+      },
+      {
+        "start": 164.651,
+        "end": 164.814,
+        "text": "¡Sirculas!"
+      },
+      {
+        "start": 164.814,
+        "end": 164.977,
+        "text": "¡Sirculas!"
+      },
+      {
+        "start": 164.977,
+        "end": 165.14,
+        "text": "¡Sirculas!"
+      },
+      {
+        "start": 165.14,
+        "end": 165.302,
+        "text": "¡Sirculas!"
+      },
+      {
+        "start": 165.302,
+        "end": 165.465,
+        "text": "¡Sirculas!"
+      },
+      {
+        "start": 165.465,
+        "end": 165.628,
+        "text": "¡Sirculas!"
+      },
+      {
+        "start": 165.628,
+        "end": 165.791,
+        "text": "¡Sirculas!"
+      },
+      {
+        "start": 165.791,
+        "end": 165.953,
+        "text": "¡Sirculas!"
+      },
+      {
+        "start": 165.953,
+        "end": 166.116,
+        "text": "¡Sirculas!"
+      },
+      {
+        "start": 166.116,
+        "end": 166.279,
+        "text": "¡Sirculas!"
+      },
+      {
+        "start": 166.279,
+        "end": 166.442,
+        "text": "¡Sir"
+      },
+      {
+        "start": 166.442,
+        "end": 166.605,
+        "text": "al"
+      },
+      {
+        "start": 166.605,
+        "end": 166.767,
+        "text": "mar!"
+      },
+      {
+        "start": 166.767,
+        "end": 166.93,
+        "text": "¡Sir"
+      },
+      {
+        "start": 166.93,
+        "end": 167.093,
+        "text": "con"
+      },
+      {
+        "start": 167.093,
+        "end": 167.256,
+        "text": "los"
+      },
+      {
+        "start": 167.256,
+        "end": 167.419,
+        "text": "secos!"
+      },
+      {
+        "start": 167.419,
+        "end": 167.581,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 167.581,
+        "end": 167.744,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 167.744,
+        "end": 167.907,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 167.907,
+        "end": 168.07,
+        "text": "¡Sos!"
+      }
+    ]
+  },
+  {
+    "start": 168,
+    "end": 175,
+    "time": "02:48-02:55",
+    "text": "¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos!",
+    "context": "¡Colores! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sir al mar! ¡Sir con los secos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡ saludo! ¡Hola! ¡Hola!",
+    "words": [
+      {
+        "start": 168.07,
+        "end": 168.233,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 168.233,
+        "end": 168.395,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 168.395,
+        "end": 168.558,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 168.558,
+        "end": 168.721,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 168.721,
+        "end": 168.884,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 168.884,
+        "end": 169.047,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 169.047,
+        "end": 169.209,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 169.209,
+        "end": 169.372,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 169.372,
+        "end": 169.535,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 169.535,
+        "end": 169.698,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 169.698,
+        "end": 169.86,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 169.86,
+        "end": 170.023,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 170.023,
+        "end": 170.186,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 170.186,
+        "end": 170.349,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 170.349,
+        "end": 170.512,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 170.512,
+        "end": 170.674,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 170.674,
+        "end": 170.837,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 170.837,
+        "end": 171,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 171,
+        "end": 171.163,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 171.163,
+        "end": 171.326,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 171.326,
+        "end": 171.488,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 171.488,
+        "end": 171.651,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 171.651,
+        "end": 171.814,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 171.814,
+        "end": 171.977,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 171.977,
+        "end": 172.14,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 172.14,
+        "end": 172.302,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 172.302,
+        "end": 172.465,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 172.465,
+        "end": 172.628,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 172.628,
+        "end": 172.791,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 172.791,
+        "end": 172.953,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 172.953,
+        "end": 173.116,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 173.116,
+        "end": 173.279,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 173.279,
+        "end": 173.442,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 173.442,
+        "end": 173.605,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 173.605,
+        "end": 173.767,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 173.767,
+        "end": 173.93,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 173.93,
+        "end": 174.093,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 174.093,
+        "end": 174.256,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 174.256,
+        "end": 174.419,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 174.419,
+        "end": 174.581,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 174.581,
+        "end": 174.744,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 174.744,
+        "end": 174.907,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 174.907,
+        "end": 175.07,
+        "text": "¡Sos!"
+      }
+    ]
+  },
+  {
+    "start": 175,
+    "end": 182,
+    "time": "02:55-03:02",
+    "text": "¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos!",
+    "context": "¡Colores! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sir al mar! ¡Sir con los secos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡ saludo! ¡Hola! ¡Hola!",
+    "words": [
+      {
+        "start": 175.07,
+        "end": 175.233,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 175.233,
+        "end": 175.395,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 175.395,
+        "end": 175.558,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 175.558,
+        "end": 175.721,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 175.721,
+        "end": 175.884,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 175.884,
+        "end": 176.047,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 176.047,
+        "end": 176.209,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 176.209,
+        "end": 176.372,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 176.372,
+        "end": 176.535,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 176.535,
+        "end": 176.698,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 176.698,
+        "end": 176.86,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 176.86,
+        "end": 177.023,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 177.023,
+        "end": 177.186,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 177.186,
+        "end": 177.349,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 177.349,
+        "end": 177.512,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 177.512,
+        "end": 177.674,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 177.674,
+        "end": 177.837,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 177.837,
+        "end": 178,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 178,
+        "end": 178.163,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 178.163,
+        "end": 178.326,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 178.326,
+        "end": 178.488,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 178.488,
+        "end": 178.651,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 178.651,
+        "end": 178.814,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 178.814,
+        "end": 178.977,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 178.977,
+        "end": 179.14,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 179.14,
+        "end": 179.302,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 179.302,
+        "end": 179.465,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 179.465,
+        "end": 179.628,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 179.628,
+        "end": 179.791,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 179.791,
+        "end": 179.953,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 179.953,
+        "end": 180.116,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 180.116,
+        "end": 180.279,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 180.279,
+        "end": 180.442,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 180.442,
+        "end": 180.605,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 180.605,
+        "end": 180.767,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 180.767,
+        "end": 180.93,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 180.93,
+        "end": 181.093,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 181.093,
+        "end": 181.256,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 181.256,
+        "end": 181.419,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 181.419,
+        "end": 181.581,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 181.581,
+        "end": 181.744,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 181.744,
+        "end": 181.907,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 181.907,
+        "end": 182.07,
+        "text": "¡Sos!"
+      }
+    ]
+  },
+  {
+    "start": 182,
+    "end": 189,
+    "time": "03:02-03:09",
+    "text": "¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡ saludo! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola!",
+    "context": "¡Colores! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sirculas! ¡Sir al mar! ¡Sir con los secos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡Sos! ¡ saludo! ¡Hola! ¡Hola! / ¡Hola! / ¡Hola! / ¡Hola!",
+    "words": [
+      {
+        "start": 182.07,
+        "end": 182.233,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 182.233,
+        "end": 182.395,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 182.395,
+        "end": 182.558,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 182.558,
+        "end": 182.721,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 182.721,
+        "end": 182.884,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 182.884,
+        "end": 183.047,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 183.047,
+        "end": 183.209,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 183.209,
+        "end": 183.372,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 183.372,
+        "end": 183.535,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 183.535,
+        "end": 183.698,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 183.698,
+        "end": 183.86,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 183.86,
+        "end": 184.023,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 184.023,
+        "end": 184.186,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 184.186,
+        "end": 184.349,
+        "text": "¡Sos!"
+      },
+      {
+        "start": 184.349,
+        "end": 184.512,
+        "text": "¡"
+      },
+      {
+        "start": 184.512,
+        "end": 184.674,
+        "text": "saludo!"
+      },
+      {
+        "start": 184.674,
+        "end": 184.837,
+        "text": "¡Hola!"
+      },
+      {
+        "start": 184.837,
+        "end": 185,
+        "text": "¡Hola!"
+      },
+      {
+        "start": 185,
+        "end": 186,
+        "text": "¡Hola!"
+      },
+      {
+        "start": 186,
+        "end": 188,
+        "text": "¡Hola!"
+      },
+      {
+        "start": 188,
+        "end": 189,
+        "text": "¡Hola!"
+      }
+    ]
+  },
+  {
+    "start": 189,
+    "end": 196,
+    "time": "03:09-03:16",
+    "text": "¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola!",
+    "context": "¡Hola! / ¡Hola! / ¡Hola! / ¡Hola! / ¡Hola! / ¡Hola!",
+    "words": [
+      {
+        "start": 189,
+        "end": 190,
+        "text": "¡Hola!"
+      },
+      {
+        "start": 190,
+        "end": 191,
+        "text": "¡Hola!"
+      },
+      {
+        "start": 191,
+        "end": 192,
+        "text": "¡Hola!"
+      },
+      {
+        "start": 192,
+        "end": 193,
+        "text": "¡Hola!"
+      },
+      {
+        "start": 193,
+        "end": 194,
+        "text": "¡Hola!"
+      },
+      {
+        "start": 194,
+        "end": 196,
+        "text": "¡Hola!"
+      }
+    ]
+  },
+  {
+    "start": 196,
+    "end": 203,
+    "time": "03:16-03:23",
+    "text": "¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola!",
+    "context": "¡Hola! / ¡Hola! / ¡Hola! ¡Hola! / ¡Hola! ¡Hola! / ¡Hola! / ¡Hola! ¡Hola! / ¡Hola! ¡Hola!",
+    "words": [
+      {
+        "start": 196,
+        "end": 197,
+        "text": "¡Hola!"
+      },
+      {
+        "start": 197,
+        "end": 198,
+        "text": "¡Hola!"
+      },
+      {
+        "start": 198,
+        "end": 198.5,
+        "text": "¡Hola!"
+      },
+      {
+        "start": 198.5,
+        "end": 199,
+        "text": "¡Hola!"
+      },
+      {
+        "start": 199,
+        "end": 199.5,
+        "text": "¡Hola!"
+      },
+      {
+        "start": 199.5,
+        "end": 200,
+        "text": "¡Hola!"
+      },
+      {
+        "start": 200,
+        "end": 201,
+        "text": "¡Hola!"
+      },
+      {
+        "start": 201,
+        "end": 201.5,
+        "text": "¡Hola!"
+      },
+      {
+        "start": 201.5,
+        "end": 202,
+        "text": "¡Hola!"
+      },
+      {
+        "start": 202,
+        "end": 202.5,
+        "text": "¡Hola!"
+      },
+      {
+        "start": 202.5,
+        "end": 203,
+        "text": "¡Hola!"
+      }
+    ]
+  },
+  {
+    "start": 203,
+    "end": 210,
+    "time": "03:23-03:30",
+    "text": "¡Hola! ¡Hola!",
+    "context": "¡Hola! ¡Hola! / ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! [Música]",
+    "words": [
+      {
+        "start": 203,
+        "end": 203.5,
+        "text": "¡Hola!"
+      },
+      {
+        "start": 203.5,
+        "end": 204,
+        "text": "¡Hola!"
+      }
+    ]
+  },
+  {
+    "start": 210,
+    "end": 217,
+    "time": "03:30-03:37",
+    "text": "",
+    "context": "¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! [Música]",
+    "words": []
+  },
+  {
+    "start": 217,
+    "end": 224,
+    "time": "03:37-03:44",
+    "text": "",
+    "context": "¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! [Música]",
+    "words": []
+  },
+  {
+    "start": 224,
+    "end": 228.92,
+    "time": "03:44-03:48",
+    "text": "",
+    "context": "¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Hola! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! ¡Pay! [Música]",
+    "words": []
+  }
+]

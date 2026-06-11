@@ -1,0 +1,24 @@
+# Revision de frames
+
+Video: Videos/Dinocho_Palabras_Magicas/04_render/dinocho_palabras_magicas_profesional_nueva_cancion_letras_sincronizadas_final_con_outro.mp4
+Duracion: 1:31
+Contact sheet: Videos/Dinocho_Palabras_Magicas/01_documentos/qa_letras_sincronizadas_frames/contact_sheet.jpg
+
+## Frames
+
+- Videos/Dinocho_Palabras_Magicas/01_documentos/qa_letras_sincronizadas_frames/frame_0001s.jpg
+- Videos/Dinocho_Palabras_Magicas/01_documentos/qa_letras_sincronizadas_frames/frame_0004s.jpg
+- Videos/Dinocho_Palabras_Magicas/01_documentos/qa_letras_sincronizadas_frames/frame_0011s.jpg
+- Videos/Dinocho_Palabras_Magicas/01_documentos/qa_letras_sincronizadas_frames/frame_0018s.jpg
+- Videos/Dinocho_Palabras_Magicas/01_documentos/qa_letras_sincronizadas_frames/frame_0020s.jpg
+- Videos/Dinocho_Palabras_Magicas/01_documentos/qa_letras_sincronizadas_frames/frame_0022s.jpg
+- Videos/Dinocho_Palabras_Magicas/01_documentos/qa_letras_sincronizadas_frames/frame_0025s.jpg
+- Videos/Dinocho_Palabras_Magicas/01_documentos/qa_letras_sincronizadas_frames/frame_0027s.jpg
+- Videos/Dinocho_Palabras_Magicas/01_documentos/qa_letras_sincronizadas_frames/frame_0032s.jpg
+- Videos/Dinocho_Palabras_Magicas/01_documentos/qa_letras_sincronizadas_frames/frame_0037s.jpg
+- Videos/Dinocho_Palabras_Magicas/01_documentos/qa_letras_sincronizadas_frames/frame_0044s.jpg
+- Videos/Dinocho_Palabras_Magicas/01_documentos/qa_letras_sincronizadas_frames/frame_0063s.jpg
+- Videos/Dinocho_Palabras_Magicas/01_documentos/qa_letras_sincronizadas_frames/frame_0074s.jpg
+- Videos/Dinocho_Palabras_Magicas/01_documentos/qa_letras_sincronizadas_frames/frame_0084s.jpg
+- Videos/Dinocho_Palabras_Magicas/01_documentos/qa_letras_sincronizadas_frames/frame_0089s.jpg
+- Videos/Dinocho_Palabras_Magicas/01_documentos/qa_letras_sincronizadas_frames/frame_0090s.jpg

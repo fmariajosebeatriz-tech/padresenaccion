@@ -1,0 +1,34 @@
+{
+  "slug": "dinocho-compilado-aventuras-recientes",
+  "title": "Las Nuevas Aventuras de Dinocho | Compilado de Canciones Infantiles",
+  "description": "Un nuevo compilado de aventuras de Dinocho con canciones infantiles para aprender jugando: usar palabras mágicas, apagar la pantalla, conocer banderas del mundo y viajar por lugares increíbles.\n\nEn este compilado:\n- Canciones infantiles con Dinocho\n- Hábitos saludables y tiempo de pantallas\n- Buenos modales: hola y gracias\n- Banderas y culturas del mundo\n- Viajes, curiosidad y cuidado del planeta\n\nMomentos:\n00:00 Dinocho y las Palabras Mágicas\n01:25 Dinocho Apaga la Pantalla\n03:40 Dinocho y las Banderas del Mundo\n07:29 Dinocho viaja por el mundo\n\nSuscríbete a Padres en Acción para más canciones, cuentos y aventuras para niños que aprenden jugando.\n\n#Dinocho #CancionesInfantiles #VideosParaNiños",
+  "tags": [
+    "Dinocho",
+    "canciones infantiles",
+    "compilado infantil",
+    "videos para niños",
+    "aprender jugando",
+    "Padres en Acción",
+    "aventuras de Dinocho",
+    "canciones para preescolar",
+    "buenos modales para niños",
+    "tiempo de pantallas",
+    "banderas del mundo para niños",
+    "viajar por el mundo para niños"
+  ],
+  "language": "es",
+  "categoryId": "27",
+  "privacyStatus": "public",
+  "madeForKids": true,
+  "thumbnail": "03_assets/miniaturas/miniatura_compilado_aventuras_recientes.jpg",
+  "output": "04_render/dinocho_compilado_aventuras_recientes.mp4",
+  "youtubeUpload": {
+    "videoId": "3pVWgtizi54",
+    "url": "https://www.youtube.com/watch?v=3pVWgtizi54",
+    "uploadedAt": "2026-06-07T15:06:55Z",
+    "privacyStatus": "public",
+    "madeForKids": true,
+    "thumbnailUploaded": true,
+    "processingStatusAtUploadCheck": "processing"
+  }
+}

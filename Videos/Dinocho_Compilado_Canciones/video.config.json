@@ -1,0 +1,71 @@
+{
+  "slug": "dinocho-compilado-canciones",
+  "title": "Las Aventuras de Dinocho | Compilado de Canciones Infantiles",
+  "description": "Las aventuras de Dinocho en un compilado de canciones infantiles para aprender jugando. En este video, Dinocho va a la escuela, descubre que la noche puede ser amiga, aprende a perder y vuelve a compartir con sus amigos.\n\nUn compilado cálido para niños y familias, con historias sobre emociones, calma, amistad, respiración y juego.\n\nMomentos:\n00:00 Dinocho Va a la Escuela\n02:20 Dinocho Tiene Miedo a la Oscuridad\n07:04 Dinocho Aprende a Perder\n10:26 Dinocho Aprende a Compartir\n\nEn este compilado:\n- Canciones infantiles con Dinocho\n- Educación emocional para niños\n- Rutinas de calma y respiración\n- Historias de escuela, amistad, familia y emociones\n\nSuscríbete a Padres en Acción para más canciones, cuentos y aventuras para niños que aprenden jugando.\n\n#Dinocho #CancionesInfantiles #EducacionEmocional #VideosParaNinos",
+  "tags": [
+    "Dinocho",
+    "Las aventuras de Dinocho",
+    "compilado canciones infantiles",
+    "canciones infantiles",
+    "videos para niños",
+    "educación emocional",
+    "canciones para niños",
+    "dinosaurio para niños",
+    "primer día de escuela",
+    "miedo a la oscuridad",
+    "aprender a perder",
+    "aprender a compartir",
+    "respirar uno dos tres",
+    "Padres en Acción",
+    "cuentos y canciones infantiles"
+  ],
+  "categoryId": "27",
+  "privacyStatus": "public",
+  "madeForKids": true,
+  "language": "es",
+  "thumbnail": "03_assets/miniaturas/miniatura_compilado_canciones.jpg",
+  "output": "04_render/dinocho_compilado_canciones_con_audio.mp4",
+  "youtube": {
+    "videoId": "1mOlzaZ2QdM",
+    "url": "https://www.youtube.com/watch?v=1mOlzaZ2QdM",
+    "privacyStatus": "public",
+    "uploadedAt": "2026-06-02",
+    "publishedAt": "2026-06-02",
+    "thumbnailUploaded": true
+  },
+  "format": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "audioSampleRate": 48000
+  },
+  "chapters": [
+    {
+      "start": "00:00",
+      "title": "Dinocho Va a la Escuela"
+    },
+    {
+      "start": "02:20",
+      "title": "Dinocho Tiene Miedo a la Oscuridad"
+    },
+    {
+      "start": "07:04",
+      "title": "Dinocho Aprende a Perder"
+    },
+    {
+      "start": "10:26",
+      "title": "Dinocho Aprende a Compartir"
+    },
+    {
+      "start": "13:09",
+      "title": "Cierre Padres en Acción"
+    }
+  ],
+  "sourceVideos": [
+    "Videos/Dinocho_Va_a_la_Escuela/04_render/dinocho_va_a_la_escuela.mp4",
+    "Videos/Dinocho_Tiene_Miedo_a_la_Oscuridad/04_render/dinocho_miedo_oscuridad_canvas_efectos.mp4",
+    "Videos/Dinocho_Aprende_a_Perder/04_render/dinocho_aprende_a_perder_v2.mp4",
+    "Videos/Dinocho_Aprende_a_Compartir/04_render/dinocho_aprende_a_compartir_con_clips.mp4",
+    "Canal/01_branding/outro/outro_dinocho_heygen_aprobado_16x9_suscribete_estrellas_megusta.mp4"
+  ]
+}

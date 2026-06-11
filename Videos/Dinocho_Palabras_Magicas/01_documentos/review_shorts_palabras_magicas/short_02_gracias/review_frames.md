@@ -1,0 +1,14 @@
+# Revision de frames
+
+Video: Videos/Dinocho_Palabras_Magicas/05_shorts/render/short_02_gracias_palabra_magica.mp4
+Duracion: 0:18
+Contact sheet: Videos/Dinocho_Palabras_Magicas/01_documentos/review_shorts_palabras_magicas/short_02_gracias/contact_sheet.jpg
+
+## Frames
+
+- Videos/Dinocho_Palabras_Magicas/01_documentos/review_shorts_palabras_magicas/short_02_gracias/frame_0001s.jpg
+- Videos/Dinocho_Palabras_Magicas/01_documentos/review_shorts_palabras_magicas/short_02_gracias/frame_0002s.jpg
+- Videos/Dinocho_Palabras_Magicas/01_documentos/review_shorts_palabras_magicas/short_02_gracias/frame_0006s.jpg
+- Videos/Dinocho_Palabras_Magicas/01_documentos/review_shorts_palabras_magicas/short_02_gracias/frame_0008s.jpg
+- Videos/Dinocho_Palabras_Magicas/01_documentos/review_shorts_palabras_magicas/short_02_gracias/frame_0015s.jpg
+- Videos/Dinocho_Palabras_Magicas/01_documentos/review_shorts_palabras_magicas/short_02_gracias/frame_0017s.jpg

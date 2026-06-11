@@ -1,0 +1,22 @@
+{
+  "audioPath": "C:\\Users\\user\\Documents\\Proyectos\\Padresenaccion\\Videos\\Dinocho_Palabras_Magicas\\03_assets\\audio\\dinocho_palabras_magicas_nueva_cancion.mp3",
+  "audioBytes": 1003773,
+  "audioMtimeMs": 1780624248697,
+  "model": "Xenova/whisper-tiny",
+  "language": "spanish",
+  "engine": "@xenova/transformers",
+  "createdAt": "2026-06-05T02:20:31.821Z",
+  "duration": 42.92,
+  "intervalSeconds": 5,
+  "rawFile": "transcripcion_local_raw.json",
+  "outputs": [
+    "transcripcion_local_raw.json",
+    "letra_por_segundo.json",
+    "letra_por_segundo.csv",
+    "letra_por_segundo.md",
+    "letra_por_intervalos.json",
+    "letra_por_intervalos.md",
+    "transcripcion.srt"
+  ],
+  "note": "Fallback local. Para máxima precisión usar scripts/analyze-audio-lyrics.mjs con OPENAI_API_KEY."
+}

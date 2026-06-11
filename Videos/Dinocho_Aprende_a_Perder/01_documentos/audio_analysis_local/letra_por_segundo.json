@@ -1,0 +1,2596 @@
+[
+  {
+    "start": 0,
+    "end": 1,
+    "time": "00:00-00:01",
+    "text": "",
+    "context": "[Música]",
+    "words": []
+  },
+  {
+    "start": 1,
+    "end": 2,
+    "time": "00:01-00:02",
+    "text": "",
+    "context": "[Música]",
+    "words": []
+  },
+  {
+    "start": 2,
+    "end": 3,
+    "time": "00:02-00:03",
+    "text": "",
+    "context": "[Música]",
+    "words": []
+  },
+  {
+    "start": 3,
+    "end": 4,
+    "time": "00:03-00:04",
+    "text": "",
+    "context": "[Música]",
+    "words": []
+  },
+  {
+    "start": 4,
+    "end": 5,
+    "time": "00:04-00:05",
+    "text": "",
+    "context": "[Música]",
+    "words": []
+  },
+  {
+    "start": 5,
+    "end": 6,
+    "time": "00:05-00:06",
+    "text": "",
+    "context": "[Música]",
+    "words": []
+  },
+  {
+    "start": 6,
+    "end": 7,
+    "time": "00:06-00:07",
+    "text": "",
+    "context": "[Música]",
+    "words": []
+  },
+  {
+    "start": 7,
+    "end": 8,
+    "time": "00:07-00:08",
+    "text": "",
+    "context": "[Música]",
+    "words": []
+  },
+  {
+    "start": 8,
+    "end": 9,
+    "time": "00:08-00:09",
+    "text": "",
+    "context": "[Música]",
+    "words": []
+  },
+  {
+    "start": 9,
+    "end": 10,
+    "time": "00:09-00:10",
+    "text": "",
+    "context": "[Música]",
+    "words": []
+  },
+  {
+    "start": 10,
+    "end": 11,
+    "time": "00:10-00:11",
+    "text": "",
+    "context": "[Música] [Música]",
+    "words": []
+  },
+  {
+    "start": 11,
+    "end": 12,
+    "time": "00:11-00:12",
+    "text": "",
+    "context": "[Música] [Música]",
+    "words": []
+  },
+  {
+    "start": 12,
+    "end": 13,
+    "time": "00:12-00:13",
+    "text": "",
+    "context": "[Música]",
+    "words": []
+  },
+  {
+    "start": 13,
+    "end": 14,
+    "time": "00:13-00:14",
+    "text": "",
+    "context": "[Música]",
+    "words": []
+  },
+  {
+    "start": 14,
+    "end": 15,
+    "time": "00:14-00:15",
+    "text": "",
+    "context": "[Música]",
+    "words": []
+  },
+  {
+    "start": 15,
+    "end": 16,
+    "time": "00:15-00:16",
+    "text": "",
+    "context": "[Música]",
+    "words": []
+  },
+  {
+    "start": 16,
+    "end": 17,
+    "time": "00:16-00:17",
+    "text": "",
+    "context": "[Música]",
+    "words": []
+  },
+  {
+    "start": 17,
+    "end": 18,
+    "time": "00:17-00:18",
+    "text": "",
+    "context": "[Música]",
+    "words": []
+  },
+  {
+    "start": 18,
+    "end": 19,
+    "time": "00:18-00:19",
+    "text": "",
+    "context": "[Música]",
+    "words": []
+  },
+  {
+    "start": 19,
+    "end": 20,
+    "time": "00:19-00:20",
+    "text": "",
+    "context": "[Música]",
+    "words": []
+  },
+  {
+    "start": 20,
+    "end": 21,
+    "time": "00:20-00:21",
+    "text": "",
+    "context": "[Música]",
+    "words": []
+  },
+  {
+    "start": 21,
+    "end": 22,
+    "time": "00:21-00:22",
+    "text": "",
+    "context": "[Música]",
+    "words": []
+  },
+  {
+    "start": 22,
+    "end": 23,
+    "time": "00:22-00:23",
+    "text": "",
+    "context": "[Música]",
+    "words": []
+  },
+  {
+    "start": 23,
+    "end": 24,
+    "time": "00:23-00:24",
+    "text": "",
+    "context": "[Música]",
+    "words": []
+  },
+  {
+    "start": 24,
+    "end": 25,
+    "time": "00:24-00:25",
+    "text": "",
+    "context": "[Música] [Música] [Música] [Música] [Música] [Música] Y ella te termine su torre firme el seco",
+    "words": []
+  },
+  {
+    "start": 25,
+    "end": 26,
+    "time": "00:25-00:26",
+    "text": "Y no",
+    "context": "Y no te comira su torre en el piso y un fuego chiquito apareció",
+    "words": [
+      {
+        "start": 25,
+        "end": 25.5,
+        "text": "Y"
+      },
+      {
+        "start": 25.5,
+        "end": 26,
+        "text": "no"
+      }
+    ]
+  },
+  {
+    "start": 26,
+    "end": 27,
+    "time": "00:26-00:27",
+    "text": "te comira",
+    "context": "Y no te comira su torre en el piso y un fuego chiquito apareció",
+    "words": [
+      {
+        "start": 26,
+        "end": 26.5,
+        "text": "te"
+      },
+      {
+        "start": 26.5,
+        "end": 27,
+        "text": "comira"
+      }
+    ]
+  },
+  {
+    "start": 27,
+    "end": 28,
+    "time": "00:27-00:28",
+    "text": "su torre",
+    "context": "Y no te comira su torre en el piso y un fuego chiquito apareció",
+    "words": [
+      {
+        "start": 27,
+        "end": 27.5,
+        "text": "su"
+      },
+      {
+        "start": 27.5,
+        "end": 28,
+        "text": "torre"
+      }
+    ]
+  },
+  {
+    "start": 28,
+    "end": 29,
+    "time": "00:28-00:29",
+    "text": "en el",
+    "context": "Y no te comira su torre en el piso y un fuego chiquito apareció",
+    "words": [
+      {
+        "start": 28,
+        "end": 28.5,
+        "text": "en"
+      },
+      {
+        "start": 28.5,
+        "end": 29,
+        "text": "el"
+      }
+    ]
+  },
+  {
+    "start": 29,
+    "end": 30,
+    "time": "00:29-00:30",
+    "text": "piso y",
+    "context": "Y no te comira su torre en el piso y un fuego chiquito apareció",
+    "words": [
+      {
+        "start": 29,
+        "end": 29.5,
+        "text": "piso"
+      },
+      {
+        "start": 29.5,
+        "end": 30,
+        "text": "y"
+      }
+    ]
+  },
+  {
+    "start": 30,
+    "end": 31,
+    "time": "00:30-00:31",
+    "text": "un fuego",
+    "context": "Y no te comira su torre en el piso y un fuego chiquito apareció",
+    "words": [
+      {
+        "start": 30,
+        "end": 30.5,
+        "text": "un"
+      },
+      {
+        "start": 30.5,
+        "end": 31,
+        "text": "fuego"
+      }
+    ]
+  },
+  {
+    "start": 31,
+    "end": 32,
+    "time": "00:31-00:32",
+    "text": "chiquito apareció",
+    "context": "Y no te comira su torre en el piso y un fuego chiquito apareció",
+    "words": [
+      {
+        "start": 31,
+        "end": 31.5,
+        "text": "chiquito"
+      },
+      {
+        "start": 31.5,
+        "end": 32,
+        "text": "apareció"
+      }
+    ]
+  },
+  {
+    "start": 32,
+    "end": 33,
+    "time": "00:32-00:33",
+    "text": "Me",
+    "context": "Me haarde la panza, quiero gritar, perderme cuesta no quiero jugar",
+    "words": [
+      {
+        "start": 32,
+        "end": 33.182,
+        "text": "Me"
+      }
+    ]
+  },
+  {
+    "start": 33,
+    "end": 34,
+    "time": "00:33-00:34",
+    "text": "haarde",
+    "context": "Me haarde la panza, quiero gritar, perderme cuesta no quiero jugar",
+    "words": [
+      {
+        "start": 33.182,
+        "end": 34.364,
+        "text": "haarde"
+      }
+    ]
+  },
+  {
+    "start": 34,
+    "end": 35,
+    "time": "00:34-00:35",
+    "text": "la",
+    "context": "Me haarde la panza, quiero gritar, perderme cuesta no quiero jugar",
+    "words": [
+      {
+        "start": 34.364,
+        "end": 35.545,
+        "text": "la"
+      }
+    ]
+  },
+  {
+    "start": 35,
+    "end": 36,
+    "time": "00:35-00:36",
+    "text": "panza,",
+    "context": "Me haarde la panza, quiero gritar, perderme cuesta no quiero jugar",
+    "words": [
+      {
+        "start": 35.545,
+        "end": 36.727,
+        "text": "panza,"
+      }
+    ]
+  },
+  {
+    "start": 36,
+    "end": 37,
+    "time": "00:36-00:37",
+    "text": "quiero",
+    "context": "Me haarde la panza, quiero gritar, perderme cuesta no quiero jugar",
+    "words": [
+      {
+        "start": 36.727,
+        "end": 37.909,
+        "text": "quiero"
+      }
+    ]
+  },
+  {
+    "start": 37,
+    "end": 38,
+    "time": "00:37-00:38",
+    "text": "gritar,",
+    "context": "Me haarde la panza, quiero gritar, perderme cuesta no quiero jugar",
+    "words": [
+      {
+        "start": 37.909,
+        "end": 39.091,
+        "text": "gritar,"
+      }
+    ]
+  },
+  {
+    "start": 38,
+    "end": 39,
+    "time": "00:38-00:39",
+    "text": "",
+    "context": "Me haarde la panza, quiero gritar, perderme cuesta no quiero jugar",
+    "words": []
+  },
+  {
+    "start": 39,
+    "end": 40,
+    "time": "00:39-00:40",
+    "text": "perderme",
+    "context": "Me haarde la panza, quiero gritar, perderme cuesta no quiero jugar",
+    "words": [
+      {
+        "start": 39.091,
+        "end": 40.273,
+        "text": "perderme"
+      }
+    ]
+  },
+  {
+    "start": 40,
+    "end": 41,
+    "time": "00:40-00:41",
+    "text": "cuesta",
+    "context": "Me haarde la panza, quiero gritar, perderme cuesta no quiero jugar",
+    "words": [
+      {
+        "start": 40.273,
+        "end": 41.455,
+        "text": "cuesta"
+      }
+    ]
+  },
+  {
+    "start": 41,
+    "end": 42,
+    "time": "00:41-00:42",
+    "text": "no",
+    "context": "Me haarde la panza, quiero gritar, perderme cuesta no quiero jugar",
+    "words": [
+      {
+        "start": 41.455,
+        "end": 42.636,
+        "text": "no"
+      }
+    ]
+  },
+  {
+    "start": 42,
+    "end": 43,
+    "time": "00:42-00:43",
+    "text": "quiero",
+    "context": "Me haarde la panza, quiero gritar, perderme cuesta no quiero jugar",
+    "words": [
+      {
+        "start": 42.636,
+        "end": 43.818,
+        "text": "quiero"
+      }
+    ]
+  },
+  {
+    "start": 43,
+    "end": 44,
+    "time": "00:43-00:44",
+    "text": "jugar",
+    "context": "Me haarde la panza, quiero gritar, perderme cuesta no quiero jugar",
+    "words": [
+      {
+        "start": 43.818,
+        "end": 45,
+        "text": "jugar"
+      }
+    ]
+  },
+  {
+    "start": 44,
+    "end": 45,
+    "time": "00:44-00:45",
+    "text": "",
+    "context": "Me haarde la panza, quiero gritar, perderme cuesta no quiero jugar",
+    "words": []
+  },
+  {
+    "start": 45,
+    "end": 46,
+    "time": "00:45-00:46",
+    "text": "Uno dos",
+    "context": "Uno dos tres",
+    "words": [
+      {
+        "start": 45,
+        "end": 45.667,
+        "text": "Uno"
+      },
+      {
+        "start": 45.667,
+        "end": 46.333,
+        "text": "dos"
+      }
+    ]
+  },
+  {
+    "start": 46,
+    "end": 47,
+    "time": "00:46-00:47",
+    "text": "tres",
+    "context": "Uno dos tres",
+    "words": [
+      {
+        "start": 46.333,
+        "end": 47,
+        "text": "tres"
+      }
+    ]
+  },
+  {
+    "start": 47,
+    "end": 48,
+    "time": "00:47-00:48",
+    "text": "Respiro que",
+    "context": "Respiro que ves",
+    "words": [
+      {
+        "start": 47,
+        "end": 47.667,
+        "text": "Respiro"
+      },
+      {
+        "start": 47.667,
+        "end": 48.333,
+        "text": "que"
+      }
+    ]
+  },
+  {
+    "start": 48,
+    "end": 49,
+    "time": "00:48-00:49",
+    "text": "ves",
+    "context": "Respiro que ves",
+    "words": [
+      {
+        "start": 48.333,
+        "end": 49,
+        "text": "ves"
+      }
+    ]
+  },
+  {
+    "start": 49,
+    "end": 50,
+    "time": "00:49-00:50",
+    "text": "Pero esta",
+    "context": "Pero esta vuelta pero puedo aprender",
+    "words": [
+      {
+        "start": 49,
+        "end": 49.5,
+        "text": "Pero"
+      },
+      {
+        "start": 49.5,
+        "end": 50,
+        "text": "esta"
+      }
+    ]
+  },
+  {
+    "start": 50,
+    "end": 51,
+    "time": "00:50-00:51",
+    "text": "vuelta pero",
+    "context": "Pero esta vuelta pero puedo aprender",
+    "words": [
+      {
+        "start": 50,
+        "end": 50.5,
+        "text": "vuelta"
+      },
+      {
+        "start": 50.5,
+        "end": 51,
+        "text": "pero"
+      }
+    ]
+  },
+  {
+    "start": 51,
+    "end": 52,
+    "time": "00:51-00:52",
+    "text": "puedo aprender",
+    "context": "Pero esta vuelta pero puedo aprender",
+    "words": [
+      {
+        "start": 51,
+        "end": 51.5,
+        "text": "puedo"
+      },
+      {
+        "start": 51.5,
+        "end": 52,
+        "text": "aprender"
+      }
+    ]
+  },
+  {
+    "start": 52,
+    "end": 53,
+    "time": "00:52-00:53",
+    "text": "Uno dos tres",
+    "context": "Uno dos tres",
+    "words": [
+      {
+        "start": 52,
+        "end": 52.333,
+        "text": "Uno"
+      },
+      {
+        "start": 52.333,
+        "end": 52.667,
+        "text": "dos"
+      },
+      {
+        "start": 52.667,
+        "end": 53,
+        "text": "tres"
+      }
+    ]
+  },
+  {
+    "start": 53,
+    "end": 54,
+    "time": "00:53-00:54",
+    "text": "Y nojo",
+    "context": "Y nojo a ver",
+    "words": [
+      {
+        "start": 53,
+        "end": 53.5,
+        "text": "Y"
+      },
+      {
+        "start": 53.5,
+        "end": 54,
+        "text": "nojo"
+      }
+    ]
+  },
+  {
+    "start": 54,
+    "end": 55,
+    "time": "00:54-00:55",
+    "text": "a ver",
+    "context": "Y nojo a ver",
+    "words": [
+      {
+        "start": 54,
+        "end": 54.5,
+        "text": "a"
+      },
+      {
+        "start": 54.5,
+        "end": 55,
+        "text": "ver"
+      }
+    ]
+  },
+  {
+    "start": 55,
+    "end": 56,
+    "time": "00:55-00:56",
+    "text": "No soy",
+    "context": "No soy malo",
+    "words": [
+      {
+        "start": 55,
+        "end": 55.667,
+        "text": "No"
+      },
+      {
+        "start": 55.667,
+        "end": 56.333,
+        "text": "soy"
+      }
+    ]
+  },
+  {
+    "start": 56,
+    "end": 57,
+    "time": "00:56-00:57",
+    "text": "malo",
+    "context": "No soy malo",
+    "words": [
+      {
+        "start": 56.333,
+        "end": 57,
+        "text": "malo"
+      }
+    ]
+  },
+  {
+    "start": 57,
+    "end": 58,
+    "time": "00:57-00:58",
+    "text": "Por perderlo",
+    "context": "Por perderlo",
+    "words": [
+      {
+        "start": 57,
+        "end": 57.5,
+        "text": "Por"
+      },
+      {
+        "start": 57.5,
+        "end": 58,
+        "text": "perderlo"
+      }
+    ]
+  },
+  {
+    "start": 58,
+    "end": 59,
+    "time": "00:58-00:59",
+    "text": "Albo",
+    "context": "Albo intentar",
+    "words": [
+      {
+        "start": 58,
+        "end": 59,
+        "text": "Albo"
+      }
+    ]
+  },
+  {
+    "start": 59,
+    "end": 60,
+    "time": "00:59-01:00",
+    "text": "intentar",
+    "context": "Albo intentar",
+    "words": [
+      {
+        "start": 59,
+        "end": 60,
+        "text": "intentar"
+      }
+    ]
+  },
+  {
+    "start": 60,
+    "end": 61,
+    "time": "01:00-01:01",
+    "text": "",
+    "context": "",
+    "words": []
+  },
+  {
+    "start": 61,
+    "end": 62,
+    "time": "01:01-01:02",
+    "text": "",
+    "context": "",
+    "words": []
+  },
+  {
+    "start": 62,
+    "end": 63,
+    "time": "01:02-01:03",
+    "text": "",
+    "context": "",
+    "words": []
+  },
+  {
+    "start": 63,
+    "end": 64,
+    "time": "01:03-01:04",
+    "text": "",
+    "context": "",
+    "words": []
+  },
+  {
+    "start": 64,
+    "end": 65,
+    "time": "01:04-01:05",
+    "text": "",
+    "context": "",
+    "words": []
+  },
+  {
+    "start": 65,
+    "end": 66,
+    "time": "01:05-01:06",
+    "text": "",
+    "context": "Albo intentar [Música] [Música]",
+    "words": []
+  },
+  {
+    "start": 66,
+    "end": 67,
+    "time": "01:06-01:07",
+    "text": "",
+    "context": "Albo intentar [Música] [Música]",
+    "words": []
+  },
+  {
+    "start": 67,
+    "end": 68,
+    "time": "01:07-01:08",
+    "text": "",
+    "context": "Albo intentar [Música] [Música]",
+    "words": []
+  },
+  {
+    "start": 68,
+    "end": 69,
+    "time": "01:08-01:09",
+    "text": "",
+    "context": "Albo intentar [Música] [Música]",
+    "words": []
+  },
+  {
+    "start": 69,
+    "end": 70,
+    "time": "01:09-01:10",
+    "text": "",
+    "context": "Albo intentar [Música] [Música]",
+    "words": []
+  },
+  {
+    "start": 70,
+    "end": 71,
+    "time": "01:10-01:11",
+    "text": "",
+    "context": "Albo intentar [Música] [Música]",
+    "words": []
+  },
+  {
+    "start": 71,
+    "end": 72,
+    "time": "01:11-01:12",
+    "text": "",
+    "context": "Albo intentar [Música] [Música]",
+    "words": []
+  },
+  {
+    "start": 72,
+    "end": 73,
+    "time": "01:12-01:13",
+    "text": "",
+    "context": "[Música]",
+    "words": []
+  },
+  {
+    "start": 73,
+    "end": 74,
+    "time": "01:13-01:14",
+    "text": "",
+    "context": "[Música]",
+    "words": []
+  },
+  {
+    "start": 74,
+    "end": 75,
+    "time": "01:14-01:15",
+    "text": "",
+    "context": "[Música]",
+    "words": []
+  },
+  {
+    "start": 75,
+    "end": 76,
+    "time": "01:15-01:16",
+    "text": "",
+    "context": "[Música]",
+    "words": []
+  },
+  {
+    "start": 76,
+    "end": 77,
+    "time": "01:16-01:17",
+    "text": "",
+    "context": "[Música]",
+    "words": []
+  },
+  {
+    "start": 77,
+    "end": 78,
+    "time": "01:17-01:18",
+    "text": "",
+    "context": "[Música]",
+    "words": []
+  },
+  {
+    "start": 78,
+    "end": 79,
+    "time": "01:18-01:19",
+    "text": "",
+    "context": "[Música]",
+    "words": []
+  },
+  {
+    "start": 79,
+    "end": 80,
+    "time": "01:19-01:20",
+    "text": "",
+    "context": "[Música]",
+    "words": []
+  },
+  {
+    "start": 80,
+    "end": 81,
+    "time": "01:20-01:21",
+    "text": "",
+    "context": "[Música]",
+    "words": []
+  },
+  {
+    "start": 81,
+    "end": 82,
+    "time": "01:21-01:22",
+    "text": "",
+    "context": "[Música] [Música] Yo creo que es tu corazón, piden un poco de aire",
+    "words": []
+  },
+  {
+    "start": 82,
+    "end": 83,
+    "time": "01:22-01:23",
+    "text": "",
+    "context": "[Música] [Música] Yo creo que es tu corazón, piden un poco de aire",
+    "words": []
+  },
+  {
+    "start": 83,
+    "end": 84,
+    "time": "01:23-01:24",
+    "text": "",
+    "context": "[Música] [Música] Yo creo que es tu corazón, piden un poco de aire",
+    "words": []
+  },
+  {
+    "start": 84,
+    "end": 85,
+    "time": "01:24-01:25",
+    "text": "",
+    "context": "[Música] [Música] Yo creo que es tu corazón, piden un poco de aire",
+    "words": []
+  },
+  {
+    "start": 85,
+    "end": 86,
+    "time": "01:25-01:26",
+    "text": "Dinocho",
+    "context": "Dinocho su plazo",
+    "words": [
+      {
+        "start": 85,
+        "end": 86,
+        "text": "Dinocho"
+      }
+    ]
+  },
+  {
+    "start": 86,
+    "end": 87,
+    "time": "01:26-01:27",
+    "text": "su",
+    "context": "Dinocho su plazo",
+    "words": [
+      {
+        "start": 86,
+        "end": 87,
+        "text": "su"
+      }
+    ]
+  },
+  {
+    "start": 87,
+    "end": 88,
+    "time": "01:27-01:28",
+    "text": "plazo",
+    "context": "Dinocho su plazo",
+    "words": [
+      {
+        "start": 87,
+        "end": 88,
+        "text": "plazo"
+      }
+    ]
+  },
+  {
+    "start": 88,
+    "end": 89,
+    "time": "01:28-01:29",
+    "text": "Sus",
+    "context": "Sus manos bajan despacito",
+    "words": [
+      {
+        "start": 88,
+        "end": 89,
+        "text": "Sus"
+      }
+    ]
+  },
+  {
+    "start": 89,
+    "end": 90,
+    "time": "01:29-01:30",
+    "text": "manos",
+    "context": "Sus manos bajan despacito",
+    "words": [
+      {
+        "start": 89,
+        "end": 90,
+        "text": "manos"
+      }
+    ]
+  },
+  {
+    "start": 90,
+    "end": 91,
+    "time": "01:30-01:31",
+    "text": "bajan",
+    "context": "Sus manos bajan despacito",
+    "words": [
+      {
+        "start": 90,
+        "end": 91,
+        "text": "bajan"
+      }
+    ]
+  },
+  {
+    "start": 91,
+    "end": 92,
+    "time": "01:31-01:32",
+    "text": "despacito",
+    "context": "Sus manos bajan despacito",
+    "words": [
+      {
+        "start": 91,
+        "end": 92,
+        "text": "despacito"
+      }
+    ]
+  },
+  {
+    "start": 92,
+    "end": 93,
+    "time": "01:32-01:33",
+    "text": "Miran un",
+    "context": "Miran un aire y se bajito",
+    "words": [
+      {
+        "start": 92,
+        "end": 92.5,
+        "text": "Miran"
+      },
+      {
+        "start": 92.5,
+        "end": 93,
+        "text": "un"
+      }
+    ]
+  },
+  {
+    "start": 93,
+    "end": 94,
+    "time": "01:33-01:34",
+    "text": "aire y",
+    "context": "Miran un aire y se bajito",
+    "words": [
+      {
+        "start": 93,
+        "end": 93.5,
+        "text": "aire"
+      },
+      {
+        "start": 93.5,
+        "end": 94,
+        "text": "y"
+      }
+    ]
+  },
+  {
+    "start": 94,
+    "end": 95,
+    "time": "01:34-01:35",
+    "text": "se bajito",
+    "context": "Miran un aire y se bajito",
+    "words": [
+      {
+        "start": 94,
+        "end": 94.5,
+        "text": "se"
+      },
+      {
+        "start": 94.5,
+        "end": 95,
+        "text": "bajito"
+      }
+    ]
+  },
+  {
+    "start": 95,
+    "end": 96,
+    "time": "01:35-01:36",
+    "text": "Bien jugado",
+    "context": "Bien jugado a miita si pierdo una vez",
+    "words": [
+      {
+        "start": 95,
+        "end": 95.625,
+        "text": "Bien"
+      },
+      {
+        "start": 95.625,
+        "end": 96.25,
+        "text": "jugado"
+      }
+    ]
+  },
+  {
+    "start": 96,
+    "end": 97,
+    "time": "01:36-01:37",
+    "text": "a miita",
+    "context": "Bien jugado a miita si pierdo una vez",
+    "words": [
+      {
+        "start": 96.25,
+        "end": 96.875,
+        "text": "a"
+      },
+      {
+        "start": 96.875,
+        "end": 97.5,
+        "text": "miita"
+      }
+    ]
+  },
+  {
+    "start": 97,
+    "end": 98,
+    "time": "01:37-01:38",
+    "text": "si",
+    "context": "Bien jugado a miita si pierdo una vez",
+    "words": [
+      {
+        "start": 97.5,
+        "end": 98.125,
+        "text": "si"
+      }
+    ]
+  },
+  {
+    "start": 98,
+    "end": 99,
+    "time": "01:38-01:39",
+    "text": "pierdo una",
+    "context": "Bien jugado a miita si pierdo una vez",
+    "words": [
+      {
+        "start": 98.125,
+        "end": 98.75,
+        "text": "pierdo"
+      },
+      {
+        "start": 98.75,
+        "end": 99.375,
+        "text": "una"
+      }
+    ]
+  },
+  {
+    "start": 99,
+    "end": 100,
+    "time": "01:39-01:40",
+    "text": "vez",
+    "context": "Bien jugado a miita si pierdo una vez",
+    "words": [
+      {
+        "start": 99.375,
+        "end": 100,
+        "text": "vez"
+      }
+    ]
+  },
+  {
+    "start": 100,
+    "end": 101,
+    "time": "01:40-01:41",
+    "text": "No te",
+    "context": "No te reminé el juego, puedo pedir ayuda,",
+    "words": [
+      {
+        "start": 100,
+        "end": 100.89,
+        "text": "No"
+      },
+      {
+        "start": 100.89,
+        "end": 101.78,
+        "text": "te"
+      }
+    ]
+  },
+  {
+    "start": 101,
+    "end": 102,
+    "time": "01:41-01:42",
+    "text": "reminé",
+    "context": "No te reminé el juego, puedo pedir ayuda,",
+    "words": [
+      {
+        "start": 101.78,
+        "end": 102.67,
+        "text": "reminé"
+      }
+    ]
+  },
+  {
+    "start": 102,
+    "end": 103,
+    "time": "01:42-01:43",
+    "text": "el",
+    "context": "No te reminé el juego, puedo pedir ayuda,",
+    "words": [
+      {
+        "start": 102.67,
+        "end": 103.56,
+        "text": "el"
+      }
+    ]
+  },
+  {
+    "start": 103,
+    "end": 104,
+    "time": "01:43-01:44",
+    "text": "juego,",
+    "context": "No te reminé el juego, puedo pedir ayuda,",
+    "words": [
+      {
+        "start": 103.56,
+        "end": 104.45,
+        "text": "juego,"
+      }
+    ]
+  },
+  {
+    "start": 104,
+    "end": 105,
+    "time": "01:44-01:45",
+    "text": "puedo",
+    "context": "No te reminé el juego, puedo pedir ayuda,",
+    "words": [
+      {
+        "start": 104.45,
+        "end": 105.34,
+        "text": "puedo"
+      }
+    ]
+  },
+  {
+    "start": 105,
+    "end": 106,
+    "time": "01:45-01:46",
+    "text": "pedir",
+    "context": "No te reminé el juego, puedo pedir ayuda,",
+    "words": [
+      {
+        "start": 105.34,
+        "end": 106.23,
+        "text": "pedir"
+      }
+    ]
+  },
+  {
+    "start": 106,
+    "end": 107,
+    "time": "01:46-01:47",
+    "text": "ayuda,",
+    "context": "No te reminé el juego, puedo pedir ayuda,",
+    "words": [
+      {
+        "start": 106.23,
+        "end": 107.12,
+        "text": "ayuda,"
+      }
+    ]
+  },
+  {
+    "start": 107,
+    "end": 108,
+    "time": "01:47-01:48",
+    "text": "puedo",
+    "context": "No te reminé el juego, puedo pedir ayuda, / puedo empezar de nuevo.",
+    "words": [
+      {
+        "start": 107.12,
+        "end": 108.23,
+        "text": "puedo"
+      }
+    ]
+  },
+  {
+    "start": 108,
+    "end": 109,
+    "time": "01:48-01:49",
+    "text": "empezar",
+    "context": "puedo empezar de nuevo.",
+    "words": [
+      {
+        "start": 108.23,
+        "end": 109.34,
+        "text": "empezar"
+      }
+    ]
+  },
+  {
+    "start": 109,
+    "end": 110,
+    "time": "01:49-01:50",
+    "text": "de",
+    "context": "puedo empezar de nuevo.",
+    "words": [
+      {
+        "start": 109.34,
+        "end": 110.45,
+        "text": "de"
+      }
+    ]
+  },
+  {
+    "start": 110,
+    "end": 111,
+    "time": "01:50-01:51",
+    "text": "nuevo.",
+    "context": "puedo empezar de nuevo.",
+    "words": [
+      {
+        "start": 110.45,
+        "end": 111.56,
+        "text": "nuevo."
+      }
+    ]
+  },
+  {
+    "start": 111,
+    "end": 112,
+    "time": "01:51-01:52",
+    "text": "Uno,",
+    "context": "puedo empezar de nuevo. / Uno, dos, tres, respira tres.",
+    "words": [
+      {
+        "start": 111.56,
+        "end": 112.24,
+        "text": "Uno,"
+      }
+    ]
+  },
+  {
+    "start": 112,
+    "end": 113,
+    "time": "01:52-01:53",
+    "text": "dos, tres,",
+    "context": "Uno, dos, tres, respira tres.",
+    "words": [
+      {
+        "start": 112.24,
+        "end": 112.92,
+        "text": "dos,"
+      },
+      {
+        "start": 112.92,
+        "end": 113.6,
+        "text": "tres,"
+      }
+    ]
+  },
+  {
+    "start": 113,
+    "end": 114,
+    "time": "01:53-01:54",
+    "text": "respira",
+    "context": "Uno, dos, tres, respira tres.",
+    "words": [
+      {
+        "start": 113.6,
+        "end": 114.28,
+        "text": "respira"
+      }
+    ]
+  },
+  {
+    "start": 114,
+    "end": 115,
+    "time": "01:54-01:55",
+    "text": "tres. ¿Tienes?",
+    "context": "Uno, dos, tres, respira tres. / ¿Tienes?",
+    "words": [
+      {
+        "start": 114.28,
+        "end": 114.96,
+        "text": "tres."
+      },
+      {
+        "start": 114.96,
+        "end": 115.68,
+        "text": "¿Tienes?"
+      }
+    ]
+  },
+  {
+    "start": 115,
+    "end": 116,
+    "time": "01:55-01:56",
+    "text": "No",
+    "context": "¿Tienes? / No puedo tener uno, dos, tres.",
+    "words": [
+      {
+        "start": 115.68,
+        "end": 116.36,
+        "text": "No"
+      }
+    ]
+  },
+  {
+    "start": 116,
+    "end": 117,
+    "time": "01:56-01:57",
+    "text": "puedo",
+    "context": "No puedo tener uno, dos, tres.",
+    "words": [
+      {
+        "start": 116.36,
+        "end": 117.04,
+        "text": "puedo"
+      }
+    ]
+  },
+  {
+    "start": 117,
+    "end": 118,
+    "time": "01:57-01:58",
+    "text": "tener uno,",
+    "context": "No puedo tener uno, dos, tres.",
+    "words": [
+      {
+        "start": 117.04,
+        "end": 117.72,
+        "text": "tener"
+      },
+      {
+        "start": 117.72,
+        "end": 118.4,
+        "text": "uno,"
+      }
+    ]
+  },
+  {
+    "start": 118,
+    "end": 119,
+    "time": "01:58-01:59",
+    "text": "dos,",
+    "context": "No puedo tener uno, dos, tres.",
+    "words": [
+      {
+        "start": 118.4,
+        "end": 119.08,
+        "text": "dos,"
+      }
+    ]
+  },
+  {
+    "start": 119,
+    "end": 120,
+    "time": "01:59-02:00",
+    "text": "tres. No",
+    "context": "No puedo tener uno, dos, tres. / No puedo dejar de estar.",
+    "words": [
+      {
+        "start": 119.08,
+        "end": 119.76,
+        "text": "tres."
+      },
+      {
+        "start": 119.76,
+        "end": 120.136,
+        "text": "No"
+      }
+    ]
+  },
+  {
+    "start": 120,
+    "end": 121,
+    "time": "02:00-02:01",
+    "text": "puedo dejar de",
+    "context": "No puedo dejar de estar.",
+    "words": [
+      {
+        "start": 120.136,
+        "end": 120.512,
+        "text": "puedo"
+      },
+      {
+        "start": 120.512,
+        "end": 120.888,
+        "text": "dejar"
+      },
+      {
+        "start": 120.888,
+        "end": 121.264,
+        "text": "de"
+      }
+    ]
+  },
+  {
+    "start": 121,
+    "end": 122,
+    "time": "02:01-02:02",
+    "text": "estar. No",
+    "context": "No puedo dejar de estar. / No soy malo,",
+    "words": [
+      {
+        "start": 121.264,
+        "end": 121.64,
+        "text": "estar."
+      },
+      {
+        "start": 121.64,
+        "end": 122.08,
+        "text": "No"
+      }
+    ]
+  },
+  {
+    "start": 122,
+    "end": 123,
+    "time": "02:02-02:03",
+    "text": "soy malo, por",
+    "context": "No soy malo, / por favor, No soy malo por perderlo.",
+    "words": [
+      {
+        "start": 122.08,
+        "end": 122.52,
+        "text": "soy"
+      },
+      {
+        "start": 122.52,
+        "end": 122.96,
+        "text": "malo,"
+      },
+      {
+        "start": 122.96,
+        "end": 123.251,
+        "text": "por"
+      }
+    ]
+  },
+  {
+    "start": 123,
+    "end": 124,
+    "time": "02:03-02:04",
+    "text": "favor, No soy",
+    "context": "por favor, No soy malo por perderlo.",
+    "words": [
+      {
+        "start": 123.251,
+        "end": 123.543,
+        "text": "favor,"
+      },
+      {
+        "start": 123.543,
+        "end": 123.834,
+        "text": "No"
+      },
+      {
+        "start": 123.834,
+        "end": 124.126,
+        "text": "soy"
+      }
+    ]
+  },
+  {
+    "start": 124,
+    "end": 125,
+    "time": "02:04-02:05",
+    "text": "malo por perderlo.",
+    "context": "por favor, No soy malo por perderlo.",
+    "words": [
+      {
+        "start": 124.126,
+        "end": 124.417,
+        "text": "malo"
+      },
+      {
+        "start": 124.417,
+        "end": 124.709,
+        "text": "por"
+      },
+      {
+        "start": 124.709,
+        "end": 125,
+        "text": "perderlo."
+      }
+    ]
+  },
+  {
+    "start": 125,
+    "end": 126,
+    "time": "02:05-02:06",
+    "text": "Voy",
+    "context": "Voy a intentar después.",
+    "words": [
+      {
+        "start": 125,
+        "end": 126.25,
+        "text": "Voy"
+      }
+    ]
+  },
+  {
+    "start": 126,
+    "end": 127,
+    "time": "02:06-02:07",
+    "text": "a",
+    "context": "Voy a intentar después.",
+    "words": [
+      {
+        "start": 126.25,
+        "end": 127.5,
+        "text": "a"
+      }
+    ]
+  },
+  {
+    "start": 127,
+    "end": 128,
+    "time": "02:07-02:08",
+    "text": "intentar",
+    "context": "Voy a intentar después.",
+    "words": [
+      {
+        "start": 127.5,
+        "end": 128.75,
+        "text": "intentar"
+      }
+    ]
+  },
+  {
+    "start": 128,
+    "end": 129,
+    "time": "02:08-02:09",
+    "text": "después.",
+    "context": "Voy a intentar después.",
+    "words": [
+      {
+        "start": 128.75,
+        "end": 130,
+        "text": "después."
+      }
+    ]
+  },
+  {
+    "start": 129,
+    "end": 130,
+    "time": "02:09-02:10",
+    "text": "",
+    "context": "Voy a intentar después.",
+    "words": []
+  },
+  {
+    "start": 130,
+    "end": 131,
+    "time": "02:10-02:11",
+    "text": "Voy",
+    "context": "Voy a intentar después.",
+    "words": [
+      {
+        "start": 130,
+        "end": 132,
+        "text": "Voy"
+      }
+    ]
+  },
+  {
+    "start": 131,
+    "end": 132,
+    "time": "02:11-02:12",
+    "text": "",
+    "context": "Voy a intentar después.",
+    "words": []
+  },
+  {
+    "start": 132,
+    "end": 133,
+    "time": "02:12-02:13",
+    "text": "a",
+    "context": "Voy a intentar después.",
+    "words": [
+      {
+        "start": 132,
+        "end": 134,
+        "text": "a"
+      }
+    ]
+  },
+  {
+    "start": 133,
+    "end": 134,
+    "time": "02:13-02:14",
+    "text": "",
+    "context": "Voy a intentar después.",
+    "words": []
+  },
+  {
+    "start": 134,
+    "end": 135,
+    "time": "02:14-02:15",
+    "text": "intentar",
+    "context": "Voy a intentar después.",
+    "words": [
+      {
+        "start": 134,
+        "end": 136,
+        "text": "intentar"
+      }
+    ]
+  },
+  {
+    "start": 135,
+    "end": 136,
+    "time": "02:15-02:16",
+    "text": "",
+    "context": "Voy a intentar después.",
+    "words": []
+  },
+  {
+    "start": 136,
+    "end": 137,
+    "time": "02:16-02:17",
+    "text": "después.",
+    "context": "Voy a intentar después.",
+    "words": [
+      {
+        "start": 136,
+        "end": 138,
+        "text": "después."
+      }
+    ]
+  },
+  {
+    "start": 137,
+    "end": 138,
+    "time": "02:17-02:18",
+    "text": "",
+    "context": "Voy a intentar después.",
+    "words": []
+  },
+  {
+    "start": 138,
+    "end": 139,
+    "time": "02:18-02:19",
+    "text": "A",
+    "context": "A veces cano.",
+    "words": [
+      {
+        "start": 138,
+        "end": 139,
+        "text": "A"
+      }
+    ]
+  },
+  {
+    "start": 139,
+    "end": 140,
+    "time": "02:19-02:20",
+    "text": "veces",
+    "context": "A veces cano.",
+    "words": [
+      {
+        "start": 139,
+        "end": 140,
+        "text": "veces"
+      }
+    ]
+  },
+  {
+    "start": 140,
+    "end": 141,
+    "time": "02:20-02:21",
+    "text": "cano.",
+    "context": "A veces cano.",
+    "words": [
+      {
+        "start": 140,
+        "end": 141,
+        "text": "cano."
+      }
+    ]
+  },
+  {
+    "start": 141,
+    "end": 142,
+    "time": "02:21-02:22",
+    "text": "A veces",
+    "context": "A veces no, mi amigo brilla y también brillo yo",
+    "words": [
+      {
+        "start": 141,
+        "end": 141.9,
+        "text": "A"
+      },
+      {
+        "start": 141.9,
+        "end": 142.8,
+        "text": "veces"
+      }
+    ]
+  },
+  {
+    "start": 142,
+    "end": 143,
+    "time": "02:22-02:23",
+    "text": "no,",
+    "context": "A veces no, mi amigo brilla y también brillo yo",
+    "words": [
+      {
+        "start": 142.8,
+        "end": 143.7,
+        "text": "no,"
+      }
+    ]
+  },
+  {
+    "start": 143,
+    "end": 144,
+    "time": "02:23-02:24",
+    "text": "mi",
+    "context": "A veces no, mi amigo brilla y también brillo yo",
+    "words": [
+      {
+        "start": 143.7,
+        "end": 144.6,
+        "text": "mi"
+      }
+    ]
+  },
+  {
+    "start": 144,
+    "end": 145,
+    "time": "02:24-02:25",
+    "text": "amigo",
+    "context": "A veces no, mi amigo brilla y también brillo yo",
+    "words": [
+      {
+        "start": 144.6,
+        "end": 145.5,
+        "text": "amigo"
+      }
+    ]
+  },
+  {
+    "start": 145,
+    "end": 146,
+    "time": "02:25-02:26",
+    "text": "brilla",
+    "context": "A veces no, mi amigo brilla y también brillo yo",
+    "words": [
+      {
+        "start": 145.5,
+        "end": 146.4,
+        "text": "brilla"
+      }
+    ]
+  },
+  {
+    "start": 146,
+    "end": 147,
+    "time": "02:26-02:27",
+    "text": "y",
+    "context": "A veces no, mi amigo brilla y también brillo yo",
+    "words": [
+      {
+        "start": 146.4,
+        "end": 147.3,
+        "text": "y"
+      }
+    ]
+  },
+  {
+    "start": 147,
+    "end": 148,
+    "time": "02:27-02:28",
+    "text": "también",
+    "context": "A veces no, mi amigo brilla y también brillo yo",
+    "words": [
+      {
+        "start": 147.3,
+        "end": 148.2,
+        "text": "también"
+      }
+    ]
+  },
+  {
+    "start": 148,
+    "end": 149,
+    "time": "02:28-02:29",
+    "text": "brillo",
+    "context": "A veces no, mi amigo brilla y también brillo yo",
+    "words": [
+      {
+        "start": 148.2,
+        "end": 149.1,
+        "text": "brillo"
+      }
+    ]
+  },
+  {
+    "start": 149,
+    "end": 150,
+    "time": "02:29-02:30",
+    "text": "yo",
+    "context": "A veces no, mi amigo brilla y también brillo yo",
+    "words": [
+      {
+        "start": 149.1,
+        "end": 150,
+        "text": "yo"
+      }
+    ]
+  },
+  {
+    "start": 150,
+    "end": 151,
+    "time": "02:30-02:31",
+    "text": "Si",
+    "context": "Si la torreca, la vuelvo a dar más con calmano y pecho (Susos) (Susos)",
+    "words": [
+      {
+        "start": 150,
+        "end": 151.071,
+        "text": "Si"
+      }
+    ]
+  },
+  {
+    "start": 151,
+    "end": 152,
+    "time": "02:31-02:32",
+    "text": "la",
+    "context": "Si la torreca, la vuelvo a dar más con calmano y pecho (Susos) (Susos)",
+    "words": [
+      {
+        "start": 151.071,
+        "end": 152.143,
+        "text": "la"
+      }
+    ]
+  },
+  {
+    "start": 152,
+    "end": 153,
+    "time": "02:32-02:33",
+    "text": "torreca,",
+    "context": "Si la torreca, la vuelvo a dar más con calmano y pecho (Susos) (Susos)",
+    "words": [
+      {
+        "start": 152.143,
+        "end": 153.214,
+        "text": "torreca,"
+      }
+    ]
+  },
+  {
+    "start": 153,
+    "end": 154,
+    "time": "02:33-02:34",
+    "text": "la",
+    "context": "Si la torreca, la vuelvo a dar más con calmano y pecho (Susos) (Susos)",
+    "words": [
+      {
+        "start": 153.214,
+        "end": 154.286,
+        "text": "la"
+      }
+    ]
+  },
+  {
+    "start": 154,
+    "end": 155,
+    "time": "02:34-02:35",
+    "text": "vuelvo",
+    "context": "Si la torreca, la vuelvo a dar más con calmano y pecho (Susos) (Susos)",
+    "words": [
+      {
+        "start": 154.286,
+        "end": 155.357,
+        "text": "vuelvo"
+      }
+    ]
+  },
+  {
+    "start": 155,
+    "end": 156,
+    "time": "02:35-02:36",
+    "text": "a",
+    "context": "Si la torreca, la vuelvo a dar más con calmano y pecho (Susos) (Susos)",
+    "words": [
+      {
+        "start": 155.357,
+        "end": 156.429,
+        "text": "a"
+      }
+    ]
+  },
+  {
+    "start": 156,
+    "end": 157,
+    "time": "02:36-02:37",
+    "text": "dar",
+    "context": "Si la torreca, la vuelvo a dar más con calmano y pecho (Susos) (Susos)",
+    "words": [
+      {
+        "start": 156.429,
+        "end": 157.5,
+        "text": "dar"
+      }
+    ]
+  },
+  {
+    "start": 157,
+    "end": 158,
+    "time": "02:37-02:38",
+    "text": "más",
+    "context": "Si la torreca, la vuelvo a dar más con calmano y pecho (Susos) (Susos)",
+    "words": [
+      {
+        "start": 157.5,
+        "end": 158.571,
+        "text": "más"
+      }
+    ]
+  },
+  {
+    "start": 158,
+    "end": 159,
+    "time": "02:38-02:39",
+    "text": "con",
+    "context": "Si la torreca, la vuelvo a dar más con calmano y pecho (Susos) (Susos)",
+    "words": [
+      {
+        "start": 158.571,
+        "end": 159.643,
+        "text": "con"
+      }
+    ]
+  },
+  {
+    "start": 159,
+    "end": 160,
+    "time": "02:39-02:40",
+    "text": "calmano",
+    "context": "Si la torreca, la vuelvo a dar más con calmano y pecho (Susos) (Susos)",
+    "words": [
+      {
+        "start": 159.643,
+        "end": 160.714,
+        "text": "calmano"
+      }
+    ]
+  },
+  {
+    "start": 160,
+    "end": 161,
+    "time": "02:40-02:41",
+    "text": "y",
+    "context": "Si la torreca, la vuelvo a dar más con calmano y pecho (Susos) (Susos)",
+    "words": [
+      {
+        "start": 160.714,
+        "end": 161.786,
+        "text": "y"
+      }
+    ]
+  },
+  {
+    "start": 161,
+    "end": 162,
+    "time": "02:41-02:42",
+    "text": "pecho",
+    "context": "Si la torreca, la vuelvo a dar más con calmano y pecho (Susos) (Susos)",
+    "words": [
+      {
+        "start": 161.786,
+        "end": 162.857,
+        "text": "pecho"
+      }
+    ]
+  },
+  {
+    "start": 162,
+    "end": 163,
+    "time": "02:42-02:43",
+    "text": "(Susos)",
+    "context": "Si la torreca, la vuelvo a dar más con calmano y pecho (Susos) (Susos)",
+    "words": [
+      {
+        "start": 162.857,
+        "end": 163.929,
+        "text": "(Susos)"
+      }
+    ]
+  },
+  {
+    "start": 163,
+    "end": 164,
+    "time": "02:43-02:44",
+    "text": "(Susos)",
+    "context": "Si la torreca, la vuelvo a dar más con calmano y pecho (Susos) (Susos)",
+    "words": [
+      {
+        "start": 163.929,
+        "end": 165,
+        "text": "(Susos)"
+      }
+    ]
+  },
+  {
+    "start": 164,
+    "end": 165,
+    "time": "02:44-02:45",
+    "text": "",
+    "context": "Si la torreca, la vuelvo a dar más con calmano y pecho (Susos) (Susos)",
+    "words": []
+  },
+  {
+    "start": 165,
+    "end": 166,
+    "time": "02:45-02:46",
+    "text": "(Susos)",
+    "context": "(Susos)",
+    "words": [
+      {
+        "start": 165,
+        "end": 167,
+        "text": "(Susos)"
+      }
+    ]
+  },
+  {
+    "start": 166,
+    "end": 167,
+    "time": "02:46-02:47",
+    "text": "",
+    "context": "(Susos)",
+    "words": []
+  },
+  {
+    "start": 167,
+    "end": 168,
+    "time": "02:47-02:48",
+    "text": "(Susos)",
+    "context": "(Susos)",
+    "words": [
+      {
+        "start": 167,
+        "end": 168,
+        "text": "(Susos)"
+      }
+    ]
+  },
+  {
+    "start": 168,
+    "end": 169,
+    "time": "02:48-02:49",
+    "text": "(Susos)",
+    "context": "(Susos)",
+    "words": [
+      {
+        "start": 168,
+        "end": 169,
+        "text": "(Susos)"
+      }
+    ]
+  },
+  {
+    "start": 169,
+    "end": 170,
+    "time": "02:49-02:50",
+    "text": "(Susos)",
+    "context": "(Susos)",
+    "words": [
+      {
+        "start": 169,
+        "end": 170,
+        "text": "(Susos)"
+      }
+    ]
+  },
+  {
+    "start": 170,
+    "end": 171,
+    "time": "02:50-02:51",
+    "text": "(Susos)",
+    "context": "(Susos)",
+    "words": [
+      {
+        "start": 170,
+        "end": 171,
+        "text": "(Susos)"
+      }
+    ]
+  },
+  {
+    "start": 171,
+    "end": 172,
+    "time": "02:51-02:52",
+    "text": "(Susos)",
+    "context": "(Susos)",
+    "words": [
+      {
+        "start": 171,
+        "end": 172,
+        "text": "(Susos)"
+      }
+    ]
+  },
+  {
+    "start": 172,
+    "end": 173,
+    "time": "02:52-02:53",
+    "text": "(Susos)",
+    "context": "(Susos)",
+    "words": [
+      {
+        "start": 172,
+        "end": 173,
+        "text": "(Susos)"
+      }
+    ]
+  },
+  {
+    "start": 173,
+    "end": 174,
+    "time": "02:53-02:54",
+    "text": "(Susos)",
+    "context": "(Susos)",
+    "words": [
+      {
+        "start": 173,
+        "end": 174,
+        "text": "(Susos)"
+      }
+    ]
+  },
+  {
+    "start": 174,
+    "end": 175,
+    "time": "02:54-02:55",
+    "text": "(Susos)",
+    "context": "(Susos)",
+    "words": [
+      {
+        "start": 174,
+        "end": 175,
+        "text": "(Susos)"
+      }
+    ]
+  },
+  {
+    "start": 175,
+    "end": 176,
+    "time": "02:55-02:56",
+    "text": "(Susos)",
+    "context": "(Susos)",
+    "words": [
+      {
+        "start": 175,
+        "end": 176,
+        "text": "(Susos)"
+      }
+    ]
+  },
+  {
+    "start": 176,
+    "end": 177,
+    "time": "02:56-02:57",
+    "text": "(Susos)",
+    "context": "(Susos)",
+    "words": [
+      {
+        "start": 176,
+        "end": 177,
+        "text": "(Susos)"
+      }
+    ]
+  },
+  {
+    "start": 177,
+    "end": 178,
+    "time": "02:57-02:58",
+    "text": "(Susos)",
+    "context": "(Susos)",
+    "words": [
+      {
+        "start": 177,
+        "end": 178,
+        "text": "(Susos)"
+      }
+    ]
+  },
+  {
+    "start": 178,
+    "end": 179,
+    "time": "02:58-02:59",
+    "text": "(Susos) (Susos)",
+    "context": "(Susos) (Susos)",
+    "words": [
+      {
+        "start": 178,
+        "end": 178.5,
+        "text": "(Susos)"
+      },
+      {
+        "start": 178.5,
+        "end": 179,
+        "text": "(Susos)"
+      }
+    ]
+  },
+  {
+    "start": 179,
+    "end": 180,
+    "time": "02:59-03:00",
+    "text": "(Susos)",
+    "context": "(Susos)",
+    "words": [
+      {
+        "start": 179,
+        "end": 180,
+        "text": "(Susos)"
+      }
+    ]
+  },
+  {
+    "start": 180,
+    "end": 181,
+    "time": "03:00-03:01",
+    "text": "(Susos)",
+    "context": "(Susos)",
+    "words": [
+      {
+        "start": 180,
+        "end": 181,
+        "text": "(Susos)"
+      }
+    ]
+  },
+  {
+    "start": 181,
+    "end": 182,
+    "time": "03:01-03:02",
+    "text": "(Susos) (Susos) (Susos)",
+    "context": "(Susos) (Susos) (Susos)",
+    "words": [
+      {
+        "start": 181,
+        "end": 181.333,
+        "text": "(Susos)"
+      },
+      {
+        "start": 181.333,
+        "end": 181.667,
+        "text": "(Susos)"
+      },
+      {
+        "start": 181.667,
+        "end": 182,
+        "text": "(Susos)"
+      }
+    ]
+  },
+  {
+    "start": 182,
+    "end": 183,
+    "time": "03:02-03:03",
+    "text": "(Susos) (Susos)",
+    "context": "(Susos) (Susos)",
+    "words": [
+      {
+        "start": 182,
+        "end": 182.5,
+        "text": "(Susos)"
+      },
+      {
+        "start": 182.5,
+        "end": 183,
+        "text": "(Susos)"
+      }
+    ]
+  },
+  {
+    "start": 183,
+    "end": 184,
+    "time": "03:03-03:04",
+    "text": "(Susos) (Susos)",
+    "context": "(Susos) (Susos)",
+    "words": [
+      {
+        "start": 183,
+        "end": 183.5,
+        "text": "(Susos)"
+      },
+      {
+        "start": 183.5,
+        "end": 184,
+        "text": "(Susos)"
+      }
+    ]
+  },
+  {
+    "start": 184,
+    "end": 185,
+    "time": "03:04-03:05",
+    "text": "",
+    "context": "(Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) Si no puedo salir bien [Música]",
+    "words": []
+  },
+  {
+    "start": 185,
+    "end": 186,
+    "time": "03:05-03:06",
+    "text": "",
+    "context": "(Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) Si no puedo salir bien [Música]",
+    "words": []
+  },
+  {
+    "start": 186,
+    "end": 187,
+    "time": "03:06-03:07",
+    "text": "",
+    "context": "(Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) Si no puedo salir bien [Música]",
+    "words": []
+  },
+  {
+    "start": 187,
+    "end": 188,
+    "time": "03:07-03:08",
+    "text": "",
+    "context": "(Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) Si no puedo salir bien [Música]",
+    "words": []
+  },
+  {
+    "start": 188,
+    "end": 189,
+    "time": "03:08-03:09",
+    "text": "",
+    "context": "(Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) Si no puedo salir bien [Música]",
+    "words": []
+  },
+  {
+    "start": 189,
+    "end": 190,
+    "time": "03:09-03:10",
+    "text": "",
+    "context": "(Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) Si no puedo salir bien [Música]",
+    "words": []
+  },
+  {
+    "start": 190,
+    "end": 191,
+    "time": "03:10-03:11",
+    "text": "",
+    "context": "(Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) Si no puedo salir bien [Música]",
+    "words": []
+  },
+  {
+    "start": 191,
+    "end": 192,
+    "time": "03:11-03:12",
+    "text": "",
+    "context": "(Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) Si no puedo salir bien [Música]",
+    "words": []
+  },
+  {
+    "start": 192,
+    "end": 193,
+    "time": "03:12-03:13",
+    "text": "",
+    "context": "(Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) Si no puedo salir bien [Música]",
+    "words": []
+  },
+  {
+    "start": 193,
+    "end": 194,
+    "time": "03:13-03:14",
+    "text": "",
+    "context": "(Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) Si no puedo salir bien [Música]",
+    "words": []
+  },
+  {
+    "start": 194,
+    "end": 195,
+    "time": "03:14-03:15",
+    "text": "",
+    "context": "(Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) Si no puedo salir bien [Música]",
+    "words": []
+  },
+  {
+    "start": 195,
+    "end": 196,
+    "time": "03:15-03:16",
+    "text": "",
+    "context": "(Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) Si no puedo salir bien [Música]",
+    "words": []
+  },
+  {
+    "start": 196,
+    "end": 197,
+    "time": "03:16-03:17",
+    "text": "",
+    "context": "(Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) Si no puedo salir bien [Música]",
+    "words": []
+  },
+  {
+    "start": 197,
+    "end": 198,
+    "time": "03:17-03:18",
+    "text": "",
+    "context": "(Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) Si no puedo salir bien [Música]",
+    "words": []
+  },
+  {
+    "start": 198,
+    "end": 199,
+    "time": "03:18-03:19",
+    "text": "",
+    "context": "(Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) Si no puedo salir bien [Música]",
+    "words": []
+  },
+  {
+    "start": 199,
+    "end": 200,
+    "time": "03:19-03:20",
+    "text": "",
+    "context": "(Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) Si no puedo salir bien [Música]",
+    "words": []
+  },
+  {
+    "start": 200,
+    "end": 201,
+    "time": "03:20-03:21",
+    "text": "",
+    "context": "(Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) Si no puedo salir bien [Música]",
+    "words": []
+  },
+  {
+    "start": 201,
+    "end": 202,
+    "time": "03:21-03:22",
+    "text": "",
+    "context": "(Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) Si no puedo salir bien [Música]",
+    "words": []
+  },
+  {
+    "start": 202,
+    "end": 202.36,
+    "time": "03:22-03:22",
+    "text": "",
+    "context": "(Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) (Susos) Si no puedo salir bien [Música]",
+    "words": []
+  }
+]

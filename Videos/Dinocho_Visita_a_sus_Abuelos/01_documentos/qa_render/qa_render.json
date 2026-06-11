@@ -1,0 +1,42 @@
+{
+  "generatedAt": "2026-06-11T08:25:11.120Z",
+  "status": "ok",
+  "project": "Videos/Dinocho_Visita_a_sus_Abuelos",
+  "video": "Videos/Dinocho_Visita_a_sus_Abuelos/04_render/dinocho_visita_a_sus_abuelos_final_con_outro.mp4",
+  "expected": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "aspect": "16:9"
+  },
+  "media": {
+    "durationSeconds": 178.624,
+    "duration": "2:59",
+    "size": "43.0 MB",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "hasAudio": true
+  },
+  "captures": [
+    "Videos/Dinocho_Visita_a_sus_Abuelos/01_documentos/qa_render/captures/inicio_0002s.jpg",
+    "Videos/Dinocho_Visita_a_sus_Abuelos/01_documentos/qa_render/captures/medio_0089s.jpg",
+    "Videos/Dinocho_Visita_a_sus_Abuelos/01_documentos/qa_render/captures/cierre_0177s.jpg"
+  ],
+  "contactSheet": "Videos/Dinocho_Visita_a_sus_Abuelos/01_documentos/qa_render/contact_sheet.jpg",
+  "silence": {
+    "count": 0,
+    "longestSeconds": 0,
+    "summary": null
+  },
+  "black": {
+    "count": 0,
+    "longestSeconds": 0,
+    "summary": null
+  },
+  "errors": [],
+  "warnings": [],
+  "suggestions": []
+}

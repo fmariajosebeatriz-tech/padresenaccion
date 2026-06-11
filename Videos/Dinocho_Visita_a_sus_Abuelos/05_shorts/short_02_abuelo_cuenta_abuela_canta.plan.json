@@ -1,0 +1,14 @@
+{
+  "title": "Abuelo cuenta, abuela canta #Shorts",
+  "idea": "Momento musical para valorar las historias y canciones de los abuelos.",
+  "sourceProject": "Videos/Dinocho_Visita_a_sus_Abuelos",
+  "sourceScenes": [
+    "10_album_de_fotos",
+    "11_historia_del_abuelo",
+    "15_abuelos_cantan"
+  ],
+  "format": "short",
+  "targetDuration": 20,
+  "hook": "Abuelo cuenta, abuela canta, Dinocho escucha con atención.",
+  "cta": "Suscríbete a Padres en Acción."
+}

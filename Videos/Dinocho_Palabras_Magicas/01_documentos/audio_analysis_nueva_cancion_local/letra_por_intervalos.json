@@ -1,0 +1,228 @@
+[
+  {
+    "start": 0,
+    "end": 5,
+    "time": "00:00-00:05",
+    "text": "",
+    "context": "",
+    "words": []
+  },
+  {
+    "start": 5,
+    "end": 10,
+    "time": "00:05-00:10",
+    "text": "",
+    "context": "",
+    "words": []
+  },
+  {
+    "start": 10,
+    "end": 15,
+    "time": "00:10-00:15",
+    "text": "",
+    "context": "",
+    "words": []
+  },
+  {
+    "start": 15,
+    "end": 20,
+    "time": "00:15-00:20",
+    "text": "",
+    "context": "",
+    "words": []
+  },
+  {
+    "start": 20,
+    "end": 25,
+    "time": "00:20-00:25",
+    "text": "Hola, hola, hoy día por favor y gracias Perdón, permiso",
+    "context": "Hola, / hola, / hoy / día / por / favor / y / gracias / Perdón, / permiso",
+    "words": [
+      {
+        "start": 20,
+        "end": 20.74,
+        "text": "Hola,"
+      },
+      {
+        "start": 20.74,
+        "end": 21.36,
+        "text": "hola,"
+      },
+      {
+        "start": 21.36,
+        "end": 21.66,
+        "text": "hoy"
+      },
+      {
+        "start": 21.66,
+        "end": 22.18,
+        "text": "día"
+      },
+      {
+        "start": 22.18,
+        "end": 22.6,
+        "text": "por"
+      },
+      {
+        "start": 22.6,
+        "end": 23.12,
+        "text": "favor"
+      },
+      {
+        "start": 23.12,
+        "end": 23.44,
+        "text": "y"
+      },
+      {
+        "start": 23.44,
+        "end": 23.98,
+        "text": "gracias"
+      },
+      {
+        "start": 24.28,
+        "end": 24.9,
+        "text": "Perdón,"
+      },
+      {
+        "start": 24.9,
+        "end": 25.62,
+        "text": "permiso"
+      }
+    ]
+  },
+  {
+    "start": 25,
+    "end": 30,
+    "time": "00:25-00:30",
+    "text": "hasta luego, buenas noches, magia Hola, hola,",
+    "context": "[Música] / [Música] / permiso / hasta / luego, / buenas / noches, / magia / Hola, / hola,",
+    "words": [
+      {
+        "start": 25.62,
+        "end": 26.26,
+        "text": "hasta"
+      },
+      {
+        "start": 26.26,
+        "end": 26.86,
+        "text": "luego,"
+      },
+      {
+        "start": 26.86,
+        "end": 27.36,
+        "text": "buenas"
+      },
+      {
+        "start": 27.36,
+        "end": 27.98,
+        "text": "noches,"
+      },
+      {
+        "start": 27.98,
+        "end": 28.8,
+        "text": "magia"
+      },
+      {
+        "start": 29.14,
+        "end": 29.88,
+        "text": "Hola,"
+      },
+      {
+        "start": 29.88,
+        "end": 30.64,
+        "text": "hola,"
+      }
+    ]
+  },
+  {
+    "start": 30,
+    "end": 35,
+    "time": "00:30-00:35",
+    "text": "hoy día por favor y gracias Dinocho, cantá",
+    "context": "hola, / hoy / día / por / favor / y / gracias / Dinocho, / cantá / [Música]",
+    "words": [
+      {
+        "start": 30.64,
+        "end": 30.86,
+        "text": "hoy"
+      },
+      {
+        "start": 30.86,
+        "end": 31.4,
+        "text": "día"
+      },
+      {
+        "start": 31.4,
+        "end": 31.78,
+        "text": "por"
+      },
+      {
+        "start": 31.78,
+        "end": 32.24,
+        "text": "favor"
+      },
+      {
+        "start": 32.24,
+        "end": 32.66,
+        "text": "y"
+      },
+      {
+        "start": 32.66,
+        "end": 33.18,
+        "text": "gracias"
+      },
+      {
+        "start": 33.18,
+        "end": 34.72,
+        "text": "Dinocho,"
+      },
+      {
+        "start": 34.72,
+        "end": 35.14,
+        "text": "cantá"
+      }
+    ]
+  },
+  {
+    "start": 35,
+    "end": 40,
+    "time": "00:35-00:40",
+    "text": "contento Para la obra mágica",
+    "context": "cantá / contento / Para / la / obra / mágica / [Música]",
+    "words": [
+      {
+        "start": 35.14,
+        "end": 36.16,
+        "text": "contento"
+      },
+      {
+        "start": 36.36,
+        "end": 36.64,
+        "text": "Para"
+      },
+      {
+        "start": 36.64,
+        "end": 36.86,
+        "text": "la"
+      },
+      {
+        "start": 36.86,
+        "end": 37.1,
+        "text": "obra"
+      },
+      {
+        "start": 37.1,
+        "end": 38,
+        "text": "mágica"
+      }
+    ]
+  },
+  {
+    "start": 40,
+    "end": 42.92,
+    "time": "00:40-00:42",
+    "text": "",
+    "context": "",
+    "words": []
+  }
+]

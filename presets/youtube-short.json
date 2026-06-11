@@ -1,0 +1,17 @@
+{
+  "format": "short",
+  "aspectRatio": "9:16",
+  "targetResolution": "1080x1920",
+  "fps": 30,
+  "contentDurationSeconds": 15,
+  "endcard": "Canal/01_branding/shorts/shorts_endcard_logo_suscribete_4s.mp4",
+  "madeForKids": true,
+  "language": "es",
+  "privacyStatus": "private",
+  "rules": [
+    "No usar outro de videos largos.",
+    "Cerrar con placa vertical estandar de Shorts.",
+    "Verificar 1080x1920 antes de subir.",
+    "Usar gancho emocional visible en los primeros 2 segundos."
+  ]
+}

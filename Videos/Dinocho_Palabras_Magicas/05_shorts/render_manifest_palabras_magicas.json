@@ -1,0 +1,71 @@
+{
+  "generatedAt": "2026-06-05T04:53:37.837Z",
+  "project": "Videos/Dinocho_Palabras_Magicas",
+  "sourceVideo": "Videos/Dinocho_Palabras_Magicas/04_render/dinocho_palabras_magicas_calmado_hola_gracias_final_con_outro.mp4",
+  "endcard": "Canal/01_branding/shorts/shorts_endcard_logo_suscribete_4s.mp4",
+  "endcardDurationSeconds": 4,
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "aspect": "9:16"
+  },
+  "capcut": {
+    "enabled": true,
+    "root": "C:/Users/user/AppData/Local/CapCut/User Data/Projects/com.lveditor.draft",
+    "cli": "tmp/package/dist/index.js"
+  },
+  "results": [
+    {
+      "id": "short_01_hola",
+      "title": "Hola, hola con Dinocho | Palabras Mágicas #Shorts",
+      "output": "Videos/Dinocho_Palabras_Magicas/05_shorts/render/short_01_hola_palabra_magica.mp4",
+      "preview": "Videos/Dinocho_Palabras_Magicas/05_shorts/previews/short_01_hola.jpg",
+      "thumbnail": "Videos/Dinocho_Palabras_Magicas/03_assets/miniaturas/miniatura_short_01_hola_palabra_magica.jpg",
+      "metadata": "Videos/Dinocho_Palabras_Magicas/05_shorts/short_01_hola.config.json",
+      "capcutDraft": {
+        "status": "created",
+        "name": "Dinocho Palabras Magicas short 01 hola",
+        "path": "C:/Users/user/AppData/Local/CapCut/User Data/Projects/com.lveditor.draft/Dinocho_Palabras_Magicas_short_01_hola"
+      },
+      "durationSeconds": 18.816,
+      "contentStartSeconds": 28.2,
+      "contentDurationSeconds": 14.8,
+      "bytes": 1949199
+    },
+    {
+      "id": "short_02_gracias",
+      "title": "Gracias con Dinocho | Palabras Mágicas #Shorts",
+      "output": "Videos/Dinocho_Palabras_Magicas/05_shorts/render/short_02_gracias_palabra_magica.mp4",
+      "preview": "Videos/Dinocho_Palabras_Magicas/05_shorts/previews/short_02_gracias.jpg",
+      "thumbnail": "Videos/Dinocho_Palabras_Magicas/03_assets/miniaturas/miniatura_short_02_gracias_palabra_magica.jpg",
+      "metadata": "Videos/Dinocho_Palabras_Magicas/05_shorts/short_02_gracias.config.json",
+      "capcutDraft": {
+        "status": "created",
+        "name": "Dinocho Palabras Magicas short 02 gracias",
+        "path": "C:/Users/user/AppData/Local/CapCut/User Data/Projects/com.lveditor.draft/Dinocho_Palabras_Magicas_short_02_gracias"
+      },
+      "durationSeconds": 17.816,
+      "contentStartSeconds": 31.6,
+      "contentDurationSeconds": 13.8,
+      "bytes": 2042464
+    },
+    {
+      "id": "short_03_hola_gracias",
+      "title": "Hola y gracias | Canción Infantil con Dinocho #Shorts",
+      "output": "Videos/Dinocho_Palabras_Magicas/05_shorts/render/short_03_hola_y_gracias.mp4",
+      "preview": "Videos/Dinocho_Palabras_Magicas/05_shorts/previews/short_03_hola_gracias.jpg",
+      "thumbnail": "Videos/Dinocho_Palabras_Magicas/03_assets/miniaturas/miniatura_short_03_hola_y_gracias.jpg",
+      "metadata": "Videos/Dinocho_Palabras_Magicas/05_shorts/short_03_hola_gracias.config.json",
+      "capcutDraft": {
+        "status": "created",
+        "name": "Dinocho Palabras Magicas short 03 hola gracias",
+        "path": "C:/Users/user/AppData/Local/CapCut/User Data/Projects/com.lveditor.draft/Dinocho_Palabras_Magicas_short_03_hola_gracias"
+      },
+      "durationSeconds": 22.482,
+      "contentStartSeconds": 68.6,
+      "contentDurationSeconds": 18.45,
+      "bytes": 3128761
+    }
+  ]
+}

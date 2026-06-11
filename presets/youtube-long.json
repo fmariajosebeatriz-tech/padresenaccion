@@ -1,0 +1,27 @@
+{
+  "format": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "videoCrf": 18,
+    "audioBitrate": "192k"
+  },
+  "motion": {
+    "enabled": true,
+    "zoom": 0.08,
+    "transitionDuration": 0.9,
+    "transitions": ["fade"],
+    "variants": ["zoomIn", "panRight", "zoomOut", "panLeft", "panDown", "panUp"]
+  },
+  "effects": {
+    "enabled": true,
+    "colorPop": true,
+    "sparkles": true,
+    "lightSweep": true,
+    "vignette": true,
+    "finale": true
+  },
+  "madeForKids": true,
+  "language": "es",
+  "privacyStatus": "private"
+}

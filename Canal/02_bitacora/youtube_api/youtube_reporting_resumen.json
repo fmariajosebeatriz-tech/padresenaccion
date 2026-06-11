@@ -1,0 +1,332 @@
+{
+  "generatedAt": "2026-05-31T19:51:12.540Z",
+  "reportFilesUsed": {
+    "channelBasic": 30,
+    "reachBasic": 30,
+    "trafficSource": 30,
+    "combined": 30
+  },
+  "totals": {
+    "views": 1914,
+    "watchTimeMinutes": 771.87,
+    "watchTimeHours": 12.86,
+    "thumbnailImpressions": 7463,
+    "weightedThumbnailCtr": 0.0173
+  },
+  "topVideos": [
+    {
+      "videoId": "pBIlTDwr7Eo",
+      "title": "El conejito que tenía miedo a la oscuridad#canciones#miedoyterror #oscuridad #conejo #juan",
+      "views": 661,
+      "engagedViews": 237,
+      "watchTimeMinutes": 110.8693,
+      "likes": 10,
+      "shares": 0,
+      "subscribersGained": 1,
+      "subscribersLost": 0
+    },
+    {
+      "videoId": "Pc-XEbN9bSw",
+      "title": "En la granja #granja #farming #piopiopio #cerdo #galloskikirikis #caballos",
+      "views": 180,
+      "engagedViews": 57,
+      "watchTimeMinutes": 17.032166666666665,
+      "likes": 1,
+      "shares": 0,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "videoId": "WVS2BNQgYkQ",
+      "title": "Hormiguitas Trabajadoras #hormigueros #hormiguitas #trabajadora #hormiga",
+      "views": 175,
+      "engagedViews": 63,
+      "watchTimeMinutes": 18.687633333333334,
+      "likes": 3,
+      "shares": 1,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "videoId": "dVc3bpcAJFI",
+      "title": "Preguntas Curiosas #curiosidades #respuestas #porque #árboles #agua #niños #consulta",
+      "views": 69,
+      "engagedViews": 69,
+      "watchTimeMinutes": 132.58498333333333,
+      "likes": 1,
+      "shares": 2,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "videoId": "q6dcip8stwI",
+      "title": "¡Por favor y gracias #porfavor #gracias #modales #education #aprender #music",
+      "views": 54,
+      "engagedViews": 21,
+      "watchTimeMinutes": 8.285166666666669,
+      "likes": 1,
+      "shares": 0,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "videoId": "TgiPH57FdZo",
+      "title": "Aprendemos los colores con la rana Ramona #colors #yellow #red #green #colores #musicaInfantil",
+      "views": 36,
+      "engagedViews": 0,
+      "watchTimeMinutes": 0.5266666666666666,
+      "likes": 0,
+      "shares": 0,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "videoId": "qVpzKp9vOv8",
+      "title": "¡Mis Partes del Cuerpo! #ojos #cabeza #nariz #cuerpo #sonrisa #orejas #risas",
+      "views": 33,
+      "engagedViews": 4,
+      "watchTimeMinutes": 1.8386666666666671,
+      "likes": 0,
+      "shares": 0,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "videoId": "adVFytd6Npw",
+      "title": "El conejito que tenía miedo a la oscuridad#canciones#miedoyterror #oscuridad #conejo #juan",
+      "views": 30,
+      "engagedViews": 30,
+      "watchTimeMinutes": 17.734733333333338,
+      "likes": 2,
+      "shares": 1,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "videoId": "YGUEYejvwuE",
+      "title": "Dinocho jugando #dinosaur #cancionesinfantiles #sun  #diversion #green #lodo #charco",
+      "views": 19,
+      "engagedViews": 5,
+      "watchTimeMinutes": 0.9266666666666666,
+      "likes": 0,
+      "shares": 0,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "videoId": "js2IUTVUsD8",
+      "title": "¡Adivina qué animal hace este sonido! #juegos #play #sound #animals  #canciónparaniños",
+      "views": 18,
+      "engagedViews": 5,
+      "watchTimeMinutes": 1.2396999999999998,
+      "likes": 0,
+      "shares": 0,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "videoId": "czmTd8Gp11g",
+      "title": "Dinosaurio Rex #dinosaur #dinosaurios #dinosauriosparaniñosenespañol #dino",
+      "views": 15,
+      "engagedViews": 2,
+      "watchTimeMinutes": 0.4399999999999999,
+      "likes": 0,
+      "shares": 0,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "videoId": "s2jRxxpWgO8",
+      "title": "“NO quería bañarse…” 🛁🐶#dog #burbujas #baño #divertido #cancionesinfantiles",
+      "views": 13,
+      "engagedViews": 7,
+      "watchTimeMinutes": 3.647883333333333,
+      "likes": 2,
+      "shares": 0,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "videoId": "3sSiCQy_9rU",
+      "title": "🦋 Mariposas mágicas | Canciones infantiles para niños #mariposas #borboletas #flowers #oruga",
+      "views": 11,
+      "engagedViews": 11,
+      "watchTimeMinutes": 5.853116666666666,
+      "likes": 0,
+      "shares": 0,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "videoId": "6weX6-hkE48",
+      "title": "The Worker Bees     #beer #lego #legos",
+      "views": 11,
+      "engagedViews": 9,
+      "watchTimeMinutes": 2.8637333333333337,
+      "likes": 0,
+      "shares": 0,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "videoId": "AJ2NYaptGnA",
+      "title": "Los Payasos #payasos #payasosvirales #circo #risas",
+      "views": 10,
+      "engagedViews": 2,
+      "watchTimeMinutes": 21.013333333333332,
+      "likes": 0,
+      "shares": 0,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    }
+  ],
+  "topCtr": [
+    {
+      "videoId": "6weX6-hkE48",
+      "title": "The Worker Bees     #beer #lego #legos",
+      "impressions": 20,
+      "ctr": 0.2
+    },
+    {
+      "videoId": "JlOVjdloSjs",
+      "title": "#amistad #niños #perros #lealtad #cancioneseducativas #canciones",
+      "impressions": 49,
+      "ctr": 0.16326530612244897
+    },
+    {
+      "videoId": "s2jRxxpWgO8",
+      "title": "“NO quería bañarse…” 🛁🐶#dog #burbujas #baño #divertido #cancionesinfantiles",
+      "impressions": 42,
+      "ctr": 0.09523809523809523
+    },
+    {
+      "videoId": "3sSiCQy_9rU",
+      "title": "🦋 Mariposas mágicas | Canciones infantiles para niños #mariposas #borboletas #flowers #oruga",
+      "impressions": 102,
+      "ctr": 0.08823529411764706
+    },
+    {
+      "videoId": "jhNBbthpf9U",
+      "title": "Respira con Dinocho: uno, dos, tres #Shorts",
+      "impressions": 26,
+      "ctr": 0.07692307692307693
+    },
+    {
+      "videoId": "-0IrxEVd7OM",
+      "title": "Fiesta de Talentos #talento #cantante #malabares #comedia #niños #felices",
+      "impressions": 39,
+      "ctr": 0.05128205128205128
+    },
+    {
+      "videoId": "xolCO1NmV_Q",
+      "title": "Oso #arcoíris #arcoiris #colores #rojo #amarillos #verde #azul #osos",
+      "impressions": 20,
+      "ctr": 0.05
+    },
+    {
+      "videoId": "AJ2NYaptGnA",
+      "title": "Los Payasos #payasos #payasosvirales #circo #risas",
+      "impressions": 22,
+      "ctr": 0.045454545454545456
+    },
+    {
+      "videoId": "5L4f7gdQhv4",
+      "title": "GLOBO AZUL #coloresvibrantes #color #azure #globo #explorar",
+      "impressions": 24,
+      "ctr": 0.041666666666666664
+    },
+    {
+      "videoId": "adVFytd6Npw",
+      "title": "El conejito que tenía miedo a la oscuridad#canciones#miedoyterror #oscuridad #conejo #juan",
+      "impressions": 599,
+      "ctr": 0.04006677796327212
+    },
+    {
+      "videoId": "zFRYxG9lOO8",
+      "title": "Dino #dinosaur #dinosaurios #dinosaur #jurassicworld #jurassic",
+      "impressions": 61,
+      "ctr": 0.03278688524590164
+    },
+    {
+      "videoId": "heRYFNIyLQ8",
+      "title": "Dinocho y la letra X #dinosaur #cancionesinfantiles #canciónparaniños #play #green #dino",
+      "impressions": 32,
+      "ctr": 0.03125
+    },
+    {
+      "videoId": "eAK1b6CNmwU",
+      "title": "Cachorros #dog #dalmata #tierno #diversion #aprender #colores #niños",
+      "impressions": 36,
+      "ctr": 0.027777777777777776
+    },
+    {
+      "videoId": "YYj871e9e70",
+      "title": "Dinocho Tiene Miedo a la Oscuridad | Cancion Infantil para Dormir",
+      "impressions": 72,
+      "ctr": 0.027777777777777776
+    },
+    {
+      "videoId": "WVS2BNQgYkQ",
+      "title": "Hormiguitas Trabajadoras #hormigueros #hormiguitas #trabajadora #hormiga",
+      "impressions": 633,
+      "ctr": 0.023696682464454975
+    }
+  ],
+  "traffic": [
+    {
+      "trafficSourceType": "5",
+      "views": 880,
+      "watchTimeMinutes": 122.79393333333333
+    },
+    {
+      "trafficSourceType": "24",
+      "views": 560,
+      "watchTimeMinutes": 127.68733333333327
+    },
+    {
+      "trafficSourceType": "14",
+      "views": 270,
+      "watchTimeMinutes": 332.81766666666636
+    },
+    {
+      "trafficSourceType": "4",
+      "views": 81,
+      "watchTimeMinutes": 33.9868
+    },
+    {
+      "trafficSourceType": "9",
+      "views": 50,
+      "watchTimeMinutes": 84.87293333333334
+    },
+    {
+      "trafficSourceType": "0",
+      "views": 28,
+      "watchTimeMinutes": 48.35843333333333
+    },
+    {
+      "trafficSourceType": "7",
+      "views": 18,
+      "watchTimeMinutes": 10.34245
+    },
+    {
+      "trafficSourceType": "3",
+      "views": 16,
+      "watchTimeMinutes": 5.726183333333333
+    },
+    {
+      "trafficSourceType": "18",
+      "views": 8,
+      "watchTimeMinutes": 4.573466666666667
+    },
+    {
+      "trafficSourceType": "8",
+      "views": 2,
+      "watchTimeMinutes": 0.7146666666666667
+    },
+    {
+      "trafficSourceType": "26",
+      "views": 1,
+      "watchTimeMinutes": 0
+    }
+  ]
+}

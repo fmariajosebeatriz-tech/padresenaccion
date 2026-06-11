@@ -1,0 +1,152 @@
+{
+  "startDate": "2025-05-30",
+  "endDate": "2026-05-30",
+  "out": [
+    {
+      "metrics": "views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,subscribersGained,likes,comments,shares",
+      "ok": true,
+      "headers": [
+        {
+          "name": "video",
+          "columnType": "DIMENSION",
+          "dataType": "STRING"
+        },
+        {
+          "name": "views",
+          "columnType": "METRIC",
+          "dataType": "INTEGER"
+        },
+        {
+          "name": "estimatedMinutesWatched",
+          "columnType": "METRIC",
+          "dataType": "INTEGER"
+        },
+        {
+          "name": "averageViewDuration",
+          "columnType": "METRIC",
+          "dataType": "INTEGER"
+        },
+        {
+          "name": "averageViewPercentage",
+          "columnType": "METRIC",
+          "dataType": "FLOAT"
+        },
+        {
+          "name": "subscribersGained",
+          "columnType": "METRIC",
+          "dataType": "INTEGER"
+        },
+        {
+          "name": "likes",
+          "columnType": "METRIC",
+          "dataType": "INTEGER"
+        },
+        {
+          "name": "comments",
+          "columnType": "METRIC",
+          "dataType": "INTEGER"
+        },
+        {
+          "name": "shares",
+          "columnType": "METRIC",
+          "dataType": "INTEGER"
+        }
+      ],
+      "rows": [
+        [
+          "DUgNHEW14Vk",
+          4590,
+          1615,
+          21,
+          30.599999999999998,
+          18,
+          11,
+          0,
+          1
+        ],
+        [
+          "G2XkOsCQw08",
+          3338,
+          964,
+          17,
+          48.17,
+          4,
+          15,
+          0,
+          1
+        ],
+        [
+          "rRmJkVK3dhA",
+          1280,
+          402,
+          18,
+          41.04,
+          3,
+          13,
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "metrics": "impressions,impressionClickThroughRate,views",
+      "ok": false,
+      "message": "Unknown identifier (impressions) given in field parameters.metrics.",
+      "code": 400
+    },
+    {
+      "metrics": "views,estimatedRedMinutesWatched,averageViewDuration,averageViewPercentage",
+      "ok": true,
+      "headers": [
+        {
+          "name": "video",
+          "columnType": "DIMENSION",
+          "dataType": "STRING"
+        },
+        {
+          "name": "views",
+          "columnType": "METRIC",
+          "dataType": "INTEGER"
+        },
+        {
+          "name": "estimatedRedMinutesWatched",
+          "columnType": "METRIC",
+          "dataType": "INTEGER"
+        },
+        {
+          "name": "averageViewDuration",
+          "columnType": "METRIC",
+          "dataType": "INTEGER"
+        },
+        {
+          "name": "averageViewPercentage",
+          "columnType": "METRIC",
+          "dataType": "FLOAT"
+        }
+      ],
+      "rows": [
+        [
+          "DUgNHEW14Vk",
+          4590,
+          126,
+          21,
+          30.599999999999998
+        ],
+        [
+          "G2XkOsCQw08",
+          3338,
+          56,
+          17,
+          48.17
+        ],
+        [
+          "rRmJkVK3dhA",
+          1280,
+          45,
+          18,
+          41.04
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "ok": true,
+  "draftName": "Dinocho_Banderas_Mundo_3D_Ref",
+  "displayName": "Dinocho Banderas Mundo 3D Ref",
+  "draftPath": "C:\\Users\\user\\AppData\\Local\\CapCut\\User Data\\Projects\\com.lveditor.draft\\Dinocho_Banderas_Mundo_3D_Ref",
+  "project": "Videos/Dinocho_y_las_Banderas_del_Mundo",
+  "songDuration": 228.96,
+  "outroDuration": 5.506,
+  "totalDuration": 234.466,
+  "scenes": 31,
+  "pedagogyTextSegments": [
+    {
+      "text": "MIRO",
+      "start": 19,
+      "duration": 2.15,
+      "segmentId": "8ca70c80-ecd7-4730-98d1-1740fae67e4b"
+    },
+    {
+      "text": "PREGUNTO",
+      "start": 20.05,
+      "duration": 2.8,
+      "segmentId": "6ba194bf-93d6-4f45-8d25-3a321a6be846"
+    },
+    {
+      "text": "SALUDO",
+      "start": 21.65,
+      "duration": 2.75,
+      "segmentId": "05bdc49c-f260-4735-9db4-62623a59f88c"
+    },
+    {
+      "text": "MIRO",
+      "start": 67,
+      "duration": 2.15,
+      "segmentId": "bbd7068f-1c3f-45c5-93fa-1b726b3ac12e"
+    },
+    {
+      "text": "PREGUNTO",
+      "start": 68.05,
+      "duration": 2.8,
+      "segmentId": "b33a0534-2b8d-452a-b95c-12e0c6e2e325"
+    },
+    {
+      "text": "SALUDO",
+      "start": 69.65,
+      "duration": 2.75,
+      "segmentId": "680315cc-8fdd-452e-94a0-51b282eb2bde"
+    },
+    {
+      "text": "MIRO",
+      "start": 148,
+      "duration": 2.15,
+      "segmentId": "2642d909-9e23-4013-88a6-9786c398734c"
+    },
+    {
+      "text": "PREGUNTO",
+      "start": 149.05,
+      "duration": 2.8,
+      "segmentId": "057e6b3c-069c-497a-af72-7a1b21c40c0b"
+    },
+    {
+      "text": "SALUDO",
+      "start": 150.65,
+      "duration": 2.75,
+      "segmentId": "5505282a-f9cf-4e61-a893-6132c1ec9a21"
+    },
+    {
+      "text": "MIRO",
+      "start": 196,
+      "duration": 2.15,
+      "segmentId": "4876525b-7555-4020-b2ad-359ef5d82cce"
+    },
+    {
+      "text": "PREGUNTO",
+      "start": 197.05,
+      "duration": 2.8,
+      "segmentId": "b9c25cf3-e1ec-445f-8cfc-10d173e41267"
+    },
+    {
+      "text": "SALUDO",
+      "start": 198.65,
+      "duration": 2.75,
+      "segmentId": "85ec9180-a081-4631-bb52-ed9d1e5c9899"
+    }
+  ],
+  "mainAudioSegmentId": "3b95c14d-9f44-4448-a021-64f3d644acd1",
+  "outroSegmentId": "736db1e3-ff1c-4883-953e-e4106d2be8be",
+  "lint": {
+    "ok": true,
+    "summary": {
+      "errors": 0,
+      "warnings": 0,
+      "info": 0,
+      "total": 0
+    },
+    "issues": []
+  }
+}

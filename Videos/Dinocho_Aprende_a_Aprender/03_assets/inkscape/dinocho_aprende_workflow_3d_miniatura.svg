@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="1672"
+   height="941"
+   viewBox="0 0 1672 941"
+   version="1.1"
+   id="dinocho-aprende-workflow-3d-miniatura"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:xlink="http://www.w3.org/1999/xlink">
+  <defs>
+    <linearGradient id="leftShade" x1="0" y1="0" x2="850" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFE7A8" stop-opacity="0.90"/>
+      <stop offset="0.58" stop-color="#FFD3B5" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#FFD3B5" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="titleBlue" x1="72" y1="190" x2="735" y2="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1F2A3D"/>
+      <stop offset="1" stop-color="#275B8D"/>
+    </linearGradient>
+    <path id="star" d="M 0,-36 L 10,-10 L 38,-10 L 15,6 L 24,33 L 0,17 L -24,33 L -15,6 L -38,-10 L -10,-10 Z"/>
+  </defs>
+
+  <g id="base-ia-3d" inkscape:label="Base IA 3D">
+    <image
+      x="0"
+      y="0"
+      width="1672"
+      height="941"
+      preserveAspectRatio="xMidYMid slice"
+      href="../ia_3d/dinocho_aprende_base_3d.png"
+      xlink:href="../ia_3d/dinocho_aprende_base_3d.png"/>
+  </g>
+
+  <g id="zona-texto" inkscape:label="Zona de texto">
+    <rect x="0" y="0" width="910" height="941" fill="url(#leftShade)"/>
+    <path d="M 0,0 H 590 C 510,128 493,257 548,389 C 607,531 593,706 480,941 H 0 Z"
+          fill="#FFFFFF" opacity="0.24"/>
+  </g>
+
+  <g id="brillos" inkscape:label="Brillos seguros">
+    <use href="#star" transform="translate(112,108) scale(0.72)" fill="#FFD84D" opacity="0.95"/>
+    <use href="#star" transform="translate(738,146) scale(0.45)" fill="#FFD84D" opacity="0.78"/>
+    <use href="#star" transform="translate(778,780) scale(0.55)" fill="#FFD84D" opacity="0.84"/>
+    <circle cx="686" cy="760" r="13" fill="#FFD84D" opacity="0.88"/>
+    <circle cx="730" cy="727" r="9" fill="#FFD84D" opacity="0.76"/>
+  </g>
+
+  <g id="texto-miniatura" inkscape:label="Texto miniatura">
+    <text x="78" y="176"
+          font-family="Fredoka, Baloo 2, Nunito, Arial Rounded MT Bold, Arial, sans-serif"
+          font-size="78"
+          font-weight="900"
+          fill="#6CCB4F"
+          stroke="#FFFFFF"
+          stroke-width="11"
+          paint-order="stroke fill">DINOCHO</text>
+    <text x="76" y="332"
+          font-family="Fredoka, Baloo 2, Nunito, Arial Rounded MT Bold, Arial, sans-serif"
+          font-size="132"
+          font-weight="900"
+          fill="url(#titleBlue)"
+          stroke="#FFFFFF"
+          stroke-width="17"
+          paint-order="stroke fill">APRENDE</text>
+    <text x="76" y="474"
+          font-family="Fredoka, Baloo 2, Nunito, Arial Rounded MT Bold, Arial, sans-serif"
+          font-size="116"
+          font-weight="900"
+          fill="#FF6B5E"
+          stroke="#FFFFFF"
+          stroke-width="16"
+          paint-order="stroke fill">A APRENDER</text>
+  </g>
+
+  <g id="frase-apoyo" inkscape:label="Frase de apoyo">
+    <rect x="84" y="530" width="566" height="82" rx="41" fill="#FFFFFF" opacity="0.92"/>
+    <text x="128" y="585"
+          font-family="Nunito, Poppins, Quicksand, Arial, sans-serif"
+          font-size="42"
+          font-weight="900"
+          fill="#1F2A3D">Jugar es probar</text>
+    <rect x="86" y="630" width="392" height="70" rx="35" fill="#1F2A3D" opacity="0.88"/>
+    <text x="126" y="678"
+          font-family="Nunito, Poppins, Quicksand, Arial, sans-serif"
+          font-size="34"
+          font-weight="900"
+          fill="#FFFFFF">y volver a intentar</text>
+  </g>
+
+  <g id="flecha-aprender" inkscape:label="Flecha de progreso">
+    <path d="M 96,780 C 240,710 392,804 536,732 C 616,692 680,685 750,708"
+          fill="none"
+          stroke="#FFFFFF"
+          stroke-width="32"
+          stroke-linecap="round"
+          opacity="0.86"/>
+    <path d="M 96,780 C 240,710 392,804 536,732 C 616,692 680,685 750,708"
+          fill="none"
+          stroke="#6CCB4F"
+          stroke-width="12"
+          stroke-linecap="round"
+          stroke-dasharray="17 22"/>
+    <path d="M 755,707 L 709,684 L 714,736 Z" fill="#6CCB4F"/>
+  </g>
+
+  <g id="firma" inkscape:label="Firma discreta">
+    <rect x="84" y="835" width="326" height="58" rx="29" fill="#1F2A3D" opacity="0.80"/>
+    <text x="123" y="874"
+          font-family="Nunito, Poppins, Arial, sans-serif"
+          font-size="30"
+          font-weight="900"
+          fill="#FFFFFF">Padres en Acción</text>
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+{
+  "title": "El Show de Dinocho: A mí también me pasa",
+  "description": "Dinocho habla a cámara y recuerda cosas que le pasaron: nervios en la escuela, miedo a la oscuridad, perder con bloques y aprender a compartir. Un Short tierno para que los niños sientan: a mí también me pasa, y puedo aprender de a poquito.",
+  "videoFile": "04_render/el_show_de_dinocho_final.mp4",
+  "thumbnailFile": "03_assets/miniaturas/el_show_de_dinocho.jpg",
+  "hashtags": [
+    "#Dinocho",
+    "#CancionesInfantiles",
+    "#EducacionEmocional",
+    "#VideosParaNinos"
+  ],
+  "audience": "madeForKids",
+  "status": "draft"
+}

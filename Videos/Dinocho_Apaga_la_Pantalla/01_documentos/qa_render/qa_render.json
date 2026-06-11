@@ -1,0 +1,44 @@
+{
+  "generatedAt": "2026-06-03T06:27:15.279Z",
+  "status": "ok",
+  "project": "Videos/Dinocho_Apaga_la_Pantalla",
+  "video": "Videos/Dinocho_Apaga_la_Pantalla/04_render/dinocho_apaga_la_pantalla.mp4",
+  "expected": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "aspect": "9:16"
+  },
+  "media": {
+    "durationSeconds": 134.96,
+    "duration": "2:15",
+    "size": "40.5 MB",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "hasAudio": true
+  },
+  "captures": [
+    "Videos/Dinocho_Apaga_la_Pantalla/01_documentos/qa_render/captures/inicio_0002s.jpg",
+    "Videos/Dinocho_Apaga_la_Pantalla/01_documentos/qa_render/captures/medio_0067s.jpg",
+    "Videos/Dinocho_Apaga_la_Pantalla/01_documentos/qa_render/captures/cierre_0133s.jpg"
+  ],
+  "contactSheet": "Videos/Dinocho_Apaga_la_Pantalla/01_documentos/qa_render/contact_sheet.jpg",
+  "silence": {
+    "count": 1,
+    "longestSeconds": 2.051,
+    "summary": "Silencios detectados: 1; mas largo 2.051s."
+  },
+  "black": {
+    "count": 0,
+    "longestSeconds": 0,
+    "summary": null
+  },
+  "errors": [],
+  "warnings": [],
+  "suggestions": [
+    "Silencios detectados: 1; mas largo 2.051s."
+  ]
+}

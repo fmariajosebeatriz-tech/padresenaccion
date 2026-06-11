@@ -1,0 +1,22 @@
+{
+  "audioPath": "C:\\Users\\user\\Documents\\Proyectos\\Padresenaccion\\Videos\\Dinocho_Va_a_la_Escuela\\03_assets\\audio\\dinocho_va_a_la_escuela.mp3",
+  "audioBytes": 3390847,
+  "audioMtimeMs": 1780289709691,
+  "model": "Xenova/whisper-tiny",
+  "language": "spanish",
+  "engine": "@xenova/transformers",
+  "createdAt": "2026-06-01T04:59:40.026Z",
+  "duration": 140.56,
+  "intervalSeconds": 5,
+  "rawFile": "transcripcion_local_raw.json",
+  "outputs": [
+    "transcripcion_local_raw.json",
+    "letra_por_segundo.json",
+    "letra_por_segundo.csv",
+    "letra_por_segundo.md",
+    "letra_por_intervalos.json",
+    "letra_por_intervalos.md",
+    "transcripcion.srt"
+  ],
+  "note": "Fallback local. Para máxima precisión usar scripts/analyze-audio-lyrics.mjs con OPENAI_API_KEY."
+}

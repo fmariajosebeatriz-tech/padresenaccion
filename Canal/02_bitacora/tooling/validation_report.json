@@ -1,0 +1,556 @@
+{
+  "generatedAt": "2026-06-11T22:17:31.412Z",
+  "status": "error",
+  "totals": {
+    "projects": 16,
+    "errors": 1,
+    "warnings": 12,
+    "suggestions": 7
+  },
+  "results": [
+    {
+      "project": "Videos/Dinocho_Apaga_la_Pantalla",
+      "configPath": "Videos/Dinocho_Apaga_la_Pantalla/video.config.json",
+      "status": "ok",
+      "errors": [],
+      "warnings": [],
+      "suggestions": [],
+      "summary": {
+        "project": "Videos/Dinocho_Apaga_la_Pantalla",
+        "configPath": "Videos/Dinocho_Apaga_la_Pantalla/video.config.json",
+        "title": "Dinocho Apaga la Pantalla | Canción Infantil sobre Tiempo de Pantallas",
+        "slug": "dinocho-apaga-la-pantalla",
+        "scenes": 17,
+        "sceneDurationSeconds": 135,
+        "format": {
+          "width": 1920,
+          "height": 1080,
+          "fps": 30,
+          "aspect": "16:9"
+        },
+        "audioPath": "Videos/Dinocho_Apaga_la_Pantalla/03_assets/audio/dinocho_apaga_la_pantalla.mp3",
+        "audioExists": true,
+        "thumbnailPath": "Videos/Dinocho_Apaga_la_Pantalla/03_assets/miniaturas/miniatura_dinocho_apaga_la_pantalla.jpg",
+        "thumbnailExists": true,
+        "outputPath": "Videos/Dinocho_Apaga_la_Pantalla/04_render/dinocho_apaga_la_pantalla_final_con_outro.mp4",
+        "outputExists": true,
+        "renderFiles": 2,
+        "shortFiles": 5,
+        "images": 36,
+        "subtitles": 1
+      }
+    },
+    {
+      "project": "Videos/Dinocho_Aprende_a_Compartir",
+      "configPath": "Videos/Dinocho_Aprende_a_Compartir/video.config.json",
+      "status": "ok",
+      "errors": [],
+      "warnings": [],
+      "suggestions": [],
+      "summary": {
+        "project": "Videos/Dinocho_Aprende_a_Compartir",
+        "configPath": "Videos/Dinocho_Aprende_a_Compartir/video.config.json",
+        "title": "Aprender a Compartir con Dinocho | Cancion Infantil de Turnos para Ninos",
+        "slug": "dinocho-aprende-a-compartir",
+        "scenes": 12,
+        "sceneDurationSeconds": 125,
+        "format": {
+          "width": 1920,
+          "height": 1080,
+          "fps": 30,
+          "aspect": "16:9"
+        },
+        "audioPath": "Videos/Dinocho_Aprende_a_Compartir/03_assets/audio/es_mio_camion.mp3",
+        "audioExists": true,
+        "thumbnailPath": "Videos/Dinocho_Aprende_a_Compartir/03_assets/miniaturas/miniatura_video_largo_aprender_a_compartir.jpg",
+        "thumbnailExists": true,
+        "outputPath": "Videos/Dinocho_Aprende_a_Compartir/04_render/dinocho_aprende_a_compartir.mp4",
+        "outputExists": true,
+        "renderFiles": 5,
+        "shortFiles": 2,
+        "images": 26,
+        "subtitles": 0
+      }
+    },
+    {
+      "project": "Videos/Dinocho_Aprende_a_Perder",
+      "configPath": "Videos/Dinocho_Aprende_a_Perder/video.config.json",
+      "status": "ok",
+      "errors": [],
+      "warnings": [],
+      "suggestions": [],
+      "summary": {
+        "project": "Videos/Dinocho_Aprende_a_Perder",
+        "configPath": "Videos/Dinocho_Aprende_a_Perder/video.config.json",
+        "title": "Dinocho Aprende a Perder | Canción Infantil sobre Frustración y Volver a Intentar",
+        "slug": "dinocho-aprende-a-perder",
+        "scenes": 48,
+        "sceneDurationSeconds": 202.36,
+        "format": {
+          "width": 1920,
+          "height": 1080,
+          "fps": 30,
+          "aspect": "16:9"
+        },
+        "audioPath": "Videos/Dinocho_Aprende_a_Perder/03_assets/audio/dinocho_aprende_a_perder.mp3",
+        "audioExists": true,
+        "thumbnailPath": "Videos/Dinocho_Aprende_a_Perder/03_assets/miniaturas/miniatura_perder_v2_aprender_a_perder.jpg",
+        "thumbnailExists": true,
+        "outputPath": "Videos/Dinocho_Aprende_a_Perder/04_render/dinocho_aprende_a_perder_v2_final_con_outro.mp4",
+        "outputExists": true,
+        "renderFiles": 4,
+        "shortFiles": 6,
+        "images": 38,
+        "subtitles": 1
+      }
+    },
+    {
+      "project": "Videos/Dinocho_Compilado_Aventuras_Recientes",
+      "configPath": "Videos/Dinocho_Compilado_Aventuras_Recientes/video.config.json",
+      "status": "warning",
+      "errors": [],
+      "warnings": [
+        "No encontre audio configurado ni archivo de audio en audioDir.",
+        "No hay scenes; si es compilado o short, documentar sourceVideos/shorts config."
+      ],
+      "suggestions": [
+        "Crear 05_shorts/ si el video largo tendra derivados."
+      ],
+      "summary": {
+        "project": "Videos/Dinocho_Compilado_Aventuras_Recientes",
+        "configPath": "Videos/Dinocho_Compilado_Aventuras_Recientes/video.config.json",
+        "title": "Las Nuevas Aventuras de Dinocho | Compilado de Canciones Infantiles",
+        "slug": "dinocho-compilado-aventuras-recientes",
+        "scenes": 0,
+        "sceneDurationSeconds": 0,
+        "format": {
+          "width": 1920,
+          "height": 1080,
+          "fps": 30,
+          "aspect": "16:9"
+        },
+        "audioPath": null,
+        "audioExists": false,
+        "thumbnailPath": "Videos/Dinocho_Compilado_Aventuras_Recientes/03_assets/miniaturas/miniatura_compilado_aventuras_recientes.jpg",
+        "thumbnailExists": true,
+        "outputPath": "Videos/Dinocho_Compilado_Aventuras_Recientes/04_render/dinocho_compilado_aventuras_recientes.mp4",
+        "outputExists": true,
+        "renderFiles": 1,
+        "shortFiles": 0,
+        "images": 24,
+        "subtitles": 0
+      }
+    },
+    {
+      "project": "Videos/Dinocho_Compilado_Canciones",
+      "configPath": "Videos/Dinocho_Compilado_Canciones/video.config.json",
+      "status": "ok",
+      "errors": [],
+      "warnings": [],
+      "suggestions": [
+        "Crear 05_shorts/ si el video largo tendra derivados."
+      ],
+      "summary": {
+        "project": "Videos/Dinocho_Compilado_Canciones",
+        "configPath": "Videos/Dinocho_Compilado_Canciones/video.config.json",
+        "title": "Las Aventuras de Dinocho | Compilado de Canciones Infantiles",
+        "slug": "dinocho-compilado-canciones",
+        "scenes": 0,
+        "sceneDurationSeconds": 0,
+        "format": {
+          "width": 1920,
+          "height": 1080,
+          "fps": 30,
+          "aspect": "16:9"
+        },
+        "audioPath": null,
+        "audioExists": false,
+        "thumbnailPath": "Videos/Dinocho_Compilado_Canciones/03_assets/miniaturas/miniatura_compilado_canciones.jpg",
+        "thumbnailExists": true,
+        "outputPath": "Videos/Dinocho_Compilado_Canciones/04_render/dinocho_compilado_canciones_con_audio.mp4",
+        "outputExists": true,
+        "renderFiles": 2,
+        "shortFiles": 0,
+        "images": 1,
+        "subtitles": 0
+      }
+    },
+    {
+      "project": "Videos/Dinocho_Ordena_los_Juguetes",
+      "configPath": "Videos/Dinocho_Ordena_los_Juguetes/video.config.json",
+      "status": "error",
+      "errors": [
+        "No existe thumbnail: 03_assets/miniaturas/miniatura_dinocho_ordena_los_juguetes.jpg"
+      ],
+      "warnings": [],
+      "suggestions": [
+        "Crear 05_shorts/ si el video largo tendra derivados."
+      ],
+      "summary": {
+        "project": "Videos/Dinocho_Ordena_los_Juguetes",
+        "configPath": "Videos/Dinocho_Ordena_los_Juguetes/video.config.json",
+        "title": "Dinocho Ordena los Juguetes | Canción Infantil para Guardar Jugando",
+        "slug": "dinocho-ordena-los-juguetes",
+        "scenes": 24,
+        "sceneDurationSeconds": 168,
+        "format": {
+          "width": 1920,
+          "height": 1080,
+          "fps": 30,
+          "aspect": "16:9"
+        },
+        "audioPath": "Videos/Dinocho_Ordena_los_Juguetes/03_assets/audio/dinocho_ordena_los_juguetes.mp3",
+        "audioExists": true,
+        "thumbnailPath": "Videos/Dinocho_Ordena_los_Juguetes/03_assets/miniaturas/miniatura_dinocho_ordena_los_juguetes.jpg",
+        "thumbnailExists": false,
+        "outputPath": "Videos/Dinocho_Ordena_los_Juguetes/04_render/dinocho_ordena_los_juguetes_final_con_outro.mp4",
+        "outputExists": true,
+        "renderFiles": 2,
+        "shortFiles": 0,
+        "images": 40,
+        "subtitles": 0
+      }
+    },
+    {
+      "project": "Videos/Dinocho_Palabras_Magicas",
+      "configPath": "Videos/Dinocho_Palabras_Magicas/video.config.json",
+      "status": "ok",
+      "errors": [],
+      "warnings": [],
+      "suggestions": [],
+      "summary": {
+        "project": "Videos/Dinocho_Palabras_Magicas",
+        "configPath": "Videos/Dinocho_Palabras_Magicas/video.config.json",
+        "title": "Dinocho y las Palabras Mágicas: Hola y Gracias | Canción Infantil",
+        "slug": "dinocho-palabras-magicas",
+        "scenes": 30,
+        "sceneDurationSeconds": 139.56,
+        "format": {
+          "width": 1920,
+          "height": 1080,
+          "fps": 30,
+          "aspect": "16:9"
+        },
+        "audioPath": "Videos/Dinocho_Palabras_Magicas/03_assets/audio/dinocho_palabras_magicas_nueva_cancion_dos_vueltas.m4a",
+        "audioExists": true,
+        "thumbnailPath": "Videos/Dinocho_Palabras_Magicas/03_assets/miniaturas/miniatura_dinocho_palabras_magicas.jpg",
+        "thumbnailExists": true,
+        "outputPath": "Videos/Dinocho_Palabras_Magicas/04_render/dinocho_palabras_magicas_calmado_hola_gracias_final_con_outro.mp4",
+        "outputExists": true,
+        "renderFiles": 10,
+        "shortFiles": 6,
+        "images": 37,
+        "subtitles": 2
+      }
+    },
+    {
+      "project": "Videos/Dinocho_Se_Cepilla_Los_Dientes",
+      "configPath": "Videos/Dinocho_Se_Cepilla_Los_Dientes/video.config.json",
+      "status": "ok",
+      "errors": [],
+      "warnings": [],
+      "suggestions": [],
+      "summary": {
+        "project": "Videos/Dinocho_Se_Cepilla_Los_Dientes",
+        "configPath": "Videos/Dinocho_Se_Cepilla_Los_Dientes/video.config.json",
+        "title": "Dinocho se cepilla los dientes | Canción infantil para la rutina diaria",
+        "slug": "dinocho-se-cepilla-los-dientes",
+        "scenes": 20,
+        "sceneDurationSeconds": 151.272,
+        "format": {
+          "width": 1920,
+          "height": 1080,
+          "fps": 30,
+          "aspect": "16:9"
+        },
+        "audioPath": "Videos/Dinocho_Se_Cepilla_Los_Dientes/03_assets/audio/dinocho_se_cepilla_los_dientes.mp3",
+        "audioExists": true,
+        "thumbnailPath": "Videos/Dinocho_Se_Cepilla_Los_Dientes/03_assets/miniaturas/miniatura_dinocho_cepilla_dientes_logo_canal_cepillo_3d.jpg",
+        "thumbnailExists": true,
+        "outputPath": "Videos/Dinocho_Se_Cepilla_Los_Dientes/04_render/dinocho_se_cepilla_los_dientes_final_con_outro.mp4",
+        "outputExists": true,
+        "renderFiles": 2,
+        "shortFiles": 0,
+        "images": 54,
+        "subtitles": 0
+      }
+    },
+    {
+      "project": "Videos/Dinocho_Show_TV_Dia_a_Dia",
+      "configPath": "Videos/Dinocho_Show_TV_Dia_a_Dia/video.config.json",
+      "status": "warning",
+      "errors": [],
+      "warnings": [
+        "Tags insuficientes o ausentes.",
+        "Falta language.",
+        "No existe render esperado: Videos/Dinocho_Show_TV_Dia_a_Dia/04_render/video.mp4"
+      ],
+      "suggestions": [],
+      "summary": {
+        "project": "Videos/Dinocho_Show_TV_Dia_a_Dia",
+        "configPath": "Videos/Dinocho_Show_TV_Dia_a_Dia/video.config.json",
+        "title": "El Show de Dinocho | Cosas que me pasaron",
+        "slug": "",
+        "scenes": 0,
+        "sceneDurationSeconds": 0,
+        "format": {
+          "width": 1080,
+          "height": 1920,
+          "fps": 30,
+          "aspect": "9:16"
+        },
+        "audioPath": null,
+        "audioExists": false,
+        "thumbnailPath": null,
+        "thumbnailExists": false,
+        "outputPath": "Videos/Dinocho_Show_TV_Dia_a_Dia/04_render/video.mp4",
+        "outputExists": false,
+        "renderFiles": 0,
+        "shortFiles": 0,
+        "images": 0,
+        "subtitles": 0
+      }
+    },
+    {
+      "project": "Videos/Dinocho_Tiene_Miedo_a_la_Oscuridad",
+      "configPath": "Videos/Dinocho_Tiene_Miedo_a_la_Oscuridad/video.config.json",
+      "status": "ok",
+      "errors": [],
+      "warnings": [],
+      "suggestions": [],
+      "summary": {
+        "project": "Videos/Dinocho_Tiene_Miedo_a_la_Oscuridad",
+        "configPath": "Videos/Dinocho_Tiene_Miedo_a_la_Oscuridad/video.config.json",
+        "title": "Dinocho Tiene Miedo a la Oscuridad | Cancion Infantil para Dormir",
+        "slug": "dinocho-miedo-oscuridad",
+        "scenes": 28,
+        "sceneDurationSeconds": 305,
+        "format": {
+          "width": 1920,
+          "height": 1080,
+          "fps": 30,
+          "aspect": "16:9"
+        },
+        "audioPath": "Videos/Dinocho_Tiene_Miedo_a_la_Oscuridad/03_assets/audio/Dinocho Luz Sombra.mp3",
+        "audioExists": true,
+        "thumbnailPath": "Videos/Dinocho_Tiene_Miedo_a_la_Oscuridad/03_assets/miniaturas/miniatura_miedo_oscuridad.png",
+        "thumbnailExists": true,
+        "outputPath": "Videos/Dinocho_Tiene_Miedo_a_la_Oscuridad/04_render/dinocho_miedo_oscuridad_canvas_efectos.mp4",
+        "outputExists": true,
+        "renderFiles": 6,
+        "shortFiles": 2,
+        "images": 29,
+        "subtitles": 0
+      }
+    },
+    {
+      "project": "Videos/Dinocho_Va_a_la_Escuela",
+      "configPath": "Videos/Dinocho_Va_a_la_Escuela/video.config.json",
+      "status": "ok",
+      "errors": [],
+      "warnings": [],
+      "suggestions": [],
+      "summary": {
+        "project": "Videos/Dinocho_Va_a_la_Escuela",
+        "configPath": "Videos/Dinocho_Va_a_la_Escuela/video.config.json",
+        "title": "Dinocho Va a la Escuela | Canción Infantil para el Primer Día de Escuela",
+        "slug": "dinocho-va-a-la-escuela",
+        "scenes": 28,
+        "sceneDurationSeconds": 140,
+        "format": {
+          "width": 1920,
+          "height": 1080,
+          "fps": 30,
+          "aspect": "16:9"
+        },
+        "audioPath": "Videos/Dinocho_Va_a_la_Escuela/03_assets/audio/dinocho_va_a_la_escuela.mp3",
+        "audioExists": true,
+        "thumbnailPath": "Videos/Dinocho_Va_a_la_Escuela/03_assets/miniaturas/miniatura_escuela.png",
+        "thumbnailExists": true,
+        "outputPath": "Videos/Dinocho_Va_a_la_Escuela/04_render/dinocho_va_a_la_escuela_final_con_outro.mp4",
+        "outputExists": true,
+        "renderFiles": 2,
+        "shortFiles": 0,
+        "images": 30,
+        "subtitles": 1
+      }
+    },
+    {
+      "project": "Videos/Dinocho_Va_al_Jardin",
+      "configPath": "Videos/Dinocho_Va_al_Jardin/video.config.json",
+      "status": "warning",
+      "errors": [],
+      "warnings": [
+        "No encontre audio configurado ni archivo de audio en audioDir."
+      ],
+      "suggestions": [
+        "Crear 05_shorts/ si el video largo tendra derivados."
+      ],
+      "summary": {
+        "project": "Videos/Dinocho_Va_al_Jardin",
+        "configPath": "Videos/Dinocho_Va_al_Jardin/video.config.json",
+        "title": "Dinocho Va al Jardin | Cancion Infantil para la Adaptacion Escolar",
+        "slug": "dinocho-va-al-jardin",
+        "scenes": 12,
+        "sceneDurationSeconds": 127,
+        "format": {
+          "width": 1920,
+          "height": 1080,
+          "fps": 30,
+          "aspect": "16:9"
+        },
+        "audioPath": null,
+        "audioExists": false,
+        "thumbnailPath": "Videos/Dinocho_Va_al_Jardin/03_assets/miniaturas/miniatura_jardin.png",
+        "thumbnailExists": true,
+        "outputPath": "Videos/Dinocho_Va_al_Jardin/04_render/dinocho_va_al_jardin.mp4",
+        "outputExists": true,
+        "renderFiles": 1,
+        "shortFiles": 0,
+        "images": 13,
+        "subtitles": 0
+      }
+    },
+    {
+      "project": "Videos/Dinocho_Viaja_por_el_Mundo",
+      "configPath": "Videos/Dinocho_Viaja_por_el_Mundo/video.config.json",
+      "status": "warning",
+      "errors": [],
+      "warnings": [
+        "Falta description.",
+        "Tags insuficientes o ausentes."
+      ],
+      "suggestions": [
+        "Definir privacyStatus explicitamente."
+      ],
+      "summary": {
+        "project": "Videos/Dinocho_Viaja_por_el_Mundo",
+        "configPath": "Videos/Dinocho_Viaja_por_el_Mundo/video.config.json",
+        "title": "Dinocho viaja por el mundo | Cancion infantil de aventuras y maravillas",
+        "slug": "dinocho-viaja-por-el-mundo",
+        "scenes": 22,
+        "sceneDurationSeconds": 165.96,
+        "format": {
+          "width": 1920,
+          "height": 1080,
+          "fps": 30,
+          "aspect": "16:9"
+        },
+        "audioPath": "Videos/Dinocho_Viaja_por_el_Mundo/04_audio/dinocho_viaja_por_el_mundo_suno_original.mp3",
+        "audioExists": true,
+        "thumbnailPath": "Videos/Dinocho_Viaja_por_el_Mundo/03_assets/miniaturas/miniatura_dinocho_viaja_por_el_mundo.png",
+        "thumbnailExists": true,
+        "outputPath": "Videos/Dinocho_Viaja_por_el_Mundo/04_render/dinocho_viaja_por_el_mundo.mp4",
+        "outputExists": true,
+        "renderFiles": 2,
+        "shortFiles": 0,
+        "images": 23,
+        "subtitles": 1
+      }
+    },
+    {
+      "project": "Videos/Dinocho_Viaja_por_el_Mundo_HD_Prueba",
+      "configPath": "Videos/Dinocho_Viaja_por_el_Mundo_HD_Prueba/video.config.json",
+      "status": "warning",
+      "errors": [],
+      "warnings": [
+        "Falta description.",
+        "Tags insuficientes o ausentes.",
+        "Falta thumbnail.",
+        "Falta categoryId."
+      ],
+      "suggestions": [
+        "Definir privacyStatus explicitamente.",
+        "Crear 05_shorts/ si el video largo tendra derivados."
+      ],
+      "summary": {
+        "project": "Videos/Dinocho_Viaja_por_el_Mundo_HD_Prueba",
+        "configPath": "Videos/Dinocho_Viaja_por_el_Mundo_HD_Prueba/video.config.json",
+        "title": "Dinocho viaja por el mundo | Prueba fondos HD",
+        "slug": "dinocho-viaja-por-el-mundo-hd-prueba",
+        "scenes": 22,
+        "sceneDurationSeconds": 165.96,
+        "format": {
+          "width": 1920,
+          "height": 1080,
+          "fps": 30,
+          "aspect": "16:9"
+        },
+        "audioPath": "Videos/Dinocho_Viaja_por_el_Mundo/04_audio/dinocho_viaja_por_el_mundo_suno_original.mp3",
+        "audioExists": true,
+        "thumbnailPath": null,
+        "thumbnailExists": false,
+        "outputPath": "Videos/Dinocho_Viaja_por_el_Mundo_HD_Prueba/04_render/dinocho_viaja_por_el_mundo_hd_prueba.mp4",
+        "outputExists": true,
+        "renderFiles": 3,
+        "shortFiles": 0,
+        "images": 34,
+        "subtitles": 0
+      }
+    },
+    {
+      "project": "Videos/Dinocho_Visita_a_sus_Abuelos",
+      "configPath": "Videos/Dinocho_Visita_a_sus_Abuelos/video.config.json",
+      "status": "ok",
+      "errors": [],
+      "warnings": [],
+      "suggestions": [],
+      "summary": {
+        "project": "Videos/Dinocho_Visita_a_sus_Abuelos",
+        "configPath": "Videos/Dinocho_Visita_a_sus_Abuelos/video.config.json",
+        "title": "Dinocho visita a sus abuelos | Canción infantil para la familia",
+        "slug": "dinocho-visita-a-sus-abuelos",
+        "scenes": 30,
+        "sceneDurationSeconds": 173.1,
+        "format": {
+          "width": 1920,
+          "height": 1080,
+          "fps": 30,
+          "aspect": "16:9"
+        },
+        "audioPath": "Videos/Dinocho_Visita_a_sus_Abuelos/03_assets/audio/dinocho_visita_a_sus_abuelos.mp3",
+        "audioExists": true,
+        "thumbnailPath": "Videos/Dinocho_Visita_a_sus_Abuelos/03_assets/miniaturas/miniatura_dinocho_visita_abuelos.jpg",
+        "thumbnailExists": true,
+        "outputPath": "Videos/Dinocho_Visita_a_sus_Abuelos/04_render/dinocho_visita_a_sus_abuelos_final_con_outro.mp4",
+        "outputExists": true,
+        "renderFiles": 2,
+        "shortFiles": 0,
+        "images": 32,
+        "subtitles": 0
+      }
+    },
+    {
+      "project": "Videos/Dinocho_y_las_Banderas_del_Mundo",
+      "configPath": "Videos/Dinocho_y_las_Banderas_del_Mundo/video.config.json",
+      "status": "ok",
+      "errors": [],
+      "warnings": [],
+      "suggestions": [],
+      "summary": {
+        "project": "Videos/Dinocho_y_las_Banderas_del_Mundo",
+        "configPath": "Videos/Dinocho_y_las_Banderas_del_Mundo/video.config.json",
+        "title": "Dinocho y las Banderas del Mundo | Canción Infantil Cultural para Niños",
+        "slug": "dinocho-y-las-banderas-del-mundo",
+        "scenes": 31,
+        "sceneDurationSeconds": 228.96,
+        "format": {
+          "width": 1920,
+          "height": 1080,
+          "fps": 30,
+          "aspect": "16:9"
+        },
+        "audioPath": "Videos/Dinocho_y_las_Banderas_del_Mundo/03_assets/audio/dinocho_banderas_pedagogica_suno_v1.mp3",
+        "audioExists": true,
+        "thumbnailPath": "Videos/Dinocho_y_las_Banderas_del_Mundo/03_assets/miniaturas/miniatura_dinocho_banderas_del_mundo.jpg",
+        "thumbnailExists": true,
+        "outputPath": "Videos/Dinocho_y_las_Banderas_del_Mundo/04_render/dinocho_y_las_banderas_del_mundo_final_con_outro.mp4",
+        "outputExists": true,
+        "renderFiles": 2,
+        "shortFiles": 0,
+        "images": 104,
+        "subtitles": 2
+      }
+    }
+  ]
+}

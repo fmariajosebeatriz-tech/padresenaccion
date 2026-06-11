@@ -1,0 +1,1337 @@
+{
+  "project": "Videos/Dinocho_Va_a_la_Escuela",
+  "metadataPath": "Videos\\Dinocho_Va_a_la_Escuela\\03_assets\\image_scene_metadata.json",
+  "intervalsPath": "Videos\\Dinocho_Va_a_la_Escuela\\01_documentos\\audio_analysis_local\\letra_por_intervalos.json",
+  "generatedAt": "2026-06-01T10:50:08.676Z",
+  "matches": [
+    {
+      "start": 0,
+      "end": 5,
+      "time": "00:00-00:05",
+      "transcript": "",
+      "context": "[Música]",
+      "matches": []
+    },
+    {
+      "start": 5,
+      "end": 10,
+      "time": "00:05-00:10",
+      "transcript": "Hoy mi mochila se hacha, me",
+      "context": "[Música] / Hoy mi mochila se hacha, me dice a partir de los que eran caminadas.",
+      "matches": [
+        {
+          "id": "01_mochila_se_mueve",
+          "path": "03_assets/imagenes/01_mochila_se_mueve.png",
+          "score": 10,
+          "reasons": [
+            "mochila"
+          ],
+          "sceneDescription": "Mochila alegre se mueve como si hiciera cha cha cha.",
+          "narrativeMoment": "Escena 01 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "26_mochila_corazon_contento",
+          "path": "03_assets/imagenes/26_mochila_corazon_contento.png",
+          "score": 6,
+          "reasons": [
+            "mochila"
+          ],
+          "sceneDescription": "Dinocho muestra mochila lista y coraz?n contento.",
+          "narrativeMoment": "Escena 26 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "14_luz_chiquita",
+          "path": "03_assets/imagenes/14_luz_chiquita.png",
+          "score": 3,
+          "reasons": [
+            "mochila"
+          ],
+          "sceneDescription": "Una luz chiquita acompa?a a Dinocho junto a su mochila.",
+          "narrativeMoment": "Escena 14 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "02_zapatitos_caminar",
+          "path": "03_assets/imagenes/02_zapatitos_caminar.png",
+          "score": 1,
+          "reasons": [
+            "mochila"
+          ],
+          "sceneDescription": "Dinocho mira sus zapatitos listos para caminar.",
+          "narrativeMoment": "Escena 02 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "03_escuela_esperando",
+          "path": "03_assets/imagenes/03_escuela_esperando.png",
+          "score": 1,
+          "reasons": [
+            "mochila"
+          ],
+          "sceneDescription": "La escuela colorida espera a Dinocho desde el camino.",
+          "narrativeMoment": "Escena 03 sincronizada cada 5 segundos con la canci?n."
+        }
+      ]
+    },
+    {
+      "start": 10,
+      "end": 15,
+      "time": "00:10-00:15",
+      "transcript": "dice a partir de los que eran caminadas. Hay una escuela esperando, ¿me?",
+      "context": "Hoy mi mochila se hacha, me dice a partir de los que eran caminadas. / Hay una escuela esperando, ¿me?",
+      "matches": [
+        {
+          "id": "03_escuela_esperando",
+          "path": "03_assets/imagenes/03_escuela_esperando.png",
+          "score": 11,
+          "reasons": [
+            "escuela",
+            "mochila"
+          ],
+          "sceneDescription": "La escuela colorida espera a Dinocho desde el camino.",
+          "narrativeMoment": "Escena 03 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "01_mochila_se_mueve",
+          "path": "03_assets/imagenes/01_mochila_se_mueve.png",
+          "score": 10,
+          "reasons": [
+            "mochila"
+          ],
+          "sceneDescription": "Mochila alegre se mueve como si hiciera cha cha cha.",
+          "narrativeMoment": "Escena 01 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "09_puerta_pasito",
+          "path": "03_assets/imagenes/09_puerta_pasito.png",
+          "score": 7,
+          "reasons": [
+            "escuela",
+            "mochila"
+          ],
+          "sceneDescription": "Dinocho da un pasito hacia la puerta de la escuela.",
+          "narrativeMoment": "Escena 09 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "25_escuela_grande_yo_tambien",
+          "path": "03_assets/imagenes/25_escuela_grande_yo_tambien.png",
+          "score": 7,
+          "reasons": [
+            "escuela",
+            "mochila"
+          ],
+          "sceneDescription": "Dinocho mira la escuela grande y se siente capaz.",
+          "narrativeMoment": "Escena 25 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "26_mochila_corazon_contento",
+          "path": "03_assets/imagenes/26_mochila_corazon_contento.png",
+          "score": 7,
+          "reasons": [
+            "escuela",
+            "mochila"
+          ],
+          "sceneDescription": "Dinocho muestra mochila lista y coraz?n contento.",
+          "narrativeMoment": "Escena 26 sincronizada cada 5 segundos con la canci?n."
+        }
+      ]
+    },
+    {
+      "start": 15,
+      "end": 20,
+      "time": "00:15-00:20",
+      "transcript": "Con mi color es para aprender. Yo tengo cosquillas en la panza así.",
+      "context": "Con mi color es para aprender. / Yo tengo cosquillas en la panza así.",
+      "matches": [
+        {
+          "id": "05_cosquillas_panza",
+          "path": "03_assets/imagenes/05_cosquillas_panza.png",
+          "score": 18,
+          "reasons": [
+            "cosquillas",
+            "panza"
+          ],
+          "sceneDescription": "Dinocho siente cosquillas suaves en la panza.",
+          "narrativeMoment": "Escena 05 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "04_colores_para_aprender",
+          "path": "03_assets/imagenes/04_colores_para_aprender.png",
+          "score": 9,
+          "reasons": [
+            "aprender"
+          ],
+          "sceneDescription": "Dinocho descubre colores y materiales para aprender.",
+          "narrativeMoment": "Escena 04 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "21_aprender_jugando_brilla",
+          "path": "03_assets/imagenes/21_aprender_jugando_brilla.png",
+          "score": 3,
+          "reasons": [
+            "aprender"
+          ],
+          "sceneDescription": "Dinocho brilla aprendiendo jugando.",
+          "narrativeMoment": "Escena 21 sincronizada cada 5 segundos con la canci?n."
+        }
+      ]
+    },
+    {
+      "start": 20,
+      "end": 25,
+      "time": "00:20-00:25",
+      "transcript": "Un poquito de nervios, y no hasta aquí con mi mano en el corazón. Espero que os",
+      "context": "Un poquito de nervios, y no hasta aquí con mi mano en el corazón. / Espero que os haya gustado y cantar esta canción",
+      "matches": [
+        {
+          "id": "06_nervios_suaves",
+          "path": "03_assets/imagenes/06_nervios_suaves.png",
+          "score": 10,
+          "reasons": [
+            "nervios"
+          ],
+          "sceneDescription": "Dinocho reconoce nervios suaves antes de entrar.",
+          "narrativeMoment": "Escena 06 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "07_mano_corazon",
+          "path": "03_assets/imagenes/07_mano_corazon.png",
+          "score": 10,
+          "reasons": [
+            "nervios",
+            "mano"
+          ],
+          "sceneDescription": "Dinocho pone su mano en el coraz?n.",
+          "narrativeMoment": "Escena 07 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "28_amigos_cantar_seguir",
+          "path": "03_assets/imagenes/28_amigos_cantar_seguir.png",
+          "score": 3,
+          "reasons": [
+            "cantar"
+          ],
+          "sceneDescription": "Dinocho canta con amigos y se despide feliz.",
+          "narrativeMoment": "Escena 28 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "11_pido_ayuda",
+          "path": "03_assets/imagenes/11_pido_ayuda.png",
+          "score": 2,
+          "reasons": [
+            "mano"
+          ],
+          "sceneDescription": "Dinocho levanta la mano para pedir ayuda.",
+          "narrativeMoment": "Escena 11 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "24_extrano_respiro",
+          "path": "03_assets/imagenes/24_extrano_respiro.png",
+          "score": 2,
+          "reasons": [
+            "poquito"
+          ],
+          "sceneDescription": "Dinocho extra?a un poquito y respira lento.",
+          "narrativeMoment": "Escena 24 sincronizada cada 5 segundos con la canci?n."
+        }
+      ]
+    },
+    {
+      "start": 25,
+      "end": 30,
+      "time": "00:25-00:30",
+      "transcript": "haya gustado y cantar esta canción Voy a la escuela, voy a jugar, así",
+      "context": "Espero que os haya gustado y cantar esta canción / Voy a la escuela, voy a jugar, así tu al pastinto, voy a entrar",
+      "matches": [
+        {
+          "id": "09_puerta_pasito",
+          "path": "03_assets/imagenes/09_puerta_pasito.png",
+          "score": 20,
+          "reasons": [
+            "voy",
+            "escuela",
+            "entrar",
+            "voy a la escuela"
+          ],
+          "sceneDescription": "Dinocho da un pasito hacia la puerta de la escuela.",
+          "narrativeMoment": "Escena 09 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "10_aula_jugar",
+          "path": "03_assets/imagenes/10_aula_jugar.png",
+          "score": 12,
+          "reasons": [
+            "voy",
+            "jugar",
+            "voy a jugar"
+          ],
+          "sceneDescription": "Dinocho entra al aula luminosa listo para jugar.",
+          "narrativeMoment": "Escena 10 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "03_escuela_esperando",
+          "path": "03_assets/imagenes/03_escuela_esperando.png",
+          "score": 10,
+          "reasons": [
+            "escuela"
+          ],
+          "sceneDescription": "La escuela colorida espera a Dinocho desde el camino.",
+          "narrativeMoment": "Escena 03 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "28_amigos_cantar_seguir",
+          "path": "03_assets/imagenes/28_amigos_cantar_seguir.png",
+          "score": 10,
+          "reasons": [
+            "cantar",
+            "voy",
+            "escuela"
+          ],
+          "sceneDescription": "Dinocho canta con amigos y se despide feliz.",
+          "narrativeMoment": "Escena 28 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "25_escuela_grande_yo_tambien",
+          "path": "03_assets/imagenes/25_escuela_grande_yo_tambien.png",
+          "score": 6,
+          "reasons": [
+            "escuela"
+          ],
+          "sceneDescription": "Dinocho mira la escuela grande y se siente capaz.",
+          "narrativeMoment": "Escena 25 sincronizada cada 5 segundos con la canci?n."
+        }
+      ]
+    },
+    {
+      "start": 30,
+      "end": 35,
+      "time": "00:30-00:35",
+      "transcript": "tu al pastinto, voy a entrar Si algo me cuesta puedo pedir, un",
+      "context": "Voy a la escuela, voy a jugar, así tu al pastinto, voy a entrar / Si algo me cuesta puedo pedir, un ayudidad para seguir, voy a la escuela",
+      "matches": [
+        {
+          "id": "09_puerta_pasito",
+          "path": "03_assets/imagenes/09_puerta_pasito.png",
+          "score": 20,
+          "reasons": [
+            "voy",
+            "entrar",
+            "escuela",
+            "voy a la escuela"
+          ],
+          "sceneDescription": "Dinocho da un pasito hacia la puerta de la escuela.",
+          "narrativeMoment": "Escena 09 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "11_pido_ayuda",
+          "path": "03_assets/imagenes/11_pido_ayuda.png",
+          "score": 16,
+          "reasons": [
+            "cuesta",
+            "pedir"
+          ],
+          "sceneDescription": "Dinocho levanta la mano para pedir ayuda.",
+          "narrativeMoment": "Escena 11 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "10_aula_jugar",
+          "path": "03_assets/imagenes/10_aula_jugar.png",
+          "score": 12,
+          "reasons": [
+            "voy",
+            "jugar",
+            "voy a jugar"
+          ],
+          "sceneDescription": "Dinocho entra al aula luminosa listo para jugar.",
+          "narrativeMoment": "Escena 10 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "03_escuela_esperando",
+          "path": "03_assets/imagenes/03_escuela_esperando.png",
+          "score": 10,
+          "reasons": [
+            "escuela"
+          ],
+          "sceneDescription": "La escuela colorida espera a Dinocho desde el camino.",
+          "narrativeMoment": "Escena 03 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "28_amigos_cantar_seguir",
+          "path": "03_assets/imagenes/28_amigos_cantar_seguir.png",
+          "score": 10,
+          "reasons": [
+            "voy",
+            "escuela",
+            "seguir"
+          ],
+          "sceneDescription": "Dinocho canta con amigos y se despide feliz.",
+          "narrativeMoment": "Escena 28 sincronizada cada 5 segundos con la canci?n."
+        }
+      ]
+    },
+    {
+      "start": 35,
+      "end": 40,
+      "time": "00:35-00:40",
+      "transcript": "ayudidad para seguir, voy a la escuela Que funciona, prendo con risa",
+      "context": "Si algo me cuesta puedo pedir, un ayudidad para seguir, voy a la escuela / Que funciona, prendo con risa y con canción",
+      "matches": [
+        {
+          "id": "11_pido_ayuda",
+          "path": "03_assets/imagenes/11_pido_ayuda.png",
+          "score": 16,
+          "reasons": [
+            "cuesta",
+            "pedir"
+          ],
+          "sceneDescription": "Dinocho levanta la mano para pedir ayuda.",
+          "narrativeMoment": "Escena 11 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "09_puerta_pasito",
+          "path": "03_assets/imagenes/09_puerta_pasito.png",
+          "score": 13,
+          "reasons": [
+            "voy",
+            "escuela",
+            "voy a la escuela"
+          ],
+          "sceneDescription": "Dinocho da un pasito hacia la puerta de la escuela.",
+          "narrativeMoment": "Escena 09 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "03_escuela_esperando",
+          "path": "03_assets/imagenes/03_escuela_esperando.png",
+          "score": 10,
+          "reasons": [
+            "escuela"
+          ],
+          "sceneDescription": "La escuela colorida espera a Dinocho desde el camino.",
+          "narrativeMoment": "Escena 03 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "28_amigos_cantar_seguir",
+          "path": "03_assets/imagenes/28_amigos_cantar_seguir.png",
+          "score": 10,
+          "reasons": [
+            "seguir",
+            "voy",
+            "escuela"
+          ],
+          "sceneDescription": "Dinocho canta con amigos y se despide feliz.",
+          "narrativeMoment": "Escena 28 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "13_risa_cancion",
+          "path": "03_assets/imagenes/13_risa_cancion.png",
+          "score": 9,
+          "reasons": [
+            "risa"
+          ],
+          "sceneDescription": "Dinocho aprende con risa y canci?n en ronda.",
+          "narrativeMoment": "Escena 13 sincronizada cada 5 segundos con la canci?n."
+        }
+      ]
+    },
+    {
+      "start": 40,
+      "end": 45,
+      "time": "00:40-00:45",
+      "transcript": "y con canción Con mi noche puedo intentar mi luz, te dan",
+      "context": "Que funciona, prendo con risa y con canción / Con mi noche puedo intentar mi luz, te dan me va a acompañar.",
+      "matches": [
+        {
+          "id": "13_risa_cancion",
+          "path": "03_assets/imagenes/13_risa_cancion.png",
+          "score": 9,
+          "reasons": [
+            "risa"
+          ],
+          "sceneDescription": "Dinocho aprende con risa y canci?n en ronda.",
+          "narrativeMoment": "Escena 13 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "19_no_me_sale",
+          "path": "03_assets/imagenes/19_no_me_sale.png",
+          "score": 7,
+          "reasons": [
+            "intentar"
+          ],
+          "sceneDescription": "A Dinocho una actividad no le sale al primer intento.",
+          "narrativeMoment": "Escena 19 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "14_luz_chiquita",
+          "path": "03_assets/imagenes/14_luz_chiquita.png",
+          "score": 5,
+          "reasons": [
+            "luz"
+          ],
+          "sceneDescription": "Una luz chiquita acompa?a a Dinocho junto a su mochila.",
+          "narrativeMoment": "Escena 14 sincronizada cada 5 segundos con la canci?n."
+        }
+      ]
+    },
+    {
+      "start": 45,
+      "end": 50,
+      "time": "00:45-00:50",
+      "transcript": "me va a acompañar.",
+      "context": "Con mi noche puedo intentar mi luz, te dan me va a acompañar.",
+      "matches": [
+        {
+          "id": "19_no_me_sale",
+          "path": "03_assets/imagenes/19_no_me_sale.png",
+          "score": 7,
+          "reasons": [
+            "intentar"
+          ],
+          "sceneDescription": "A Dinocho una actividad no le sale al primer intento.",
+          "narrativeMoment": "Escena 19 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "14_luz_chiquita",
+          "path": "03_assets/imagenes/14_luz_chiquita.png",
+          "score": 5,
+          "reasons": [
+            "luz"
+          ],
+          "sceneDescription": "Una luz chiquita acompa?a a Dinocho junto a su mochila.",
+          "narrativeMoment": "Escena 14 sincronizada cada 5 segundos con la canci?n."
+        }
+      ]
+    },
+    {
+      "start": 50,
+      "end": 55,
+      "time": "00:50-00:55",
+      "transcript": "",
+      "context": "",
+      "matches": []
+    },
+    {
+      "start": 55,
+      "end": 60,
+      "time": "00:55-01:00",
+      "transcript": "La maestra dice \"Hola, mi noche\". Yo respondo con objetos de asumbros.",
+      "context": "La maestra dice \"Hola, mi noche\". / Yo respondo con objetos de asumbros.",
+      "matches": [
+        {
+          "id": "15_maestra_hola",
+          "path": "03_assets/imagenes/15_maestra_hola.png",
+          "score": 16,
+          "reasons": [
+            "maestra",
+            "hola"
+          ],
+          "sceneDescription": "La maestra saluda a Dinocho con ternura.",
+          "narrativeMoment": "Escena 15 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "12_ayudita_maestra",
+          "path": "03_assets/imagenes/12_ayudita_maestra.png",
+          "score": 9,
+          "reasons": [
+            "maestra"
+          ],
+          "sceneDescription": "La maestra se acerca con una ayudita tranquila.",
+          "narrativeMoment": "Escena 12 sincronizada cada 5 segundos con la canci?n."
+        }
+      ]
+    },
+    {
+      "start": 60,
+      "end": 65,
+      "time": "01:00-01:05",
+      "transcript": "Hay el encuentro sin gran pizarro. Hay nuevos amigos en la canción. Sin",
+      "context": "Hay el encuentro sin gran pizarro. / Hay nuevos amigos en la canción. / Sin un mensaje, le digo mi ayuda. Hay un respeto en un tiempono con risco en canción.",
+      "matches": [
+        {
+          "id": "18_nuevos_amigos",
+          "path": "03_assets/imagenes/18_nuevos_amigos.png",
+          "score": 14,
+          "reasons": [
+            "nuevos",
+            "amigos",
+            "nuevos amigos"
+          ],
+          "sceneDescription": "Dinocho conoce nuevos amigos en la canci?n.",
+          "narrativeMoment": "Escena 18 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "28_amigos_cantar_seguir",
+          "path": "03_assets/imagenes/28_amigos_cantar_seguir.png",
+          "score": 5,
+          "reasons": [
+            "amigos"
+          ],
+          "sceneDescription": "Dinocho canta con amigos y se despide feliz.",
+          "narrativeMoment": "Escena 28 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "11_pido_ayuda",
+          "path": "03_assets/imagenes/11_pido_ayuda.png",
+          "score": 2,
+          "reasons": [
+            "ayuda"
+          ],
+          "sceneDescription": "Dinocho levanta la mano para pedir ayuda.",
+          "narrativeMoment": "Escena 11 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "23_comparto_bloques",
+          "path": "03_assets/imagenes/23_comparto_bloques.png",
+          "score": 2,
+          "reasons": [
+            "amigos"
+          ],
+          "sceneDescription": "Dinocho comparte bloques con sus amigos.",
+          "narrativeMoment": "Escena 23 sincronizada cada 5 segundos con la canci?n."
+        }
+      ]
+    },
+    {
+      "start": 65,
+      "end": 70,
+      "time": "01:05-01:10",
+      "transcript": "un mensaje, le digo",
+      "context": "Sin un mensaje, le digo mi ayuda. Hay un respeto en un tiempono con risco en canción.",
+      "matches": [
+        {
+          "id": "11_pido_ayuda",
+          "path": "03_assets/imagenes/11_pido_ayuda.png",
+          "score": 2,
+          "reasons": [
+            "ayuda"
+          ],
+          "sceneDescription": "Dinocho levanta la mano para pedir ayuda.",
+          "narrativeMoment": "Escena 11 sincronizada cada 5 segundos con la canci?n."
+        }
+      ]
+    },
+    {
+      "start": 70,
+      "end": 75,
+      "time": "01:10-01:15",
+      "transcript": "mi ayuda. Hay",
+      "context": "Sin un mensaje, le digo mi ayuda. Hay un respeto en un tiempono con risco en canción.",
+      "matches": [
+        {
+          "id": "11_pido_ayuda",
+          "path": "03_assets/imagenes/11_pido_ayuda.png",
+          "score": 2,
+          "reasons": [
+            "ayuda"
+          ],
+          "sceneDescription": "Dinocho levanta la mano para pedir ayuda.",
+          "narrativeMoment": "Escena 11 sincronizada cada 5 segundos con la canci?n."
+        }
+      ]
+    },
+    {
+      "start": 75,
+      "end": 80,
+      "time": "01:15-01:20",
+      "transcript": "un respeto en un",
+      "context": "Sin un mensaje, le digo mi ayuda. Hay un respeto en un tiempono con risco en canción.",
+      "matches": [
+        {
+          "id": "11_pido_ayuda",
+          "path": "03_assets/imagenes/11_pido_ayuda.png",
+          "score": 2,
+          "reasons": [
+            "ayuda"
+          ],
+          "sceneDescription": "Dinocho levanta la mano para pedir ayuda.",
+          "narrativeMoment": "Escena 11 sincronizada cada 5 segundos con la canci?n."
+        }
+      ]
+    },
+    {
+      "start": 80,
+      "end": 85,
+      "time": "01:20-01:25",
+      "transcript": "tiempono con risco",
+      "context": "Sin un mensaje, le digo mi ayuda. Hay un respeto en un tiempono con risco en canción.",
+      "matches": [
+        {
+          "id": "11_pido_ayuda",
+          "path": "03_assets/imagenes/11_pido_ayuda.png",
+          "score": 2,
+          "reasons": [
+            "ayuda"
+          ],
+          "sceneDescription": "Dinocho levanta la mano para pedir ayuda.",
+          "narrativeMoment": "Escena 11 sincronizada cada 5 segundos con la canci?n."
+        }
+      ]
+    },
+    {
+      "start": 85,
+      "end": 90,
+      "time": "01:25-01:30",
+      "transcript": "en canción. Con ti no puedo intentar miros,",
+      "context": "Sin un mensaje, le digo mi ayuda. Hay un respeto en un tiempono con risco en canción. / Con ti no puedo intentar miros, que también va a acompañar.",
+      "matches": [
+        {
+          "id": "19_no_me_sale",
+          "path": "03_assets/imagenes/19_no_me_sale.png",
+          "score": 7,
+          "reasons": [
+            "intentar"
+          ],
+          "sceneDescription": "A Dinocho una actividad no le sale al primer intento.",
+          "narrativeMoment": "Escena 19 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "11_pido_ayuda",
+          "path": "03_assets/imagenes/11_pido_ayuda.png",
+          "score": 2,
+          "reasons": [
+            "ayuda"
+          ],
+          "sceneDescription": "Dinocho levanta la mano para pedir ayuda.",
+          "narrativeMoment": "Escena 11 sincronizada cada 5 segundos con la canci?n."
+        }
+      ]
+    },
+    {
+      "start": 90,
+      "end": 95,
+      "time": "01:30-01:35",
+      "transcript": "que también va a acompañar. En el recreo, correo feliz con",
+      "context": "Con ti no puedo intentar miros, que también va a acompañar. / En el recreo, correo feliz con parte o bloque,",
+      "matches": [
+        {
+          "id": "22_recreo_corre_feliz",
+          "path": "03_assets/imagenes/22_recreo_corre_feliz.png",
+          "score": 14,
+          "reasons": [
+            "recreo",
+            "feliz"
+          ],
+          "sceneDescription": "Dinocho corre feliz en el recreo.",
+          "narrativeMoment": "Escena 22 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "19_no_me_sale",
+          "path": "03_assets/imagenes/19_no_me_sale.png",
+          "score": 7,
+          "reasons": [
+            "intentar"
+          ],
+          "sceneDescription": "A Dinocho una actividad no le sale al primer intento.",
+          "narrativeMoment": "Escena 19 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "27_salida_manana_vuelvo",
+          "path": "03_assets/imagenes/27_salida_manana_vuelvo.png",
+          "score": 2,
+          "reasons": [
+            "feliz"
+          ],
+          "sceneDescription": "Dinocho sale feliz y piensa que ma?ana vuelve.",
+          "narrativeMoment": "Escena 27 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "28_amigos_cantar_seguir",
+          "path": "03_assets/imagenes/28_amigos_cantar_seguir.png",
+          "score": 2,
+          "reasons": [
+            "feliz"
+          ],
+          "sceneDescription": "Dinocho canta con amigos y se despide feliz.",
+          "narrativeMoment": "Escena 28 sincronizada cada 5 segundos con la canci?n."
+        }
+      ]
+    },
+    {
+      "start": 95,
+      "end": 100,
+      "time": "01:35-01:40",
+      "transcript": "parte o bloque, que es cuanto hasta mil y extraño, poquito, sé que hacer",
+      "context": "En el recreo, correo feliz con parte o bloque, / que es cuanto hasta mil y extraño, poquito, / sé que hacer respiro, lento y vuelvo a aprender.",
+      "matches": [
+        {
+          "id": "22_recreo_corre_feliz",
+          "path": "03_assets/imagenes/22_recreo_corre_feliz.png",
+          "score": 14,
+          "reasons": [
+            "recreo",
+            "feliz"
+          ],
+          "sceneDescription": "Dinocho corre feliz en el recreo.",
+          "narrativeMoment": "Escena 22 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "24_extrano_respiro",
+          "path": "03_assets/imagenes/24_extrano_respiro.png",
+          "score": 14,
+          "reasons": [
+            "poquito",
+            "respiro",
+            "lento",
+            "respiro lento"
+          ],
+          "sceneDescription": "Dinocho extra?a un poquito y respira lento.",
+          "narrativeMoment": "Escena 24 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "04_colores_para_aprender",
+          "path": "03_assets/imagenes/04_colores_para_aprender.png",
+          "score": 9,
+          "reasons": [
+            "aprender"
+          ],
+          "sceneDescription": "Dinocho descubre colores y materiales para aprender.",
+          "narrativeMoment": "Escena 04 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "08_respiro_cancion",
+          "path": "03_assets/imagenes/08_respiro_cancion.png",
+          "score": 7,
+          "reasons": [
+            "respiro"
+          ],
+          "sceneDescription": "Dinocho respira suave y se anima con la canci?n.",
+          "narrativeMoment": "Escena 08 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "27_salida_manana_vuelvo",
+          "path": "03_assets/imagenes/27_salida_manana_vuelvo.png",
+          "score": 5,
+          "reasons": [
+            "feliz",
+            "vuelvo"
+          ],
+          "sceneDescription": "Dinocho sale feliz y piensa que ma?ana vuelve.",
+          "narrativeMoment": "Escena 27 sincronizada cada 5 segundos con la canci?n."
+        }
+      ]
+    },
+    {
+      "start": 100,
+      "end": 105,
+      "time": "01:40-01:45",
+      "transcript": "respiro, lento y vuelvo a aprender. La escuela es grande, yo también creo jugarlo, Y lo que me voy a hacer es que me voy a hacer un poco de de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer",
+      "context": "sé que hacer respiro, lento y vuelvo a aprender. / La escuela es grande, yo también creo jugarlo, Y lo que me voy a hacer es que me voy a hacer un poco de de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer",
+      "matches": [
+        {
+          "id": "24_extrano_respiro",
+          "path": "03_assets/imagenes/24_extrano_respiro.png",
+          "score": 12,
+          "reasons": [
+            "respiro",
+            "lento",
+            "respiro lento"
+          ],
+          "sceneDescription": "Dinocho extra?a un poquito y respira lento.",
+          "narrativeMoment": "Escena 24 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "25_escuela_grande_yo_tambien",
+          "path": "03_assets/imagenes/25_escuela_grande_yo_tambien.png",
+          "score": 11,
+          "reasons": [
+            "escuela",
+            "grande"
+          ],
+          "sceneDescription": "Dinocho mira la escuela grande y se siente capaz.",
+          "narrativeMoment": "Escena 25 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "03_escuela_esperando",
+          "path": "03_assets/imagenes/03_escuela_esperando.png",
+          "score": 10,
+          "reasons": [
+            "escuela"
+          ],
+          "sceneDescription": "La escuela colorida espera a Dinocho desde el camino.",
+          "narrativeMoment": "Escena 03 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "04_colores_para_aprender",
+          "path": "03_assets/imagenes/04_colores_para_aprender.png",
+          "score": 10,
+          "reasons": [
+            "aprender",
+            "escuela"
+          ],
+          "sceneDescription": "Dinocho descubre colores y materiales para aprender.",
+          "narrativeMoment": "Escena 04 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "09_puerta_pasito",
+          "path": "03_assets/imagenes/09_puerta_pasito.png",
+          "score": 9,
+          "reasons": [
+            "escuela",
+            "voy"
+          ],
+          "sceneDescription": "Dinocho da un pasito hacia la puerta de la escuela.",
+          "narrativeMoment": "Escena 09 sincronizada cada 5 segundos con la canci?n."
+        }
+      ]
+    },
+    {
+      "start": 105,
+      "end": 110,
+      "time": "01:45-01:50",
+      "transcript": "que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a",
+      "context": "que me voy a hacer un poco de que me voy a / hacer un poco de que me voy a hacer un poco de que me / me voy a hacer un poco de que me voy a hacer / un poco de que me voy a hacer un poco de que me voy a",
+      "matches": [
+        {
+          "id": "28_amigos_cantar_seguir",
+          "path": "03_assets/imagenes/28_amigos_cantar_seguir.png",
+          "score": 6,
+          "reasons": [
+            "voy"
+          ],
+          "sceneDescription": "Dinocho canta con amigos y se despide feliz.",
+          "narrativeMoment": "Escena 28 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "09_puerta_pasito",
+          "path": "03_assets/imagenes/09_puerta_pasito.png",
+          "score": 3,
+          "reasons": [
+            "voy"
+          ],
+          "sceneDescription": "Dinocho da un pasito hacia la puerta de la escuela.",
+          "narrativeMoment": "Escena 09 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "10_aula_jugar",
+          "path": "03_assets/imagenes/10_aula_jugar.png",
+          "score": 3,
+          "reasons": [
+            "voy"
+          ],
+          "sceneDescription": "Dinocho entra al aula luminosa listo para jugar.",
+          "narrativeMoment": "Escena 10 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "27_salida_manana_vuelvo",
+          "path": "03_assets/imagenes/27_salida_manana_vuelvo.png",
+          "score": 3,
+          "reasons": [
+            "voy"
+          ],
+          "sceneDescription": "Dinocho sale feliz y piensa que ma?ana vuelve.",
+          "narrativeMoment": "Escena 27 sincronizada cada 5 segundos con la canci?n."
+        }
+      ]
+    },
+    {
+      "start": 110,
+      "end": 115,
+      "time": "01:50-01:55",
+      "transcript": "hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a",
+      "context": "hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a / hacer un poco de que me voy a hacer un poco de que me voy a / hacer un poco de que me voy a hacer un poco de que me voy a / hacer un poco de que me voy a hacer un poco de que me voy a",
+      "matches": [
+        {
+          "id": "28_amigos_cantar_seguir",
+          "path": "03_assets/imagenes/28_amigos_cantar_seguir.png",
+          "score": 6,
+          "reasons": [
+            "voy"
+          ],
+          "sceneDescription": "Dinocho canta con amigos y se despide feliz.",
+          "narrativeMoment": "Escena 28 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "09_puerta_pasito",
+          "path": "03_assets/imagenes/09_puerta_pasito.png",
+          "score": 3,
+          "reasons": [
+            "voy"
+          ],
+          "sceneDescription": "Dinocho da un pasito hacia la puerta de la escuela.",
+          "narrativeMoment": "Escena 09 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "10_aula_jugar",
+          "path": "03_assets/imagenes/10_aula_jugar.png",
+          "score": 3,
+          "reasons": [
+            "voy"
+          ],
+          "sceneDescription": "Dinocho entra al aula luminosa listo para jugar.",
+          "narrativeMoment": "Escena 10 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "27_salida_manana_vuelvo",
+          "path": "03_assets/imagenes/27_salida_manana_vuelvo.png",
+          "score": 3,
+          "reasons": [
+            "voy"
+          ],
+          "sceneDescription": "Dinocho sale feliz y piensa que ma?ana vuelve.",
+          "narrativeMoment": "Escena 27 sincronizada cada 5 segundos con la canci?n."
+        }
+      ]
+    },
+    {
+      "start": 115,
+      "end": 120,
+      "time": "01:55-02:00",
+      "transcript": "hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a",
+      "context": "hacer un poco de que me voy a hacer un poco de que me voy a / hacer un poco de que me voy a hacer un poco de que me voy a / hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a",
+      "matches": [
+        {
+          "id": "28_amigos_cantar_seguir",
+          "path": "03_assets/imagenes/28_amigos_cantar_seguir.png",
+          "score": 6,
+          "reasons": [
+            "voy"
+          ],
+          "sceneDescription": "Dinocho canta con amigos y se despide feliz.",
+          "narrativeMoment": "Escena 28 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "09_puerta_pasito",
+          "path": "03_assets/imagenes/09_puerta_pasito.png",
+          "score": 3,
+          "reasons": [
+            "voy"
+          ],
+          "sceneDescription": "Dinocho da un pasito hacia la puerta de la escuela.",
+          "narrativeMoment": "Escena 09 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "10_aula_jugar",
+          "path": "03_assets/imagenes/10_aula_jugar.png",
+          "score": 3,
+          "reasons": [
+            "voy"
+          ],
+          "sceneDescription": "Dinocho entra al aula luminosa listo para jugar.",
+          "narrativeMoment": "Escena 10 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "27_salida_manana_vuelvo",
+          "path": "03_assets/imagenes/27_salida_manana_vuelvo.png",
+          "score": 3,
+          "reasons": [
+            "voy"
+          ],
+          "sceneDescription": "Dinocho sale feliz y piensa que ma?ana vuelve.",
+          "narrativeMoment": "Escena 27 sincronizada cada 5 segundos con la canci?n."
+        }
+      ]
+    },
+    {
+      "start": 120,
+      "end": 125,
+      "time": "02:00-02:05",
+      "transcript": "hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a",
+      "context": "hacer un poco de que me voy a hacer un poco de que me voy a / hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a / hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a cantar si algo me gusta puedo pedir y con mi noche voy a seguir! [Música]",
+      "matches": [
+        {
+          "id": "28_amigos_cantar_seguir",
+          "path": "03_assets/imagenes/28_amigos_cantar_seguir.png",
+          "score": 20,
+          "reasons": [
+            "voy",
+            "cantar",
+            "seguir",
+            "voy a cantar",
+            "voy a seguir"
+          ],
+          "sceneDescription": "Dinocho canta con amigos y se despide feliz.",
+          "narrativeMoment": "Escena 28 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "11_pido_ayuda",
+          "path": "03_assets/imagenes/11_pido_ayuda.png",
+          "score": 9,
+          "reasons": [
+            "pedir"
+          ],
+          "sceneDescription": "Dinocho levanta la mano para pedir ayuda.",
+          "narrativeMoment": "Escena 11 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "12_ayudita_maestra",
+          "path": "03_assets/imagenes/12_ayudita_maestra.png",
+          "score": 7,
+          "reasons": [
+            "seguir"
+          ],
+          "sceneDescription": "La maestra se acerca con una ayudita tranquila.",
+          "narrativeMoment": "Escena 12 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "09_puerta_pasito",
+          "path": "03_assets/imagenes/09_puerta_pasito.png",
+          "score": 3,
+          "reasons": [
+            "voy"
+          ],
+          "sceneDescription": "Dinocho da un pasito hacia la puerta de la escuela.",
+          "narrativeMoment": "Escena 09 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "10_aula_jugar",
+          "path": "03_assets/imagenes/10_aula_jugar.png",
+          "score": 3,
+          "reasons": [
+            "voy"
+          ],
+          "sceneDescription": "Dinocho entra al aula luminosa listo para jugar.",
+          "narrativeMoment": "Escena 10 sincronizada cada 5 segundos con la canci?n."
+        }
+      ]
+    },
+    {
+      "start": 125,
+      "end": 130,
+      "time": "02:05-02:10",
+      "transcript": "",
+      "context": "hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a cantar si algo me gusta puedo pedir y con mi noche voy a seguir! [Música]",
+      "matches": [
+        {
+          "id": "28_amigos_cantar_seguir",
+          "path": "03_assets/imagenes/28_amigos_cantar_seguir.png",
+          "score": 20,
+          "reasons": [
+            "voy",
+            "cantar",
+            "seguir",
+            "voy a cantar",
+            "voy a seguir"
+          ],
+          "sceneDescription": "Dinocho canta con amigos y se despide feliz.",
+          "narrativeMoment": "Escena 28 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "11_pido_ayuda",
+          "path": "03_assets/imagenes/11_pido_ayuda.png",
+          "score": 9,
+          "reasons": [
+            "pedir"
+          ],
+          "sceneDescription": "Dinocho levanta la mano para pedir ayuda.",
+          "narrativeMoment": "Escena 11 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "12_ayudita_maestra",
+          "path": "03_assets/imagenes/12_ayudita_maestra.png",
+          "score": 7,
+          "reasons": [
+            "seguir"
+          ],
+          "sceneDescription": "La maestra se acerca con una ayudita tranquila.",
+          "narrativeMoment": "Escena 12 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "09_puerta_pasito",
+          "path": "03_assets/imagenes/09_puerta_pasito.png",
+          "score": 3,
+          "reasons": [
+            "voy"
+          ],
+          "sceneDescription": "Dinocho da un pasito hacia la puerta de la escuela.",
+          "narrativeMoment": "Escena 09 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "10_aula_jugar",
+          "path": "03_assets/imagenes/10_aula_jugar.png",
+          "score": 3,
+          "reasons": [
+            "voy"
+          ],
+          "sceneDescription": "Dinocho entra al aula luminosa listo para jugar.",
+          "narrativeMoment": "Escena 10 sincronizada cada 5 segundos con la canci?n."
+        }
+      ]
+    },
+    {
+      "start": 130,
+      "end": 135,
+      "time": "02:10-02:15",
+      "transcript": "",
+      "context": "hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a cantar si algo me gusta puedo pedir y con mi noche voy a seguir! [Música]",
+      "matches": [
+        {
+          "id": "28_amigos_cantar_seguir",
+          "path": "03_assets/imagenes/28_amigos_cantar_seguir.png",
+          "score": 20,
+          "reasons": [
+            "voy",
+            "cantar",
+            "seguir",
+            "voy a cantar",
+            "voy a seguir"
+          ],
+          "sceneDescription": "Dinocho canta con amigos y se despide feliz.",
+          "narrativeMoment": "Escena 28 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "11_pido_ayuda",
+          "path": "03_assets/imagenes/11_pido_ayuda.png",
+          "score": 9,
+          "reasons": [
+            "pedir"
+          ],
+          "sceneDescription": "Dinocho levanta la mano para pedir ayuda.",
+          "narrativeMoment": "Escena 11 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "12_ayudita_maestra",
+          "path": "03_assets/imagenes/12_ayudita_maestra.png",
+          "score": 7,
+          "reasons": [
+            "seguir"
+          ],
+          "sceneDescription": "La maestra se acerca con una ayudita tranquila.",
+          "narrativeMoment": "Escena 12 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "09_puerta_pasito",
+          "path": "03_assets/imagenes/09_puerta_pasito.png",
+          "score": 3,
+          "reasons": [
+            "voy"
+          ],
+          "sceneDescription": "Dinocho da un pasito hacia la puerta de la escuela.",
+          "narrativeMoment": "Escena 09 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "10_aula_jugar",
+          "path": "03_assets/imagenes/10_aula_jugar.png",
+          "score": 3,
+          "reasons": [
+            "voy"
+          ],
+          "sceneDescription": "Dinocho entra al aula luminosa listo para jugar.",
+          "narrativeMoment": "Escena 10 sincronizada cada 5 segundos con la canci?n."
+        }
+      ]
+    },
+    {
+      "start": 135,
+      "end": 140,
+      "time": "02:15-02:20",
+      "transcript": "",
+      "context": "hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a cantar si algo me gusta puedo pedir y con mi noche voy a seguir! [Música]",
+      "matches": [
+        {
+          "id": "28_amigos_cantar_seguir",
+          "path": "03_assets/imagenes/28_amigos_cantar_seguir.png",
+          "score": 20,
+          "reasons": [
+            "voy",
+            "cantar",
+            "seguir",
+            "voy a cantar",
+            "voy a seguir"
+          ],
+          "sceneDescription": "Dinocho canta con amigos y se despide feliz.",
+          "narrativeMoment": "Escena 28 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "11_pido_ayuda",
+          "path": "03_assets/imagenes/11_pido_ayuda.png",
+          "score": 9,
+          "reasons": [
+            "pedir"
+          ],
+          "sceneDescription": "Dinocho levanta la mano para pedir ayuda.",
+          "narrativeMoment": "Escena 11 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "12_ayudita_maestra",
+          "path": "03_assets/imagenes/12_ayudita_maestra.png",
+          "score": 7,
+          "reasons": [
+            "seguir"
+          ],
+          "sceneDescription": "La maestra se acerca con una ayudita tranquila.",
+          "narrativeMoment": "Escena 12 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "09_puerta_pasito",
+          "path": "03_assets/imagenes/09_puerta_pasito.png",
+          "score": 3,
+          "reasons": [
+            "voy"
+          ],
+          "sceneDescription": "Dinocho da un pasito hacia la puerta de la escuela.",
+          "narrativeMoment": "Escena 09 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "10_aula_jugar",
+          "path": "03_assets/imagenes/10_aula_jugar.png",
+          "score": 3,
+          "reasons": [
+            "voy"
+          ],
+          "sceneDescription": "Dinocho entra al aula luminosa listo para jugar.",
+          "narrativeMoment": "Escena 10 sincronizada cada 5 segundos con la canci?n."
+        }
+      ]
+    },
+    {
+      "start": 140,
+      "end": 140.56,
+      "time": "02:20-02:20",
+      "transcript": "",
+      "context": "hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a hacer un poco de que me voy a cantar si algo me gusta puedo pedir y con mi noche voy a seguir! [Música]",
+      "matches": [
+        {
+          "id": "28_amigos_cantar_seguir",
+          "path": "03_assets/imagenes/28_amigos_cantar_seguir.png",
+          "score": 20,
+          "reasons": [
+            "voy",
+            "cantar",
+            "seguir",
+            "voy a cantar",
+            "voy a seguir"
+          ],
+          "sceneDescription": "Dinocho canta con amigos y se despide feliz.",
+          "narrativeMoment": "Escena 28 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "11_pido_ayuda",
+          "path": "03_assets/imagenes/11_pido_ayuda.png",
+          "score": 9,
+          "reasons": [
+            "pedir"
+          ],
+          "sceneDescription": "Dinocho levanta la mano para pedir ayuda.",
+          "narrativeMoment": "Escena 11 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "12_ayudita_maestra",
+          "path": "03_assets/imagenes/12_ayudita_maestra.png",
+          "score": 7,
+          "reasons": [
+            "seguir"
+          ],
+          "sceneDescription": "La maestra se acerca con una ayudita tranquila.",
+          "narrativeMoment": "Escena 12 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "09_puerta_pasito",
+          "path": "03_assets/imagenes/09_puerta_pasito.png",
+          "score": 3,
+          "reasons": [
+            "voy"
+          ],
+          "sceneDescription": "Dinocho da un pasito hacia la puerta de la escuela.",
+          "narrativeMoment": "Escena 09 sincronizada cada 5 segundos con la canci?n."
+        },
+        {
+          "id": "10_aula_jugar",
+          "path": "03_assets/imagenes/10_aula_jugar.png",
+          "score": 3,
+          "reasons": [
+            "voy"
+          ],
+          "sceneDescription": "Dinocho entra al aula luminosa listo para jugar.",
+          "narrativeMoment": "Escena 10 sincronizada cada 5 segundos con la canci?n."
+        }
+      ]
+    }
+  ]
+}

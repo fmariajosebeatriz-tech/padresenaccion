@@ -1,0 +1,44 @@
+{
+  "generatedAt": "2026-06-05T04:55:33.861Z",
+  "status": "ok",
+  "project": null,
+  "video": "Videos/Dinocho_Palabras_Magicas/05_shorts/render/short_02_gracias_palabra_magica.mp4",
+  "expected": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "aspect": "9:16"
+  },
+  "media": {
+    "durationSeconds": 17.816,
+    "duration": "0:18",
+    "size": "1.9 MB",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "hasAudio": true
+  },
+  "captures": [
+    "Videos/Dinocho_Palabras_Magicas/01_documentos/qa_shorts_palabras_magicas/short_02_gracias/captures/inicio_0002s.jpg",
+    "Videos/Dinocho_Palabras_Magicas/01_documentos/qa_shorts_palabras_magicas/short_02_gracias/captures/medio_0009s.jpg",
+    "Videos/Dinocho_Palabras_Magicas/01_documentos/qa_shorts_palabras_magicas/short_02_gracias/captures/cierre_0016s.jpg"
+  ],
+  "contactSheet": "Videos/Dinocho_Palabras_Magicas/01_documentos/qa_shorts_palabras_magicas/short_02_gracias/contact_sheet.jpg",
+  "silence": {
+    "count": 1,
+    "longestSeconds": 4.048,
+    "summary": "Silencios detectados: 1; mas largo 4.048s."
+  },
+  "black": {
+    "count": 0,
+    "longestSeconds": 0,
+    "summary": null
+  },
+  "errors": [],
+  "warnings": [],
+  "suggestions": [
+    "Silencios detectados: 1; mas largo 4.048s."
+  ]
+}

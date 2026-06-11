@@ -1,0 +1,42 @@
+{
+  "generatedAt": "2026-06-06T22:38:14.410Z",
+  "status": "ok",
+  "project": "Videos/Dinocho_y_las_Banderas_del_Mundo",
+  "video": "Videos/Dinocho_y_las_Banderas_del_Mundo/04_render/dinocho_y_las_banderas_del_mundo_final_con_outro.mp4",
+  "expected": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "aspect": "16:9"
+  },
+  "media": {
+    "durationSeconds": 234.454,
+    "duration": "3:54",
+    "size": "58.2 MB",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "hasAudio": true
+  },
+  "captures": [
+    "Videos/Dinocho_y_las_Banderas_del_Mundo/01_documentos/qa_render/captures/inicio_0002s.jpg",
+    "Videos/Dinocho_y_las_Banderas_del_Mundo/01_documentos/qa_render/captures/medio_0117s.jpg",
+    "Videos/Dinocho_y_las_Banderas_del_Mundo/01_documentos/qa_render/captures/cierre_0232s.jpg"
+  ],
+  "contactSheet": "Videos/Dinocho_y_las_Banderas_del_Mundo/01_documentos/qa_render/contact_sheet.jpg",
+  "silence": {
+    "count": 0,
+    "longestSeconds": 0,
+    "summary": null
+  },
+  "black": {
+    "count": 0,
+    "longestSeconds": 0,
+    "summary": null
+  },
+  "errors": [],
+  "warnings": [],
+  "suggestions": []
+}

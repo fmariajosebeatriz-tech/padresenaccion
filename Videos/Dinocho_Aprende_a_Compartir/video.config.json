@@ -1,0 +1,72 @@
+{
+  "slug": "dinocho-aprende-a-compartir",
+  "title": "Aprender a Compartir con Dinocho | Cancion Infantil de Turnos para Ninos",
+  "description": "Dinocho quiere jugar con su camion rojo, pero Numa tambien quiere un turno. En esta cancion infantil, Dinocho aprende a compartir juguetes, esperar con calma y descubrir que jugar juntos puede ser mas divertido.\n\nUna historia musical para ninos de preescolar y jardin, ideal para acompanar momentos reales: \"es mio\", turnos, frustracion, enojo y amistad.\n\nEn este video:\n- Aprender a compartir juguetes\n- Tu turno, mi turno\n- Respirar 1, 2, 3 para esperar\n- Manejar el enojo con calma\n- Jugar con amigos\n\nMomentos:\n00:00 Dinocho juega con su camion rojo\n00:22 Numa quiere jugar tambien\n00:45 Compartir cuesta un poquito\n01:08 Papa Dino ensena los turnos\n01:30 Respirar y esperar\n01:52 Tu turno, mi turno\n02:15 Jugar juntos es mejor\n\nSuscribite a Padres en Accion para mas canciones infantiles, educacion emocional y videos para ninos.\n\n#Dinocho #CancionesInfantiles #AprenderACompartir",
+  "tags": [
+    "canciones infantiles",
+    "cancion infantil",
+    "dinocho",
+    "dinocho aprende a compartir",
+    "aprender a compartir",
+    "aprender a compartir juguetes",
+    "compartir para ninos",
+    "compartir juguetes",
+    "turnos para ninos",
+    "tu turno mi turno",
+    "educacion emocional",
+    "educacion emocional infantil",
+    "videos para ninos",
+    "canciones educativas para ninos",
+    "jardin de infantes",
+    "preescolar",
+    "amistad infantil",
+    "manejo del enojo para ninos",
+    "respirar 1 2 3",
+    "camion rojo",
+    "padres en accion"
+  ],
+  "categoryId": "27",
+  "privacyStatus": "public",
+  "madeForKids": true,
+  "language": "es",
+  "thumbnail": "03_assets/miniaturas/miniatura_video_largo_aprender_a_compartir.jpg",
+  "audioDir": "03_assets/audio",
+  "output": "04_render/dinocho_aprende_a_compartir.mp4",
+  "format": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "videoCrf": 18,
+    "audioBitrate": "192k"
+  },
+  "motion": {
+    "enabled": true,
+    "zoom": 0.08,
+    "transitionDuration": 0.9,
+    "transitions": ["fade"],
+    "variants": ["zoomIn", "panRight", "zoomOut", "panLeft", "panDown", "panUp"]
+  },
+  "effects": {
+    "enabled": true,
+    "colorPop": true,
+    "sparkles": true,
+    "lightSweep": true,
+    "vignette": true,
+    "finale": true
+  },
+  "fitScenesToAudio": true,
+  "scenes": [
+    { "image": "03_assets/imagenes/01_portada_camion_rojo.png", "duration": 10, "note": "Dinocho feliz con su juguete." },
+    { "image": "03_assets/canvas/20_canvas_brum_brum.png", "duration": 4, "note": "Transicion musical del camion." },
+    { "image": "03_assets/imagenes/02_numa_quiere_turno.png", "duration": 16, "note": "Numa quiere participar." },
+    { "image": "03_assets/imagenes/03_me_cuesta_compartir.png", "duration": 18, "note": "Dinocho siente que compartir cuesta." },
+    { "image": "03_assets/canvas/21_canvas_es_mio.png", "duration": 4, "note": "Placa emocional: es mio." },
+    { "image": "03_assets/imagenes/04_papa_ayuda_turnos.png", "duration": 18, "note": "Papa Dino ayuda a nombrar la emocion." },
+    { "image": "03_assets/canvas/22_canvas_tu_turno_mi_turno.png", "duration": 4, "note": "Idea de turnos." },
+    { "image": "03_assets/canvas/23_canvas_respira_123.png", "duration": 4, "note": "Respiracion para esperar." },
+    { "image": "03_assets/imagenes/05_juegan_por_turnos.png", "duration": 18, "note": "Dinocho espera su turno." },
+    { "image": "03_assets/canvas/24_canvas_esperar_tambien_es_jugar.png", "duration": 4, "note": "Mensaje simple." },
+    { "image": "03_assets/imagenes/06_compartir_hace_grande_el_juego.png", "duration": 20, "note": "Final positivo compartiendo." },
+    { "image": "03_assets/canvas/25_canvas_compartir_da_alegria.png", "duration": 5, "note": "Cierre feliz." }
+  ]
+}

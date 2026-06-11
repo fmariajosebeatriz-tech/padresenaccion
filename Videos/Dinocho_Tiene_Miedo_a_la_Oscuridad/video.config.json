@@ -1,0 +1,210 @@
+{
+  "slug": "dinocho-miedo-oscuridad",
+  "title": "Dinocho Tiene Miedo a la Oscuridad | Cancion Infantil para Dormir",
+  "description": "Dinocho tiene miedo a la oscuridad, pero descubre que la noche puede ser tranquila y segura. En esta cancion infantil animada, los ninos aprenden a reconocer el miedo, respirar con calma y pedir ayuda cuando algo les preocupa.\n\nIdeal para la hora de dormir, rutinas nocturnas y familias que buscan canciones suaves para descansar.\n\nEn este video:\n- Cancion infantil para dormir\n- Educacion emocional para ninos\n- Respiracion tranquila: uno, dos, tres\n- Musica suave de buenas noches\n- Aventuras de Dinocho\n\nMensaje para familias: tener miedo esta bien. Con acompanamiento, calma y una pequena rutina de respiracion, la noche puede sentirse mas segura.\n\nSuscribite a Padres en Accion para mas canciones infantiles, videos educativos y contenido seguro para toda la familia.\n\n#CancionesInfantiles #CancionesParaDormir #Dinocho #BuenasNoches #MiedoALaOscuridad",
+  "tags": [
+    "canciones infantiles",
+    "miedo a la oscuridad",
+    "videos para ninos",
+    "dinocho",
+    "canciones para dormir",
+    "educacion emocional",
+    "dinosaurios para ninos",
+    "cancion infantil en espanol",
+    "musica infantil",
+    "buenas noches ninos",
+    "rutina para dormir",
+    "respiracion para ninos",
+    "miedo a la noche",
+    "canciones educativas",
+    "padres en accion"
+  ],
+  "categoryId": "1",
+  "privacyStatus": "private",
+  "madeForKids": true,
+  "language": "es",
+  "thumbnail": "03_assets/miniaturas/miniatura_miedo_oscuridad.png",
+  "audioDir": "03_assets/audio",
+  "audio": "03_assets/audio/Dinocho Luz Sombra.mp3",
+  "output": "04_render/dinocho_miedo_oscuridad_canvas_efectos.mp4",
+  "format": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "videoCrf": 18,
+    "audioBitrate": "192k"
+  },
+  "motion": {
+    "enabled": true,
+    "zoom": 0.08,
+    "transitionDuration": 0.9,
+    "transitions": [
+      "fade"
+    ],
+    "variants": [
+      "zoomIn",
+      "panRight",
+      "zoomOut",
+      "panLeft",
+      "panDown",
+      "panUp"
+    ]
+  },
+  "effects": {
+    "enabled": true,
+    "colorPop": true,
+    "contrast": 1.04,
+    "saturation": 1.1,
+    "brightness": 0.01,
+    "sparkles": true,
+    "lightSweep": true,
+    "lightSweepOpacity": 0.045,
+    "lightSweepSpeed": 160,
+    "vignette": true,
+    "finale": true,
+    "finaleDuration": 26
+  },
+  "fitScenesToAudio": true,
+  "scenes": [
+    {
+      "image": "03_assets/imagenes/01_portada.png",
+      "duration": 8,
+      "note": "Abrir con el conflicto. Dinocho esta preocupado."
+    },
+    {
+      "image": "03_assets/imagenes/11_teatro_de_noche.png",
+      "duration": 10,
+      "note": "Apertura teatral: la habitacion se presenta como escenario de la cancion."
+    },
+    {
+      "image": "03_assets/canvas/20_canvas_luna_saluda.png",
+      "duration": 3,
+      "note": "Transicion canvas con contexto de letra: la luna saluda."
+    },
+    {
+      "image": "03_assets/imagenes/02_cuarto_noche.png",
+      "duration": 12,
+      "note": "Mostrar el cuarto seguro y presentar el ambiente de dormir."
+    },
+    {
+      "image": "03_assets/imagenes/12_luna_saluda.png",
+      "duration": 14,
+      "note": "La luna saluda a Dinocho, pasando de miedo a curiosidad."
+    },
+    {
+      "image": "03_assets/imagenes/03_sombra_rara.png",
+      "duration": 14,
+      "note": "Aparece el miedo, sin sustos."
+    },
+    {
+      "image": "03_assets/canvas/21_canvas_sombras_luz.png",
+      "duration": 3,
+      "note": "Transicion canvas: sombras y luz."
+    },
+    {
+      "image": "03_assets/imagenes/13_sombra_titeres.png",
+      "duration": 14,
+      "note": "La sombra se vuelve un show de titeres seguro y jugueton."
+    },
+    {
+      "image": "03_assets/canvas/22_canvas_no_hay_monstruos.png",
+      "duration": 3,
+      "note": "Transicion canvas: no hay monstruos, solo juego."
+    },
+    {
+      "image": "03_assets/imagenes/04_papa_ayuda.png",
+      "duration": 15,
+      "note": "Papa Dino acompana y escucha."
+    },
+    {
+      "image": "03_assets/imagenes/14_papa_hace_sombras.png",
+      "duration": 15,
+      "note": "Papa Dino convierte la sombra en juego teatral con una lampara."
+    },
+    {
+      "image": "03_assets/imagenes/05_la_sombra_es_juguete.png",
+      "duration": 14,
+      "note": "La sombra se explica con objetos reales."
+    },
+    {
+      "image": "03_assets/imagenes/16_objetos_en_escena.png",
+      "duration": 14,
+      "note": "Los objetos que hacian la sombra aparecen como actores tomando protagonismo."
+    },
+    {
+      "image": "03_assets/imagenes/06_respira_valiente.png",
+      "duration": 18,
+      "note": "Parte repetible de respiracion."
+    },
+    {
+      "image": "03_assets/imagenes/15_respira_tres_estrellas.png",
+      "duration": 20,
+      "note": "Respiracion visual: tres estrellas ayudan al conteo uno, dos, tres."
+    },
+    {
+      "image": "03_assets/canvas/23_canvas_respira_1.png",
+      "duration": 3,
+      "note": "Transicion canvas de respiracion: uno."
+    },
+    {
+      "image": "03_assets/canvas/24_canvas_respira_2.png",
+      "duration": 3,
+      "note": "Transicion canvas de respiracion: dos."
+    },
+    {
+      "image": "03_assets/canvas/25_canvas_respira_3.png",
+      "duration": 3,
+      "note": "Transicion canvas de respiracion: tres."
+    },
+    {
+      "image": "03_assets/imagenes/07_luz_nocturna.png",
+      "duration": 14,
+      "note": "Refuerzo de calma y seguridad."
+    },
+    {
+      "image": "03_assets/imagenes/08_la_noche_es_amiga.png",
+      "duration": 16,
+      "note": "Transformar la oscuridad en algo bonito."
+    },
+    {
+      "image": "03_assets/imagenes/17_noche_orquesta.png",
+      "duration": 18,
+      "note": "La noche se vuelve orquesta magica de luciernagas y estrellas."
+    },
+    {
+      "image": "03_assets/canvas/26_canvas_luna_estrellitas.png",
+      "duration": 3,
+      "note": "Transicion canvas: luna y estrellitas."
+    },
+    {
+      "image": "03_assets/canvas/27_canvas_noche_amiga.png",
+      "duration": 3,
+      "note": "Transicion canvas: noche amiga, trae paz."
+    },
+    {
+      "image": "03_assets/imagenes/18_sueno_estrellado.png",
+      "duration": 18,
+      "note": "Dinocho entra en calma profunda con su estrella de peluche."
+    },
+    {
+      "image": "03_assets/canvas/28_canvas_duerme_dinocho.png",
+      "duration": 3,
+      "note": "Transicion canvas de cierre: duerme Dinocho."
+    },
+    {
+      "image": "03_assets/imagenes/09_duerme_tranquilo.png",
+      "duration": 16,
+      "note": "Cierre emocional del cuento."
+    },
+    {
+      "image": "03_assets/imagenes/10_final_manana.png",
+      "duration": 15,
+      "note": "Final positivo."
+    },
+    {
+      "image": "03_assets/imagenes/19_final_aplausos.png",
+      "duration": 13,
+      "note": "Final de show: Dinocho orgulloso, Papa Dino aplaude y el dia empieza."
+    }
+  ]
+}

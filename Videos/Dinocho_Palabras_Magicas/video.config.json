@@ -1,0 +1,265 @@
+{
+  "slug": "dinocho-palabras-magicas",
+  "title": "Dinocho y las Palabras Mágicas: Hola y Gracias | Canción Infantil",
+  "description": "Dinocho descubre dos palabras pequeñas que hacen brillar el día: hola y gracias.\n\nUna canción infantil alegre y suave para aprender buenos modales con ternura, juego y situaciones cotidianas de casa y jardín.\n\nEn este video:\n- Saludar con hola\n- Decir gracias\n- Cantar y repetir palabras amables con Dinocho\n\nSuscríbete a Padres en Acción para más canciones infantiles, cuentos y aventuras para crecer jugando.\n\n#Dinocho #CancionesInfantiles #PalabrasMagicas #HolaYGracias #BuenosModales #VideosParaNiños #PadresEnAccion",
+  "tags": [
+    "canciones infantiles",
+    "Dinocho",
+    "palabras mágicas",
+    "buenos modales para niños",
+    "hola y gracias",
+    "saludar para niños",
+    "decir gracias",
+    "educación emocional",
+    "rutinas para niños",
+    "videos para niños",
+    "Padres en Acción"
+  ],
+  "categoryId": "27",
+  "privacyStatus": "private",
+  "madeForKids": true,
+  "language": "es",
+  "youtube": {
+    "videoId": "PmqiarHqR-0",
+    "url": "https://www.youtube.com/watch?v=PmqiarHqR-0",
+    "uploadedAt": "2026-06-05T03:37:03Z",
+    "privacyStatus": "private",
+    "uploadStatus": "processed",
+    "processingStatus": "succeeded",
+    "playlist": {
+      "id": "PL1AzZqMQO9m5FMZrQAFZwUlcLgeW_8alP",
+      "title": "Solo Dinocho",
+      "url": "https://www.youtube.com/playlist?list=PL1AzZqMQO9m5FMZrQAFZwUlcLgeW_8alP",
+      "position": 7
+    }
+  },
+  "thumbnail": "03_assets/miniaturas/miniatura_dinocho_palabras_magicas.jpg",
+  "audio": "03_assets/audio/dinocho_palabras_magicas_nueva_cancion_dos_vueltas.m4a",
+  "audioDir": "03_assets/audio",
+  "imageMetadata": "03_assets/image_scene_metadata.json",
+  "output": "04_render/dinocho_palabras_magicas_calmado_hola_gracias.mp4",
+  "finalOutput": "04_render/dinocho_palabras_magicas_calmado_hola_gracias_final_con_outro.mp4",
+  "format": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "videoCrf": 18,
+    "audioBitrate": "192k"
+  },
+  "targetDuration": 139.56,
+  "fitScenesToAudio": true,
+  "productionStatus": {
+    "audio": "complete",
+    "images": "complete",
+    "thumbnail": "complete",
+    "render": "complete"
+  },
+  "motion": {
+    "enabled": true,
+    "zoom": 0.065,
+    "transitionDuration": 0.45,
+    "transitions": ["fade"],
+    "variants": ["zoomIn", "panRight", "zoomOut", "panLeft", "panDown", "panUp"]
+  },
+  "effects": {
+    "enabled": true,
+    "colorPop": true,
+    "sparkles": true,
+    "lightSweep": true,
+    "vignette": true,
+    "finale": true,
+    "contrast": 1.06,
+    "saturation": 1.16,
+    "brightness": 0.01,
+    "lightSweepOpacity": 0.055,
+    "lightSweepSpeed": 210,
+    "finaleDuration": 22
+  },
+  "channelOutro": {
+    "enabled": true,
+    "video": "Canal/01_branding/outro/outro_dinocho_heygen_aprobado_16x9_suscribete_estrellas_megusta.mp4",
+    "note": "Video largo 16:9: agregar despedida aprobada del canal al final."
+  },
+  "scenes": [
+    {
+      "image": "03_assets/imagenes_16x9/01_ojitos_despiertan.png",
+      "duration": 4.652,
+      "motion": "zoomIn",
+      "note": "Dinocho abre los ojitos."
+    },
+    {
+      "image": "03_assets/imagenes_16x9/02_sol_por_la_ventana.png",
+      "duration": 4.652,
+      "motion": "panRight",
+      "note": "Sale el sol por la ventana."
+    },
+    {
+      "image": "03_assets/imagenes_16x9/03_mueve_la_colita.png",
+      "duration": 4.652,
+      "motion": "panLeft",
+      "note": "Dinocho mueve la cola con alegría."
+    },
+    {
+      "image": "03_assets/imagenes_16x9/04_saltito_de_manana.png",
+      "duration": 4.652,
+      "motion": "zoomOut",
+      "note": "Dinocho da un saltito."
+    },
+    {
+      "image": "03_assets/imagenes_16x9/05_saludo_en_la_manana.png",
+      "duration": 4.652,
+      "motion": "panDown",
+      "note": "Dinocho saluda en la mañana."
+    },
+    {
+      "image": "03_assets/imagenes_16x9/06_palabra_chiquitita.png",
+      "duration": 4.652,
+      "motion": "panUp",
+      "note": "Una palabra chiquitita aparece como luz segura."
+    },
+    {
+      "image": "03_assets/imagenes_16x9/07_dia_brilla.png",
+      "duration": 4.652,
+      "motion": "zoomIn",
+      "note": "Una palabra amable hace brillar el día."
+    },
+    {
+      "image": "03_assets/imagenes_16x9/08_suavecito_al_hablar.png",
+      "duration": 4.652,
+      "motion": "panRight",
+      "note": "Dinocho habla suavecito."
+    },
+    {
+      "image": "03_assets/imagenes_16x9/09_todos_quieren_cantar.png",
+      "duration": 4.652,
+      "motion": "zoomOut",
+      "note": "Todos se suman a cantar."
+    },
+    {
+      "image": "03_assets/imagenes_16x9/10_hola_buen_dia.png",
+      "duration": 4.652,
+      "motion": "panLeft",
+      "note": "Hola, hola, buen día."
+    },
+    {
+      "image": "03_assets/imagenes_16x9/11_por_favor_y_gracias.png",
+      "duration": 4.652,
+      "motion": "panDown",
+      "note": "Por favor y gracias."
+    },
+    {
+      "image": "03_assets/imagenes_16x9/12_perdon_y_permiso.png",
+      "duration": 4.652,
+      "motion": "panUp",
+      "note": "Perdón y permiso."
+    },
+    {
+      "image": "03_assets/imagenes_16x9/13_hasta_luego_buenas_noches.png",
+      "duration": 4.652,
+      "motion": "zoomIn",
+      "note": "Hasta luego, buenas noches, magia."
+    },
+    {
+      "image": "03_assets/imagenes_16x9/14_coro_palabras_amables.png",
+      "duration": 4.652,
+      "motion": "panRight",
+      "note": "Coro repetible: hola, buen día, por favor y gracias."
+    },
+    {
+      "image": "03_assets/imagenes_16x9/15_palabras_magicas_final.png",
+      "duration": 4.652,
+      "motion": "zoomOut",
+      "note": "Dinocho canta contento: palabras mágicas."
+    },
+    {
+      "image": "03_assets/imagenes_16x9/16_ojitos_despiertan_reprise.png",
+      "duration": 4.652,
+      "motion": "zoomOut",
+      "note": "Segunda vuelta: Dinocho abre los ojitos."
+    },
+    {
+      "image": "03_assets/imagenes_16x9/17_sol_por_la_ventana_reprise.png",
+      "duration": 4.652,
+      "motion": "panLeft",
+      "note": "Segunda vuelta: sale el sol por la ventana."
+    },
+    {
+      "image": "03_assets/imagenes_16x9/18_mueve_la_colita_reprise.png",
+      "duration": 4.652,
+      "motion": "panRight",
+      "note": "Segunda vuelta: Dinocho mueve la cola."
+    },
+    {
+      "image": "03_assets/imagenes_16x9/19_saltito_de_manana_reprise.png",
+      "duration": 4.652,
+      "motion": "zoomIn",
+      "note": "Segunda vuelta: Dinocho da un saltito."
+    },
+    {
+      "image": "03_assets/imagenes_16x9/20_saludo_en_la_manana_reprise.png",
+      "duration": 4.652,
+      "motion": "panUp",
+      "note": "Segunda vuelta: Dinocho saluda."
+    },
+    {
+      "image": "03_assets/imagenes_16x9/21_palabra_chiquitita_reprise.png",
+      "duration": 4.652,
+      "motion": "panDown",
+      "note": "Segunda vuelta: palabra chiquitita."
+    },
+    {
+      "image": "03_assets/imagenes_16x9/22_dia_brilla_reprise.png",
+      "duration": 4.652,
+      "motion": "zoomOut",
+      "note": "Segunda vuelta: el día brilla."
+    },
+    {
+      "image": "03_assets/imagenes_16x9/23_suavecito_al_hablar_reprise.png",
+      "duration": 4.652,
+      "motion": "panLeft",
+      "note": "Segunda vuelta: hablar suavecito."
+    },
+    {
+      "image": "03_assets/imagenes_16x9/24_todos_quieren_cantar_reprise.png",
+      "duration": 4.652,
+      "motion": "zoomIn",
+      "note": "Segunda vuelta: todos cantan."
+    },
+    {
+      "image": "03_assets/imagenes_16x9/25_hola_buen_dia_reprise.png",
+      "duration": 4.652,
+      "motion": "panRight",
+      "note": "Segunda vuelta: hola, hola, buen día."
+    },
+    {
+      "image": "03_assets/imagenes_16x9/26_por_favor_y_gracias_reprise.png",
+      "duration": 4.652,
+      "motion": "panUp",
+      "note": "Segunda vuelta: por favor y gracias."
+    },
+    {
+      "image": "03_assets/imagenes_16x9/27_perdon_y_permiso_reprise.png",
+      "duration": 4.652,
+      "motion": "panDown",
+      "note": "Segunda vuelta: perdón y permiso."
+    },
+    {
+      "image": "03_assets/imagenes_16x9/28_hasta_luego_buenas_noches_reprise.png",
+      "duration": 4.652,
+      "motion": "zoomOut",
+      "note": "Segunda vuelta: hasta luego, buenas noches, magia."
+    },
+    {
+      "image": "03_assets/imagenes_16x9/29_coro_palabras_amables_reprise.png",
+      "duration": 4.652,
+      "motion": "panLeft",
+      "note": "Segunda vuelta: coro de palabras amables."
+    },
+    {
+      "image": "03_assets/imagenes_16x9/30_palabras_magicas_final_reprise.png",
+      "duration": 4.652,
+      "motion": "zoomIn",
+      "note": "Final antes del outro: palabras mágicas."
+    }
+  ]
+}

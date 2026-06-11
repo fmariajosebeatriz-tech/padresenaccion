@@ -1,0 +1,3 @@
+date,channel_id,video_id,live_or_on_demand,subscribed_status,country_code,traffic_source_type,traffic_source_detail,views,engaged_views,watch_time_minutes,average_view_duration_seconds,average_view_duration_percentage,red_views,red_watch_time_minutes
+20260514,UCUTmP0mMT7-rsk_khv_iHyQ,pBIlTDwr7Eo,on_demand,not_subscribed,MX,5,,1,0,0,0,0,0,0
+20260514,UCUTmP0mMT7-rsk_khv_iHyQ,pBIlTDwr7Eo,on_demand,not_subscribed,MX,3,my-history,1,0,0,0,0,0,0

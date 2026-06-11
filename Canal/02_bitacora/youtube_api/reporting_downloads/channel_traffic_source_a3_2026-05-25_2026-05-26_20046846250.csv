@@ -1,0 +1,10 @@
+date,channel_id,video_id,live_or_on_demand,subscribed_status,country_code,traffic_source_type,traffic_source_detail,views,engaged_views,watch_time_minutes,average_view_duration_seconds,average_view_duration_percentage,red_views,red_watch_time_minutes
+20260525,UCUTmP0mMT7-rsk_khv_iHyQ,dVc3bpcAJFI,on_demand,not_subscribed,CO,9,com.motorola.camera3,1,1,1.8583333333333334,111.5,99.553571428571431,0,0
+20260525,UCUTmP0mMT7-rsk_khv_iHyQ,dVc3bpcAJFI,on_demand,not_subscribed,CO,9,com.xiaomi.scanner,2,2,3.8833333333333333,116.5,104.01785714285714,0,0
+20260525,UCUTmP0mMT7-rsk_khv_iHyQ,WVS2BNQgYkQ,on_demand,not_subscribed,AR,5,,1,1,0.3145,18.87,72.57692307692308,0,0
+20260525,UCUTmP0mMT7-rsk_khv_iHyQ,-0IrxEVd7OM,on_demand,not_subscribed,PE,5,,1,1,0.2178,13.068,15.936585365853659,0,0
+20260525,UCUTmP0mMT7-rsk_khv_iHyQ,dVc3bpcAJFI,on_demand,not_subscribed,CO,9,com.sec.android.app.camera,3,3,5.105,102.10000000000001,91.160714285714292,0,0
+20260525,UCUTmP0mMT7-rsk_khv_iHyQ,QFv9a7AZYn8,on_demand,not_subscribed,MX,9,Google Search,1,1,0.012483333333333334,0.749,1.3870370370370371,0,0
+20260525,UCUTmP0mMT7-rsk_khv_iHyQ,SjCFcSFi55Y,on_demand,not_subscribed,CO,5,,2,1,0.85,50.5,88.596491228070178,0,0
+20260525,UCUTmP0mMT7-rsk_khv_iHyQ,dVc3bpcAJFI,on_demand,not_subscribed,CO,0,unknown,2,2,4.3925666666666663,131.777,117.65803571428572,0,0
+20260525,UCUTmP0mMT7-rsk_khv_iHyQ,adVFytd6Npw,on_demand,not_subscribed,MX,5,,1,1,0.033333333333333333,2,1.941747572815534,0,0

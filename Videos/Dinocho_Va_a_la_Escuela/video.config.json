@@ -1,0 +1,206 @@
+{
+  "slug": "dinocho-va-a-la-escuela",
+  "title": "Dinocho Va a la Escuela | Canción Infantil para el Primer Día de Escuela",
+  "description": "Dinocho llega a la escuela con su mochila, un poquito de nervios y muchas ganas de descubrir. Con una rutina simple, una maestra amable y nuevos amigos, aprende que puede pedir ayuda, respirar y disfrutar aprendiendo.\n\nUna canción infantil alegre para acompañar el primer día de escuela, la entrada al aula, la adaptación escolar y la confianza de los niños.\n\nEn este video:\n- Primer día de escuela\n- Rutina de entrada al aula\n- Pedir ayuda a la maestra\n- Hacer nuevos amigos\n- Aprender jugando con Dinocho\n\nSuscríbete a Padres en Acción para más canciones infantiles, cuentos y aventuras para crecer jugando.\n\n#CancionesInfantiles #Dinocho #PrimerDiaDeEscuela #EscuelaParaNiños #EducacionEmocional",
+  "tags": [
+    "canciones infantiles",
+    "Dinocho",
+    "primer día de escuela",
+    "escuela para niños",
+    "adaptación escolar",
+    "canción infantil escuela",
+    "educación emocional",
+    "rutina escolar",
+    "videos para niños",
+    "Padres en Acción"
+  ],
+  "categoryId": "27",
+  "privacyStatus": "private",
+  "madeForKids": true,
+  "language": "es",
+  "thumbnail": "03_assets/miniaturas/miniatura_escuela.png",
+  "imageMetadata": "03_assets/image_scene_metadata.json",
+  "audio": "03_assets/audio/dinocho_va_a_la_escuela.mp3",
+  "audioDir": "03_assets/audio",
+  "output": "04_render/dinocho_va_a_la_escuela.mp4",
+  "finalOutput": "04_render/dinocho_va_a_la_escuela_final_con_outro.mp4",
+  "format": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "videoCrf": 18,
+    "audioBitrate": "192k"
+  },
+  "motion": {
+    "enabled": true,
+    "zoom": 0.08,
+    "transitionDuration": 0.8,
+    "transitions": [
+      "fade"
+    ],
+    "variants": [
+      "zoomIn",
+      "panRight",
+      "zoomOut",
+      "panLeft",
+      "panDown",
+      "panUp"
+    ]
+  },
+  "effects": {
+    "enabled": true,
+    "colorPop": true,
+    "sparkles": true,
+    "lightSweep": true,
+    "vignette": true,
+    "finale": true
+  },
+  "fitScenesToAudio": true,
+  "channelOutro": {
+    "enabled": true,
+    "video": "Canal/01_branding/outro/outro_dinocho_heygen_aprobado_16x9_suscribete_estrellas_megusta.mp4",
+    "note": "Videos largos: Dinocho saluda al final con CTA integrado."
+  },
+  "scenes": [
+    {
+      "image": "03_assets/imagenes/01_mochila_se_mueve.png",
+      "duration": 5,
+      "note": "Mochila alegre se mueve como si hiciera cha cha cha."
+    },
+    {
+      "image": "03_assets/imagenes/02_zapatitos_caminar.png",
+      "duration": 5,
+      "note": "Dinocho mira sus zapatitos listos para caminar."
+    },
+    {
+      "image": "03_assets/imagenes/03_escuela_esperando.png",
+      "duration": 5,
+      "note": "La escuela colorida espera a Dinocho desde el camino."
+    },
+    {
+      "image": "03_assets/imagenes/04_colores_para_aprender.png",
+      "duration": 5,
+      "note": "Dinocho descubre colores y materiales para aprender."
+    },
+    {
+      "image": "03_assets/imagenes/05_cosquillas_panza.png",
+      "duration": 5,
+      "note": "Dinocho siente cosquillas suaves en la panza."
+    },
+    {
+      "image": "03_assets/imagenes/06_nervios_suaves.png",
+      "duration": 5,
+      "note": "Dinocho reconoce nervios suaves antes de entrar."
+    },
+    {
+      "image": "03_assets/imagenes/07_mano_corazon.png",
+      "duration": 5,
+      "note": "Dinocho pone su mano en el coraz?n."
+    },
+    {
+      "image": "03_assets/imagenes/08_respiro_cancion.png",
+      "duration": 5,
+      "note": "Dinocho respira suave y se anima con la canci?n."
+    },
+    {
+      "image": "03_assets/imagenes/09_puerta_pasito.png",
+      "duration": 5,
+      "note": "Dinocho da un pasito hacia la puerta de la escuela."
+    },
+    {
+      "image": "03_assets/imagenes/10_aula_jugar.png",
+      "duration": 5,
+      "note": "Dinocho entra al aula luminosa listo para jugar."
+    },
+    {
+      "image": "03_assets/imagenes/11_pido_ayuda.png",
+      "duration": 5,
+      "note": "Dinocho levanta la mano para pedir ayuda."
+    },
+    {
+      "image": "03_assets/imagenes/12_ayudita_maestra.png",
+      "duration": 5,
+      "note": "La maestra se acerca con una ayudita tranquila."
+    },
+    {
+      "image": "03_assets/imagenes/13_risa_cancion.png",
+      "duration": 5,
+      "note": "Dinocho aprende con risa y canci?n en ronda."
+    },
+    {
+      "image": "03_assets/imagenes/14_luz_chiquita.png",
+      "duration": 5,
+      "note": "Una luz chiquita acompa?a a Dinocho junto a su mochila."
+    },
+    {
+      "image": "03_assets/imagenes/15_maestra_hola.png",
+      "duration": 5,
+      "note": "La maestra saluda a Dinocho con ternura."
+    },
+    {
+      "image": "03_assets/imagenes/16_ojitos_asombro.png",
+      "duration": 5,
+      "note": "Dinocho responde con ojitos de asombro."
+    },
+    {
+      "image": "03_assets/imagenes/17_letras_cuentos_pizarron.png",
+      "duration": 5,
+      "note": "Dinocho mira letras, cuentos y pizarr?n."
+    },
+    {
+      "image": "03_assets/imagenes/18_nuevos_amigos.png",
+      "duration": 5,
+      "note": "Dinocho conoce nuevos amigos en la canci?n."
+    },
+    {
+      "image": "03_assets/imagenes/19_no_me_sale.png",
+      "duration": 5,
+      "note": "A Dinocho una actividad no le sale al primer intento."
+    },
+    {
+      "image": "03_assets/imagenes/20_vuelvo_a_probar.png",
+      "duration": 5,
+      "note": "Dinocho prueba de nuevo contando uno, dos, tres."
+    },
+    {
+      "image": "03_assets/imagenes/21_aprender_jugando_brilla.png",
+      "duration": 5,
+      "note": "Dinocho brilla aprendiendo jugando."
+    },
+    {
+      "image": "03_assets/imagenes/22_recreo_corre_feliz.png",
+      "duration": 5,
+      "note": "Dinocho corre feliz en el recreo."
+    },
+    {
+      "image": "03_assets/imagenes/23_comparto_bloques.png",
+      "duration": 5,
+      "note": "Dinocho comparte bloques con sus amigos."
+    },
+    {
+      "image": "03_assets/imagenes/24_extrano_respiro.png",
+      "duration": 5,
+      "note": "Dinocho extra?a un poquito y respira lento."
+    },
+    {
+      "image": "03_assets/imagenes/25_escuela_grande_yo_tambien.png",
+      "duration": 5,
+      "note": "Dinocho mira la escuela grande y se siente capaz."
+    },
+    {
+      "image": "03_assets/imagenes/26_mochila_corazon_contento.png",
+      "duration": 5,
+      "note": "Dinocho muestra mochila lista y coraz?n contento."
+    },
+    {
+      "image": "03_assets/imagenes/27_salida_manana_vuelvo.png",
+      "duration": 5,
+      "note": "Dinocho sale feliz y piensa que ma?ana vuelve."
+    },
+    {
+      "image": "03_assets/imagenes/28_amigos_cantar_seguir.png",
+      "duration": 5,
+      "note": "Dinocho canta con amigos y se despide feliz."
+    }
+  ]
+}

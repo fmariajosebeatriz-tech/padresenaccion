@@ -1,0 +1,47 @@
+{
+  "slug": "dinocho-short-123-respiro",
+  "title": "1 2 3 respiro | Dinocho Aprende a Perder #Shorts",
+  "description": "Dinocho pierde, siente enojo en la pancita y aprende una herramienta simple: respirar contando 1, 2, 3.\n\nUn Short infantil para acompañar la frustración, nombrar lo que sentimos y volver a intentar con calma.\n\nSuscríbete a Padres en Acción para más canciones infantiles, cuentos y aventuras para crecer jugando.\n\n#Shorts #Dinocho #AprenderAPerder #CancionesInfantiles #EducacionEmocional",
+  "tags": [
+    "shorts",
+    "Dinocho",
+    "aprender a perder",
+    "1 2 3 respiro",
+    "frustración infantil",
+    "manejo del enojo",
+    "canciones infantiles",
+    "educación emocional",
+    "videos para niños",
+    "Padres en Acción"
+  ],
+  "categoryId": "27",
+  "privacyStatus": "public",
+  "madeForKids": true,
+  "language": "es",
+  "thumbnail": "03_assets/miniaturas/miniatura_short_01_123_respiro.jpg",
+  "output": "05_shorts/render/short_01_123_respiro_limpio_con_saludo.mp4",
+  "source": "04_render/dinocho_aprende_a_perder_v2_final_con_outro.mp4",
+  "channelOutro": {
+    "enabled": true,
+    "video": "../../Canal/01_branding/outro/outro_dinocho_heygen_aprobado_9x16_saludo.mp4",
+    "note": "Cierre vertical limpio: Dinocho aparece y saluda al final del Short."
+  },
+  "shortTiming": {
+    "startSeconds": 37,
+    "contentDurationSeconds": 15,
+    "outroDurationSeconds": 5.526,
+    "idea": "Gancho emocional limpio: Dinocho pierde, siente la pancita roja y respira sin carteles superpuestos."
+  },
+  "youtubeVideoId": "QNwWDN6WZcM",
+  "youtubeUrl": "https://www.youtube.com/watch?v=QNwWDN6WZcM",
+  "youtubeVerification": {
+    "privacyStatus": "public",
+    "madeForKids": true,
+    "duration": "PT21S",
+    "uploadStatus": "processed",
+    "verifiedAt": "2026-06-01"
+  },
+  "replacesPrivateVideoIds": [
+    "dnLb9nP073M"
+  ]
+}

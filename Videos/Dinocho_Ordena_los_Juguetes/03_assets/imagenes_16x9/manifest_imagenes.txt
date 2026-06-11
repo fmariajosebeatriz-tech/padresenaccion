@@ -1,0 +1,16 @@
+﻿01_ciudad_de_bloques.png <- C:\Users\user\.codex\generated_images\019e9adf-9b07-75a2-816e-b72f9671b1cf\ig_0c06890ebfb3aab2016a23d4d346ac81919f0bbe3acb743db1.png
+02_puente_de_color.png <- C:\Users\user\.codex\generated_images\019e9adf-9b07-75a2-816e-b72f9671b1cf\ig_0c06890ebfb3aab2016a23d572278c8191926e0d70133adcd4.png
+03_cuarto_desordenado_feliz.png <- C:\Users\user\.codex\generated_images\019e9adf-9b07-75a2-816e-b72f9671b1cf\ig_0c06890ebfb3aab2016a23d5faa70481918c9342184eb7929c.png
+04_hora_de_cenar.png <- C:\Users\user\.codex\generated_images\019e9adf-9b07-75a2-816e-b72f9671b1cf\ig_0c06890ebfb3aab2016a23d662598c81918f23d82ba362e9c6.png
+05_no_quiero_guardar.png <- C:\Users\user\.codex\generated_images\019e9adf-9b07-75a2-816e-b72f9671b1cf\ig_0c06890ebfb3aab2016a23d6de62608191801b358d1a9ce708.png
+06_no_encuentra_camion.png <- C:\Users\user\.codex\generated_images\019e9adf-9b07-75a2-816e-b72f9671b1cf\ig_0c06890ebfb3aab2016a23d7743e348191866b6c00ebb09015.png
+07_corazon_chiquito.png <- C:\Users\user\.codex\generated_images\019e9adf-9b07-75a2-816e-b72f9671b1cf\ig_0c06890ebfb3aab2016a23d82fbbbc8191a29c900a2908b7ec.png
+08_uno_dos_tres.png <- C:\Users\user\.codex\generated_images\019e9adf-9b07-75a2-816e-b72f9671b1cf\ig_0c06890ebfb3aab2016a23d8a0522c8191bd61173b6cc282b3.png
+09_miro_alrededor.png <- C:\Users\user\.codex\generated_images\019e9adf-9b07-75a2-816e-b72f9671b1cf\ig_0c06890ebfb3aab2016a23d9bda8b0819183efc47055f737a4.png
+10_bloques_al_cajon.png <- C:\Users\user\.codex\generated_images\019e9adf-9b07-75a2-816e-b72f9671b1cf\ig_0c06890ebfb3aab2016a23da5204208191b84971c74cb69cd2.png
+11_autos_a_la_estacion.png <- C:\Users\user\.codex\generated_images\019e9adf-9b07-75a2-816e-b72f9671b1cf\ig_0c06890ebfb3aab2016a23dad75c888191bb41a459baf81e36.png
+12_cuentos_al_estante.png <- C:\Users\user\.codex\generated_images\019e9adf-9b07-75a2-816e-b72f9671b1cf\ig_0c06890ebfb3aab2016a23db5af2c88191845980c8019feddc.png
+13_pelotas_al_rincon.png <- C:\Users\user\.codex\generated_images\019e9adf-9b07-75a2-816e-b72f9671b1cf\ig_0c06890ebfb3aab2016a23dbe0e014819191fa225ed3fba702.png
+14_camion_aparece.png <- C:\Users\user\.codex\generated_images\019e9adf-9b07-75a2-816e-b72f9671b1cf\ig_0c06890ebfb3aab2016a23dc8da1108191ac5558c15b3a9790.png
+15_cuarto_brilla.png <- C:\Users\user\.codex\generated_images\019e9adf-9b07-75a2-816e-b72f9671b1cf\ig_0c06890ebfb3aab2016a23dd29be108191a307f4721e8f938e.png
+16_manana_vuelvo_a_jugar.png <- C:\Users\user\.codex\generated_images\019e9adf-9b07-75a2-816e-b72f9671b1cf\ig_0c06890ebfb3aab2016a23de1f763c81918664e5522039ebbf.png

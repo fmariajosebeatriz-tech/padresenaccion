@@ -1,0 +1,22 @@
+{
+  "audioPath": "C:\\Users\\user\\Documents\\Proyectos\\Padresenaccion\\Videos\\Dinocho_Aprende_a_Perder\\03_assets\\audio\\dinocho_aprende_a_perder.mp3",
+  "audioBytes": 4708515,
+  "audioMtimeMs": 1780153285343,
+  "model": "Xenova/whisper-tiny",
+  "language": "spanish",
+  "engine": "@xenova/transformers",
+  "createdAt": "2026-06-01T00:16:08.431Z",
+  "duration": 202.36,
+  "intervalSeconds": 5,
+  "rawFile": "transcripcion_local_raw.json",
+  "outputs": [
+    "transcripcion_local_raw.json",
+    "letra_por_segundo.json",
+    "letra_por_segundo.csv",
+    "letra_por_segundo.md",
+    "letra_por_intervalos.json",
+    "letra_por_intervalos.md",
+    "transcripcion.srt"
+  ],
+  "note": "Fallback local. Para máxima precisión usar scripts/analyze-audio-lyrics.mjs con OPENAI_API_KEY."
+}

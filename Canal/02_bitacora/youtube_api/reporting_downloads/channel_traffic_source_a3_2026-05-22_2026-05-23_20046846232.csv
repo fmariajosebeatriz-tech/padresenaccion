@@ -1,0 +1,7 @@
+date,channel_id,video_id,live_or_on_demand,subscribed_status,country_code,traffic_source_type,traffic_source_detail,views,engaged_views,watch_time_minutes,average_view_duration_seconds,average_view_duration_percentage,red_views,red_watch_time_minutes
+20260522,UCUTmP0mMT7-rsk_khv_iHyQ,dVc3bpcAJFI,on_demand,not_subscribed,CO,9,com.teacapps.barcodescanner,1,1,1.8583333333333334,111.5,99.553571428571431,0,0
+20260522,UCUTmP0mMT7-rsk_khv_iHyQ,-R64GCdrqXg,on_demand,not_subscribed,CO,9,Yahoo Search,1,1,0.99496666666666667,59.698,65.602197802197807,0,0
+20260522,UCUTmP0mMT7-rsk_khv_iHyQ,QFv9a7AZYn8,on_demand,not_subscribed,BO,5,,1,0,0.053333333333333337,0,0,0,0
+20260522,UCUTmP0mMT7-rsk_khv_iHyQ,dVc3bpcAJFI,on_demand,not_subscribed,CO,9,com.sec.android.app.camera,1,1,2.0283333333333333,121.7,108.66071428571429,0,0
+20260522,UCUTmP0mMT7-rsk_khv_iHyQ,dVc3bpcAJFI,on_demand,not_subscribed,CO,0,unknown,1,1,2.1375833333333332,128.255,114.51339285714286,0,0
+20260522,UCUTmP0mMT7-rsk_khv_iHyQ,M19uGlcL3cU,on_demand,not_subscribed,AR,0,unknown,1,1,0.14333333333333334,8.6,8.19047619047619,0,0

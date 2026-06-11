@@ -1,0 +1,7 @@
+{
+  "fetchedAt": "2026-05-30T23:44:30.588Z",
+  "ok": false,
+  "message": "Request had insufficient authentication scopes.",
+  "code": 403,
+  "hint": "Relanzar OAuth con https://www.googleapis.com/auth/yt-analytics.readonly para CTR, retencion, impresiones y watch time."
+}

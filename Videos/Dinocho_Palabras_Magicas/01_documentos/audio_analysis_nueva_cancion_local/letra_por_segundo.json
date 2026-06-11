@@ -1,0 +1,513 @@
+[
+  {
+    "start": 0,
+    "end": 1,
+    "time": "00:00-00:01",
+    "text": "",
+    "context": "",
+    "words": []
+  },
+  {
+    "start": 1,
+    "end": 2,
+    "time": "00:01-00:02",
+    "text": "",
+    "context": "",
+    "words": []
+  },
+  {
+    "start": 2,
+    "end": 3,
+    "time": "00:02-00:03",
+    "text": "",
+    "context": "",
+    "words": []
+  },
+  {
+    "start": 3,
+    "end": 4,
+    "time": "00:03-00:04",
+    "text": "",
+    "context": "",
+    "words": []
+  },
+  {
+    "start": 4,
+    "end": 5,
+    "time": "00:04-00:05",
+    "text": "",
+    "context": "",
+    "words": []
+  },
+  {
+    "start": 5,
+    "end": 6,
+    "time": "00:05-00:06",
+    "text": "",
+    "context": "",
+    "words": []
+  },
+  {
+    "start": 6,
+    "end": 7,
+    "time": "00:06-00:07",
+    "text": "",
+    "context": "",
+    "words": []
+  },
+  {
+    "start": 7,
+    "end": 8,
+    "time": "00:07-00:08",
+    "text": "",
+    "context": "",
+    "words": []
+  },
+  {
+    "start": 8,
+    "end": 9,
+    "time": "00:08-00:09",
+    "text": "",
+    "context": "",
+    "words": []
+  },
+  {
+    "start": 9,
+    "end": 10,
+    "time": "00:09-00:10",
+    "text": "",
+    "context": "",
+    "words": []
+  },
+  {
+    "start": 10,
+    "end": 11,
+    "time": "00:10-00:11",
+    "text": "",
+    "context": "",
+    "words": []
+  },
+  {
+    "start": 11,
+    "end": 12,
+    "time": "00:11-00:12",
+    "text": "",
+    "context": "",
+    "words": []
+  },
+  {
+    "start": 12,
+    "end": 13,
+    "time": "00:12-00:13",
+    "text": "",
+    "context": "",
+    "words": []
+  },
+  {
+    "start": 13,
+    "end": 14,
+    "time": "00:13-00:14",
+    "text": "",
+    "context": "",
+    "words": []
+  },
+  {
+    "start": 14,
+    "end": 15,
+    "time": "00:14-00:15",
+    "text": "",
+    "context": "",
+    "words": []
+  },
+  {
+    "start": 15,
+    "end": 16,
+    "time": "00:15-00:16",
+    "text": "",
+    "context": "",
+    "words": []
+  },
+  {
+    "start": 16,
+    "end": 17,
+    "time": "00:16-00:17",
+    "text": "",
+    "context": "",
+    "words": []
+  },
+  {
+    "start": 17,
+    "end": 18,
+    "time": "00:17-00:18",
+    "text": "",
+    "context": "",
+    "words": []
+  },
+  {
+    "start": 18,
+    "end": 19,
+    "time": "00:18-00:19",
+    "text": "",
+    "context": "",
+    "words": []
+  },
+  {
+    "start": 19,
+    "end": 20,
+    "time": "00:19-00:20",
+    "text": "",
+    "context": "",
+    "words": []
+  },
+  {
+    "start": 20,
+    "end": 21,
+    "time": "00:20-00:21",
+    "text": "Hola, hola,",
+    "context": "Hola, / hola,",
+    "words": [
+      {
+        "start": 20,
+        "end": 20.74,
+        "text": "Hola,"
+      },
+      {
+        "start": 20.74,
+        "end": 21.36,
+        "text": "hola,"
+      }
+    ]
+  },
+  {
+    "start": 21,
+    "end": 22,
+    "time": "00:21-00:22",
+    "text": "hoy día",
+    "context": "hola, / hoy / día",
+    "words": [
+      {
+        "start": 21.36,
+        "end": 21.66,
+        "text": "hoy"
+      },
+      {
+        "start": 21.66,
+        "end": 22.18,
+        "text": "día"
+      }
+    ]
+  },
+  {
+    "start": 22,
+    "end": 23,
+    "time": "00:22-00:23",
+    "text": "por favor",
+    "context": "día / por / favor",
+    "words": [
+      {
+        "start": 22.18,
+        "end": 22.6,
+        "text": "por"
+      },
+      {
+        "start": 22.6,
+        "end": 23.12,
+        "text": "favor"
+      }
+    ]
+  },
+  {
+    "start": 23,
+    "end": 24,
+    "time": "00:23-00:24",
+    "text": "y gracias",
+    "context": "favor / y / gracias",
+    "words": [
+      {
+        "start": 23.12,
+        "end": 23.44,
+        "text": "y"
+      },
+      {
+        "start": 23.44,
+        "end": 23.98,
+        "text": "gracias"
+      }
+    ]
+  },
+  {
+    "start": 24,
+    "end": 25,
+    "time": "00:24-00:25",
+    "text": "Perdón, permiso",
+    "context": "Perdón, / permiso",
+    "words": [
+      {
+        "start": 24.28,
+        "end": 24.9,
+        "text": "Perdón,"
+      },
+      {
+        "start": 24.9,
+        "end": 25.62,
+        "text": "permiso"
+      }
+    ]
+  },
+  {
+    "start": 25,
+    "end": 26,
+    "time": "00:25-00:26",
+    "text": "hasta",
+    "context": "permiso / hasta",
+    "words": [
+      {
+        "start": 25.62,
+        "end": 26.26,
+        "text": "hasta"
+      }
+    ]
+  },
+  {
+    "start": 26,
+    "end": 27,
+    "time": "00:26-00:27",
+    "text": "luego, buenas",
+    "context": "hasta / luego, / buenas",
+    "words": [
+      {
+        "start": 26.26,
+        "end": 26.86,
+        "text": "luego,"
+      },
+      {
+        "start": 26.86,
+        "end": 27.36,
+        "text": "buenas"
+      }
+    ]
+  },
+  {
+    "start": 27,
+    "end": 28,
+    "time": "00:27-00:28",
+    "text": "noches, magia",
+    "context": "buenas / noches, / magia",
+    "words": [
+      {
+        "start": 27.36,
+        "end": 27.98,
+        "text": "noches,"
+      },
+      {
+        "start": 27.98,
+        "end": 28.8,
+        "text": "magia"
+      }
+    ]
+  },
+  {
+    "start": 28,
+    "end": 29,
+    "time": "00:28-00:29",
+    "text": "",
+    "context": "magia",
+    "words": []
+  },
+  {
+    "start": 29,
+    "end": 30,
+    "time": "00:29-00:30",
+    "text": "Hola, hola,",
+    "context": "[Música] / [Música] / Hola, / hola,",
+    "words": [
+      {
+        "start": 29.14,
+        "end": 29.88,
+        "text": "Hola,"
+      },
+      {
+        "start": 29.88,
+        "end": 30.64,
+        "text": "hola,"
+      }
+    ]
+  },
+  {
+    "start": 30,
+    "end": 31,
+    "time": "00:30-00:31",
+    "text": "hoy día",
+    "context": "hola, / hoy / día",
+    "words": [
+      {
+        "start": 30.64,
+        "end": 30.86,
+        "text": "hoy"
+      },
+      {
+        "start": 30.86,
+        "end": 31.4,
+        "text": "día"
+      }
+    ]
+  },
+  {
+    "start": 31,
+    "end": 32,
+    "time": "00:31-00:32",
+    "text": "por favor",
+    "context": "día / por / favor",
+    "words": [
+      {
+        "start": 31.4,
+        "end": 31.78,
+        "text": "por"
+      },
+      {
+        "start": 31.78,
+        "end": 32.24,
+        "text": "favor"
+      }
+    ]
+  },
+  {
+    "start": 32,
+    "end": 33,
+    "time": "00:32-00:33",
+    "text": "y gracias",
+    "context": "favor / y / gracias / [Música]",
+    "words": [
+      {
+        "start": 32.24,
+        "end": 32.66,
+        "text": "y"
+      },
+      {
+        "start": 32.66,
+        "end": 33.18,
+        "text": "gracias"
+      }
+    ]
+  },
+  {
+    "start": 33,
+    "end": 34,
+    "time": "00:33-00:34",
+    "text": "Dinocho,",
+    "context": "gracias / Dinocho, / [Música]",
+    "words": [
+      {
+        "start": 33.18,
+        "end": 34.72,
+        "text": "Dinocho,"
+      }
+    ]
+  },
+  {
+    "start": 34,
+    "end": 35,
+    "time": "00:34-00:35",
+    "text": "cantá",
+    "context": "Dinocho, / cantá / [Música]",
+    "words": [
+      {
+        "start": 34.72,
+        "end": 35.14,
+        "text": "cantá"
+      }
+    ]
+  },
+  {
+    "start": 35,
+    "end": 36,
+    "time": "00:35-00:36",
+    "text": "contento",
+    "context": "cantá / contento / [Música]",
+    "words": [
+      {
+        "start": 35.14,
+        "end": 36.16,
+        "text": "contento"
+      }
+    ]
+  },
+  {
+    "start": 36,
+    "end": 37,
+    "time": "00:36-00:37",
+    "text": "Para la obra",
+    "context": "contento / Para / la / obra",
+    "words": [
+      {
+        "start": 36.36,
+        "end": 36.64,
+        "text": "Para"
+      },
+      {
+        "start": 36.64,
+        "end": 36.86,
+        "text": "la"
+      },
+      {
+        "start": 36.86,
+        "end": 37.1,
+        "text": "obra"
+      }
+    ]
+  },
+  {
+    "start": 37,
+    "end": 38,
+    "time": "00:37-00:38",
+    "text": "mágica",
+    "context": "obra / mágica",
+    "words": [
+      {
+        "start": 37.1,
+        "end": 38,
+        "text": "mágica"
+      }
+    ]
+  },
+  {
+    "start": 38,
+    "end": 39,
+    "time": "00:38-00:39",
+    "text": "",
+    "context": "",
+    "words": []
+  },
+  {
+    "start": 39,
+    "end": 40,
+    "time": "00:39-00:40",
+    "text": "",
+    "context": "",
+    "words": []
+  },
+  {
+    "start": 40,
+    "end": 41,
+    "time": "00:40-00:41",
+    "text": "",
+    "context": "",
+    "words": []
+  },
+  {
+    "start": 41,
+    "end": 42,
+    "time": "00:41-00:42",
+    "text": "",
+    "context": "",
+    "words": []
+  },
+  {
+    "start": 42,
+    "end": 42.92,
+    "time": "00:42-00:42",
+    "text": "",
+    "context": "",
+    "words": []
+  }
+]

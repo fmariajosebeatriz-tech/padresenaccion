@@ -1,0 +1,446 @@
+{
+  "text": " Dino chabre los ojos, sale el sol por la ventana Nueve cola de un salito y saludo en la mañana Una palabra chiquitita puede hacer el día abrilllal Si la vio suave siento todos quieren cantar Hola, hola, buen día por favor Gracias, perdón permiso Hasta luego, buenas noches magias Hola, hola, buen día por favor gracias, dinoscho Cantar contentos palabras mágicas [Música]",
+  "chunks": [
+    {
+      "text": " Dino",
+      "timestamp": [
+        0,
+        1.62
+      ]
+    },
+    {
+      "text": " chabre",
+      "timestamp": [
+        1.62,
+        2.04
+      ]
+    },
+    {
+      "text": " los",
+      "timestamp": [
+        2.04,
+        2.38
+      ]
+    },
+    {
+      "text": " ojos,",
+      "timestamp": [
+        2.38,
+        3.04
+      ]
+    },
+    {
+      "text": " sale",
+      "timestamp": [
+        3.04,
+        3.58
+      ]
+    },
+    {
+      "text": " el",
+      "timestamp": [
+        3.58,
+        3.88
+      ]
+    },
+    {
+      "text": " sol",
+      "timestamp": [
+        3.88,
+        3.98
+      ]
+    },
+    {
+      "text": " por",
+      "timestamp": [
+        3.98,
+        4.28
+      ]
+    },
+    {
+      "text": " la",
+      "timestamp": [
+        4.28,
+        4.6
+      ]
+    },
+    {
+      "text": " ventana",
+      "timestamp": [
+        4.6,
+        5.36
+      ]
+    },
+    {
+      "text": " Nueve",
+      "timestamp": [
+        5.88,
+        6.1
+      ]
+    },
+    {
+      "text": " cola",
+      "timestamp": [
+        6.1,
+        6.44
+      ]
+    },
+    {
+      "text": " de",
+      "timestamp": [
+        6.44,
+        6.78
+      ]
+    },
+    {
+      "text": " un",
+      "timestamp": [
+        6.78,
+        6.94
+      ]
+    },
+    {
+      "text": " salito",
+      "timestamp": [
+        6.94,
+        7.58
+      ]
+    },
+    {
+      "text": " y",
+      "timestamp": [
+        7.58,
+        8
+      ]
+    },
+    {
+      "text": " saludo",
+      "timestamp": [
+        8,
+        8.76
+      ]
+    },
+    {
+      "text": " en",
+      "timestamp": [
+        8.76,
+        8.98
+      ]
+    },
+    {
+      "text": " la",
+      "timestamp": [
+        8.98,
+        9.16
+      ]
+    },
+    {
+      "text": " mañana",
+      "timestamp": [
+        9.16,
+        9.64
+      ]
+    },
+    {
+      "text": " Una",
+      "timestamp": [
+        10.3,
+        10.48
+      ]
+    },
+    {
+      "text": " palabra",
+      "timestamp": [
+        10.48,
+        10.92
+      ]
+    },
+    {
+      "text": " chiquitita",
+      "timestamp": [
+        10.92,
+        12.26
+      ]
+    },
+    {
+      "text": " puede",
+      "timestamp": [
+        12.26,
+        12.62
+      ]
+    },
+    {
+      "text": " hacer",
+      "timestamp": [
+        12.62,
+        13.18
+      ]
+    },
+    {
+      "text": " el",
+      "timestamp": [
+        13.18,
+        13.48
+      ]
+    },
+    {
+      "text": " día",
+      "timestamp": [
+        13.48,
+        13.64
+      ]
+    },
+    {
+      "text": " abrilllal",
+      "timestamp": [
+        13.64,
+        14.64
+      ]
+    },
+    {
+      "text": " Si",
+      "timestamp": [
+        15,
+        15.14
+      ]
+    },
+    {
+      "text": " la",
+      "timestamp": [
+        15.14,
+        15.32
+      ]
+    },
+    {
+      "text": " vio",
+      "timestamp": [
+        15.32,
+        15.68
+      ]
+    },
+    {
+      "text": " suave",
+      "timestamp": [
+        15.68,
+        16.22
+      ]
+    },
+    {
+      "text": " siento",
+      "timestamp": [
+        16.22,
+        16.82
+      ]
+    },
+    {
+      "text": " todos",
+      "timestamp": [
+        16.82,
+        17.68
+      ]
+    },
+    {
+      "text": " quieren",
+      "timestamp": [
+        17.68,
+        18.28
+      ]
+    },
+    {
+      "text": " cantar",
+      "timestamp": [
+        18.28,
+        19.1
+      ]
+    },
+    {
+      "text": " Hola,",
+      "timestamp": [
+        19.78,
+        20.64
+      ]
+    },
+    {
+      "text": " hola,",
+      "timestamp": [
+        20.64,
+        21.32
+      ]
+    },
+    {
+      "text": " buen",
+      "timestamp": [
+        21.32,
+        21.52
+      ]
+    },
+    {
+      "text": " día",
+      "timestamp": [
+        21.52,
+        21.82
+      ]
+    },
+    {
+      "text": " por",
+      "timestamp": [
+        21.82,
+        22.38
+      ]
+    },
+    {
+      "text": " favor",
+      "timestamp": [
+        22.38,
+        22.94
+      ]
+    },
+    {
+      "text": " Gracias,",
+      "timestamp": [
+        23.16,
+        24.26
+      ]
+    },
+    {
+      "text": " perdón",
+      "timestamp": [
+        24.26,
+        24.68
+      ]
+    },
+    {
+      "text": " permiso",
+      "timestamp": [
+        24.68,
+        25.46
+      ]
+    },
+    {
+      "text": " Hasta",
+      "timestamp": [
+        25.68,
+        26.02
+      ]
+    },
+    {
+      "text": " luego,",
+      "timestamp": [
+        26.02,
+        26.84
+      ]
+    },
+    {
+      "text": " buenas",
+      "timestamp": [
+        26.84,
+        27.22
+      ]
+    },
+    {
+      "text": " noches",
+      "timestamp": [
+        27.22,
+        27.8
+      ]
+    },
+    {
+      "text": " magias",
+      "timestamp": [
+        27.8,
+        28.54
+      ]
+    },
+    {
+      "text": " Hola,",
+      "timestamp": [
+        29.04,
+        29.96
+      ]
+    },
+    {
+      "text": " hola,",
+      "timestamp": [
+        29.96,
+        30.56
+      ]
+    },
+    {
+      "text": " buen",
+      "timestamp": [
+        30.56,
+        30.7
+      ]
+    },
+    {
+      "text": " día",
+      "timestamp": [
+        30.7,
+        31.08
+      ]
+    },
+    {
+      "text": " por",
+      "timestamp": [
+        31.08,
+        31.54
+      ]
+    },
+    {
+      "text": " favor",
+      "timestamp": [
+        31.54,
+        32.06
+      ]
+    },
+    {
+      "text": " gracias,",
+      "timestamp": [
+        32.06,
+        33.46
+      ]
+    },
+    {
+      "text": " dinoscho",
+      "timestamp": [
+        33.46,
+        34.14
+      ]
+    },
+    {
+      "text": " Cantar",
+      "timestamp": [
+        34.6,
+        35.02
+      ]
+    },
+    {
+      "text": " contentos",
+      "timestamp": [
+        35.02,
+        35.94
+      ]
+    },
+    {
+      "text": " palabras",
+      "timestamp": [
+        35.94,
+        36.88
+      ]
+    },
+    {
+      "text": " mágicas",
+      "timestamp": [
+        36.88,
+        37.88
+      ]
+    },
+    {
+      "text": " [Música]",
+      "timestamp": [
+        32.92,
+        38.74
+      ]
+    }
+  ]
+}
