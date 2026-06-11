@@ -15,6 +15,7 @@
 |---|---|---|
 | `Canal/01_branding/branding_estrategia.md` | Lorentz | En progreso |
 | `Canal/01_branding/plan_crecimiento.md` | Lorentz | En progreso |
+| `Canal/00_coordinacion/manual_operativo_integral.md` | Codex | Vigente |
 | `Canal/02_bitacora/mapa_videos.md` | Erdos | En progreso |
 | `Canal/02_bitacora/aprendizajes_metricas.md` | Erdos | En progreso |
 | `Canal/02_bitacora/matriz_personajes.md` | Erdos | En progreso |
